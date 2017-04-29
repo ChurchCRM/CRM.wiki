@@ -1,0 +1,1 @@
+full help is located at [docs.churchcrm.io](http://docs.churchcrm.io/en/latest/)
