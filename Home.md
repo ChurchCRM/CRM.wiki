@@ -1,5 +1,6 @@
 # Welcome to the ChurchCRM
 
+## What Is ChurchCRM?
 ChurchCRM is a web based mobile enabled Church Management Software with the following features: 
 
 - Member Directory
