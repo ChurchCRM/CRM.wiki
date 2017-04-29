@@ -1,7 +1,7 @@
 * [Home](Home)
-* Installation
-* User Guide
+* [Installation](Installation)
+* [User Guide](User Guide)
 * [FAQ](FAQ)
 ***
-* Development
-* Internal APIs
+* [Development](Development)
+* [Internal APIs](Internal APIs)(https://gitter.im/ChurchCRM/CRM)
