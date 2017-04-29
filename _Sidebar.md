@@ -1,5 +1,5 @@
 * [Home](Home)
 * [Installation](Installation)
-* [User Guide](User-Guide)
+* [Features](Features)
 * [Help](Help)
 * [Development](Development)
