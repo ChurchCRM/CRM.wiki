@@ -1,7 +1,7 @@
-* Overview
+* [Home](Home)
 * Installation
 * User Guide
-* FAQ
+* [FAQ](FAQ)
 ***
 * Development
 * Internal APIs
