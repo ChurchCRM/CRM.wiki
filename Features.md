@@ -18,10 +18,11 @@
 * Fundraiser
 * Reports
 * Volunteers
-* User Management
 * Data Import / Export 
 * Backup / Restore 
 * Canvass
+* Localization 
+* User Management
 
 # External Integration
 
