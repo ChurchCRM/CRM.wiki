@@ -4,4 +4,5 @@
 * [FAQ](FAQ)
 ***
 * [Development](Development)
-* [Internal APIs](Internal APIs)(https://gitter.im/ChurchCRM/CRM)
+* [Internal APIs](Internal APIs)
+* [Dev Chat](https://gitter.im/ChurchCRM/CRM)
