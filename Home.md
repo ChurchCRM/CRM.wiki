@@ -1,2 +1,2 @@
-Welcome to the ChurchCRM wiki!
+# Welcome to the ChurchCRM
 
