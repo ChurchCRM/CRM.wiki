@@ -19,7 +19,7 @@
 * Reports
 * Volunteers
 * Data Import / Export 
-* Backup / Restore 
+* [Backup / Restore](Backup-Restore) 
 * Canvass
 * Localization 
 * User Management
