@@ -1,6 +1,3 @@
-
-# Troubleshooting
-
 We encourage all problems with installations and upgrades to be tracked in GitHub issues.  This allows us to document both the problem, and the solution.
 
 If you're encountering difficulties, there's a good chance someone else has had the same issue.  Please take a look at issues in these categories to see if your situation has been addressed:
