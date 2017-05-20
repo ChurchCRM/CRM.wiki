@@ -13,6 +13,9 @@ Kiosks must be registered before use.
 
 
 ## Event Attendance Kiosk
+
+Streamlines the attendance process for teachers by providing a very simple touch-based interface for both marking attendance and alerting parents.
+
 Primary Features:
 * Checkin / checkout for people in the group assigned to the current event
 * Notification services for each member
