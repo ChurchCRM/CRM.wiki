@@ -13,6 +13,17 @@ Kiosks must be registered before use.
 
 
 ## Event Attendance Kiosk
-This mode causes the kiosk to display check-in status for all members in the group assigned to the active event.
+Primary Features:
+* Checkin / checkout for people in the group assigned to the current event
+* Notification services for each member
 
-The group 
+
+# Notification Services
+For Kiosk modes that support notification services, all family members will be alerted by the following methods:
+1. Email
+2. SMS (If Nexmo system configurations are present)
+3. [OpenLP](https://openlp.org/) Live Projector Alert (if OLP system configurations are present)
+
+
+
+
