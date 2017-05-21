@@ -11,6 +11,9 @@ Kiosks must be registered before use.
 5. In the Kiosk Manager, click the "Accept" button for your new kiosk.
 6. Select an assignment for the selected kiosk.  Assignment changes should display on the kiosk within a few seconds.
 
+# Kiosk Assignments
+
+Each kiosk may have only one assignment.  This assignment is set from the kiosk manager.  A drop-down menu is available for each registered kiosk.  Presently, only events which have not yet ended will be available in the drop-down menu.
 
 ## Event Attendance Kiosk
 
