@@ -27,5 +27,5 @@ ChurchCRM is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork f
 ## Vagrant 
 Recommended
 
-## Directly on bod
+## Directly on box
  * Node may be named incorrectly if installed from apt https://github.com/nodejs/node-v0.x-archive/issues/3911
