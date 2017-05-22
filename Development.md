@@ -21,3 +21,11 @@ This application uses Open Source components. You can find the source code of th
 
 
 ChurchCRM is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork from [InfoCentral](https://sourceforge.net/projects/infocentral/).  Refer to the ChurchInfo and InfoCentral project sites for additional credits and history.
+
+# Development Methods
+
+## Vagrant 
+Recommended
+
+## Directly on bod
+ * Node may be named incorrectly if installed from apt https://github.com/nodejs/node-v0.x-archive/issues/3911
