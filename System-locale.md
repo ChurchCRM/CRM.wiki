@@ -1,4 +1,3 @@
-#System locale 
 
 1. Ensure System has correct locals ```sudo locale-gen es_ES```
 
