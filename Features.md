@@ -21,7 +21,7 @@
 * Data Import / Export 
 * [Backup / Restore](Backup-Restore) 
 * Canvass
-* Localization 
+* [Localization](Localization) 
 * User Management
 
 # External Integration
