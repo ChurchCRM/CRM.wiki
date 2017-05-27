@@ -4,6 +4,8 @@ Church CMR Supports Localization is 20+ languages.
 
 ## Supported languages 
 
+### Fully translated 
+
 * French
 * Portuguese
 * Spanish
