@@ -1,4 +1,3 @@
-# Docker
 
 * Download and install [docker] (http://www.docker.com) toolbox
 * Docker Pull Command
