@@ -1,6 +1,20 @@
 
 [![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
 
+
+
+# Docker
+
+* Download and install [docker] (http://www.docker.com) toolbox
+* Docker Pull Command
+
+  ```
+  docker pull churchcrm/crm
+  ```
+
+*Also see our [Docker Hub](https://hub.docker.com/r/churchcrm/crm/)*
+
+
 # WAMP
 While we only officially support LAMP stack, some users have reported ChurchCRM working on WAMP/XAMPP. These are the steps of installing ChurchCRM on XAMPP.
 
