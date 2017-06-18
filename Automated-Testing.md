@@ -2,6 +2,8 @@
 
 Nobody likes when software is broken, but it's a really unpleasant feeling to know ___you___ broke the software for others.   As a first line of defense against broken software, ChurchCRM uses automated, browser based testing.  We've developed a set of scripts that emulates a real user by clicking and typing in strategic locations within the application to ensure that all of the features work as intended.
 
+We've automated testing of some of the critical functionality.  This way, components are tested ___every time___ any code is changed.
+
 # Details
 
 There are many different automated testing strategies (unit testing, integration testing, etc).  As ChurchCRM matures, so will our testing strategies; however, we're currently only using browser automation testing.   This form of testing gives us the largest amount of code coverage for the smallest amount of testing code.
