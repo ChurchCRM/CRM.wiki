@@ -9,19 +9,24 @@ There are many different automated testing strategies (unit testing, integration
 ## Toolset
 
 *  Behat
-  Behat is a PHP framework for driving the various browser automation test drivers
+
+Behat is a PHP framework for driving the various browser automation test drivers
 
 *  MinkExtension
-  MinkExtension provides additional capabilities to Behat
+
+MinkExtension provides additional capabilities to Behat
 
 *  Gherkin
-  Gherkin is the language used to write the browser automation tests.  It is considered an External Domain Specific Language because it allows a QA developer to write a test for ChurchCRM without any PHP knowledge.  The tests read as "plain English"
+
+Gherkin is the language used to write the browser automation tests.  It is considered an External Domain Specific Language because it allows a QA developer to write a test for ChurchCRM without any PHP knowledge.  The tests read as "plain English"
 
 *  SauceLabs
-  SauceLabs generously provides us with hosting of a Slenium Grid.  Think: a server farm running a bunch of web browsers, clicking on things automagically.
+
+SauceLabs generously provides us with hosting of a Slenium Grid.  Think: a server farm running a bunch of web browsers, clicking on things automagically.
 
 *  Selenium
-  Selenium is an open source project that allows QA developers to interact with browsers in a scripted, automated manner.
+
+Selenium is an open source project that allows QA developers to interact with browsers in a scripted, automated manner.
 
 # Links
 
