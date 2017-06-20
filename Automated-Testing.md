@@ -37,3 +37,4 @@ Selenium is an open source project that allows QA developers to interact with br
 *  https://docs.travis-ci.com/user/sauce-connect/
 *  https://www.linkedin.com/pulse/github-travis-ci-saucelabs-connecting-dots-natarajan-cms-cste-
 *  http://mink.behat.org/en/latest/guides/session.html
+*  https://gist.github.com/mnapoli/5848556
