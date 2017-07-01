@@ -1,4 +1,4 @@
-#Code / Style Guide
+# Code / Style Guide
 
 ## API
   The API is built with [Slim version 2.0](http://docs.slimframework.com/)
