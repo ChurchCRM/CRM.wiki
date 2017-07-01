@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Contributing] (Contributing)
+* [Contributing](Contributing)
 * [Installation](Installation)
 * [Features](Features)
 * [Help](Help)
