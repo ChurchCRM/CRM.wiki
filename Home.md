@@ -12,6 +12,7 @@ ChurchCRM is a web based mobile enabled Church Management Software with the foll
 - Volunteer Management
 - Checkout all of the system [Features](Features)
 
+
 ## Getting started
 
 The application is based on the concepts of people who are members of families and are also members of common interest groups.
