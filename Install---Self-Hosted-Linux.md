@@ -1,3 +1,5 @@
+This page needs a lot of love, and is currently a pastebin of possibly-working server config snippets.
+
 ## CentOS 7 config
 ```
 
