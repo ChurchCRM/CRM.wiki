@@ -1,5 +1,38 @@
 This page needs a lot of love, and is currently a pastebin of possibly-working server config snippets.
 
+# Manual Installation
+
+Currently, as ChurchCRM is still in development, an install script is not yet available. ChurchCRM can run on a LAMP server (Linux, Apache, Mysql, PHP) or a Shared Hosting account through a manual installation.
+
+## Check your server
+
+[Upload] (https://github.com/ChurchCRM/Check) `check.php` to your web server's document root, and then visit `check.php` in a web browser.
+
+This page should tell you everything you need to know to determine whether or not you can run ChurchCRM. 
+
+[More at our check repo] (https://github.com/ChurchCRM/Check) 
+
+## How Do I Install ChurchCRM?
+
+1. [Download the latest release] (https://github.com/ChurchCRM/CRM/releases/latest)
+
+2. The downloaded zip file contains a directory called "churchcrm".
+Extract the files and place the contents into a directory in the document root of your Web server or via FTP to a shared hosting account
+
+3. Create a Church CRM blank db and user that have full permissions on the db.
+
+ - For shared hosting accounts you must create a database within your hosting control panel
+
+ - For LAMP servers, log onto your database server under the root account (or other account
+allowed to create databases), and create a database for ChurchCRM.
+
+   * For example: ```mysqladmin -u [user] -p create [database-name]```
+
+4. You should be able to access ChurchCRM at "http://[servername]/churchcrm". The setup page will help you configure the app for first-time use.  
+
+The database script will have set up an initial user called "**Admin**" with a password of "**changeme**" (passwords are case insensitive). You will be prompted to change this password upon login.  Once you have created other user accounts, you may delete or rename this default account.  Just make sure that you always have a user with administrative priviledges.
+
+
 ## CentOS 7 config
 ```
 
