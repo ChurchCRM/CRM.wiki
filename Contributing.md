@@ -1,6 +1,12 @@
 # How to contribute
 We love to hear ideas from other ChurchInfo and ChurchCRM users!  It's what makes this platform so great and versatile.  If you have an idea to contribute, please take a few moments to share it with us!
 
+The project welcomes, and depends on, contributions from developers and users in the open source community. Contributions can be made in a number of ways. A few examples are:
+
+- Code patches via pull requests
+- Documentation improvements
+- Bug reports and patch reviews
+
 ## Getting Started
 
 * Make sure you have a [GitHub account](https://github.com/signup/free)
