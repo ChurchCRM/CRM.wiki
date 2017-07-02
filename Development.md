@@ -35,6 +35,7 @@ Install the following prerequisite applications:
 1. [Oracle VirtualBox](https://www.virtualbox.org/)
 
 2. [Vagrant](https://www.vagrantup.com/)
+  2. a. [Vagrant *may* require VC++ 2010](http://blog.hazaveh.net/2016/04/vagrant-up-and-vagrant-add-blank-error/)
 
 3. [GitHub Desktop](https://desktop.github.com/)
 
