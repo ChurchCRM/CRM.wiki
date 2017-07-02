@@ -30,6 +30,11 @@ SauceLabs generously provides us with hosting of a Slenium Grid.  Think: a serve
 
 Selenium is an open source project that allows QA developers to interact with browsers in a scripted, automated manner.
 
+https://github.com/minkphp/MinkSelenium2Driver
+http://docs.behat.org/en/v2.5/guides/7.config.html
+https://michaelheap.com/behat-selenium2-webdriver-with-minkextension/
+http://mink.behat.org/en/latest/drivers/selenium2.html
+
 # Tests
 
 ## Page Tests
