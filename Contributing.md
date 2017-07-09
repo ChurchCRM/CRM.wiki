@@ -27,7 +27,7 @@ If you are changing something that affects the user interface, please update the
 ## 1.  Document the Issue
 Before working on any code, first check to see if the issue you're addressing has already been reported.  If a similar issue has already been reported, please review the comments, and add any notes you may wish to contribute.
 
-All pull requests *must* pertain to an open issue, and the issue number must be included in the pull request.  Pull requests that are not linked to an issue will be rejected.
+All pull requests *must* pertain to an open issue, and the issue number must be included in the pull request.  **Pull requests that are not linked to an issue will be rejected.**
 
 If the issue you want to address has not already been reported, first create a new issue.   Include as much detail as you can.  Clearly describe the issue including steps to reproduce when it is a bug.  If possible, use the built-in bug reporter to collect various parameters from your installation.  
 
