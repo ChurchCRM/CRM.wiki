@@ -24,6 +24,12 @@ If you are changing something that affects the user interface, please update the
 
 # Development Workflow - Getting Things Done
 
+When contributing to ChurchCRM, please follow these steps in ordeR:
+1. Document the Issue
+2. Make Changes
+3. Submit Changes for review
+4. Wait for approval / comments / merge
+
 ## 1.  Document the Issue
 Before working on any code, first check to see if the issue you're addressing has already been reported.  If a similar issue has already been reported, please review the comments, and add any notes you may wish to contribute.
 
@@ -51,6 +57,12 @@ Check for unnecessary whitespace with `git diff --check` before committing.
 
 Changes to ChurchCRM will trigger version number changes in accordance with [Semantic Versioning 2.0.0](http://semver.org/)
 
+### Testing
+
+  All PRs require appropriate tests of each piece of code that is modified.  PRs lacking proper tests will not be merged.  Please see our [testing documentation](https://github.com/ChurchCRM/CRM/wiki/Automated-Testing)  
+  
+  *We are happy to help you write tests, but tests are required.* 
+
 ## 3. Submitting changes
 
 When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
@@ -63,16 +75,10 @@ After feedback has been given we expect responses within two weeks. After two  w
 
 Pull requests are the ___only way___ that code changes may be incorporated into the project.  Any code changes submitted via snippets, zip archives, or other means will be rejected.
 
-## 3.  Merging Changes 
+## 4.  Merging Changes 
 
 "Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.
 
 "Develop" is less strict.  If code is not perfect, but provides adequate functionality, it may be merged into develop with approval from one or more ChurchCRM Project Maintainers.  All known bugs should have new issues opened so that the issues are tracked.
 
 Features should be developed in a separate branch named accordingly before being merged into develop
-
-## 4.  Testing
-
-  All PRs require appropriate tests of each piece of code that is modified.  PRs lacking proper tests will not be merged.  Please see our [testing documentation](https://github.com/ChurchCRM/CRM/wiki/Automated-Testing)  
-  
-  *We are happy to help you write tests, but tests are required.* 
