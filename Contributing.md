@@ -7,57 +7,72 @@ The project welcomes, and depends on, contributions from developers and users in
 - Documentation improvements
 - Bug reports and patch reviews
 
-## First Steps
+# First Steps
 1. Read this whole page "top to bottom."
-2. Introduce yourself in the developer chat at [https://gitter.im/ChurchCRM/CRM](https://gitter.im/ChurchCRM/CRM)
-3. Take a look at the [Open Issues](https://github.com/ChurchCRM/CRM/issues) page.
-  We've made it easy for beginners with the [Good First Bug](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+first+bug%22) Label.  
-  These are issues that should be relatively easy to fix.
-4. Have fun!
+2. Make sure you have a [GitHub account](https://github.com/signup/free)
+3. If you plan on developing the applicaion, install [vagrant](http://docs.churchcrm.io/en/develop/Development/Vagrant/) so you can test your changes in a *safe* environment.
+4. Introduce yourself in the developer chat at [https://gitter.im/ChurchCRM/CRM](https://gitter.im/ChurchCRM/CRM)
+5. Take a look at the [Open Issues](https://github.com/ChurchCRM/CRM/issues) page.
+  We've made it easy for beginners with the [Good First Bug](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+first+bug%22) Label - these are issues that should be relatively easy to fix.
+6. Have fun!
 
-## Getting Started
+# Documentation
 
-* Make sure you have a [GitHub account](https://github.com/signup/free)
-* Submit a ticket for your issue, assuming one does not already exist.
-  * Clearly describe the issue including steps to reproduce when it is a bug.
-  * Make sure you fill in the earliest version that you know has the issue.
-* Fork the repository on GitHub into your personal account.
-* Install [vagrant](http://docs.churchcrm.io/en/develop/Development/Vagrant/) so you can test your changes in a *safe* environment.
+Please familiarize yourself with the [wiki](https://github.com/ChurchCRM/CRM/wiki/Automated-Testing) for the part(s) of code that you're changing.
 
-## Making Changes
+If you are changing something that affects the user interface, please update the appropriate documentation and help files to ensure continued user friendliness of the application.
 
-* Create a topic branch from where you want to base your work.
-  * Use the following logic to determine your branch's base:
-    * For new features, use develop
-    * For bug fixes to existing features, use master
-  * To quickly create a topic branch based on master; `git checkout -b fixes-issue-#<your issue number>`. Please avoid working directly on the `master` branch, as this makes PRs difficult
-* Make commits of logical units.  "Commit Early, Commit Often" is a great motto.
-* Check for unnecessary whitespace with `git diff --check` before committing.
-* Changes to ChurchCRM will trigger version number changes in accordance with [Semantic Versioning 2.0.0](http://semver.org/)
+# Development Workflow - Getting Things Done
 
-## Branching Strategy
-* "Master" branch is evergreen - only peer reviewed, working code should be merged into master.  
-* "Develop" is less strict.  If code is not perfect, but provides adequate functionality, it may be merged into develop.  All known bugs are should have new issues opened so that the issues are tracked.
-*  Features should be developed in a separate branch named accordingly
+## 1.  Document the Issue
+Before working on any code, first check to see if the issue you're addressing has already been reported.  If a similar issue has already been reported, please review the comments, and add any notes you may wish to contribute.
 
-## Testing
+All pull requests *must* pertain to an open issue, and the issue number must be included in the pull request.  Pull requests that are not linked to an issue will be rejected.
 
-  All PRs require appropriate tests of each piece of code that is modified.  PRs lacking proper tests will not be merged.  Please see our [testing documentation](http://docs.churchcrm.io/en/develop/Development/Tests/)  
+If the issue you want to address has not already been reported, first create a new issue.   Include as much detail as you can.  Clearly describe the issue including steps to reproduce when it is a bug.  If possible, use the built-in bug reporter to collect various parameters from your installation.  
+
+Issues should be *very* specific so that code changes remain small and scoped to a particular issue.   Large changes, while sometimes necessary, are generally discouraged.
+
+## 2.  Making Changes
+
+Create a topic branch from where you want to base your work.  This makes it easier to see exactly what you're changing, and allows us to ask questions if necessary.
+
+Use the following logic to determine your branch's base:
+* For new features, use develop
+* For bug fixes to existing features, use master
+
+To quickly create a topic branch based on master; `git checkout -b <bug>/<issue number>-<description>`.  Please note the naming scheme: while not strictly required, it helps to keep things clear.  Please avoid working directly on the `master` branch, as this makes PRs difficult
+
+Make commits of logical units -  Whenever you get a specific piece of code working is a good time to commit.  Include comments about what changes you made in the commit.  
+
+>Commit Early, Commit Often is a great motto.
+
+Check for unnecessary whitespace with `git diff --check` before committing.
+
+Changes to ChurchCRM will trigger version number changes in accordance with [Semantic Versioning 2.0.0](http://semver.org/)
+
+## 3. Submitting changes
+
+When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
+
+If your changes affect the UI/UX, Please include a screenshot or screencast ([LICEcap](http://www.cockos.com/licecap/) is a free animated GIF screen cast application)
+
+The core team looks at Pull Requests on a regular basis.  We are 100% volunteer, so patience is appreciated.
+
+After feedback has been given we expect responses within two weeks. After two  weeks we may close the pull request if it isn't showing any activity.
+
+Pull requests are the ___only way___ that code changes may be incorporated into the project.  Any code changes submitted via snippets, zip archives, or other means will be rejected.
+
+## 3.  Merging Changes 
+
+"Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.
+
+"Develop" is less strict.  If code is not perfect, but provides adequate functionality, it may be merged into develop with approval from one or more ChurchCRM Project Maintainers.  All known bugs should have new issues opened so that the issues are tracked.
+
+Features should be developed in a separate branch named accordingly before being merged into develop
+
+## 4.  Testing
+
+  All PRs require appropriate tests of each piece of code that is modified.  PRs lacking proper tests will not be merged.  Please see our [testing documentation](https://github.com/ChurchCRM/CRM/wiki/Automated-Testing)  
   
   *We are happy to help you write tests, but tests are required.* 
-
-## Submitting Changes
-
-* Push your changes to a topic branch in your fork of the repository.
-* Submit a pull request to the repository in the ChurchCRM organization.
-    * Please include a screenshot or screencast if your changes affect the UI/UX ([LICEcap](http://www.cockos.com/licecap/) is a free animated GIF screen cast application)
-* The core team looks at Pull Requests on a regular basis.
-* After feedback has been given we expect responses within two weeks. After two
-  weeks we may close the pull request if it isn't showing any activity.
-  
-## Documentation
-
-Please familiarize yourself with the [documentation](http://docs.churchcrm.io/en/latest/) for the part(s) of code that you're changing.
-
-* If you're changing anything in the API, please update the API documentation.  
-* If you are changing something that affects the user interface, please update the appropriate documentation and help files to ensure continued user friendliness of the application.
