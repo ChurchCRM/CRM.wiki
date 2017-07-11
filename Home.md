@@ -33,11 +33,11 @@ The application is based on the concepts of people who are members of families a
 * Who can add or change records?
 
 ## Other Open Source code used in this project:
-* [php-google-map-api] (https://github.com/streetlogics/php-google-map-api)
-* [mailchimp-mailchimp-api-php] (https://github.com/horechek/mailchimp-mailchimp-api-php)
-* [Slim Framework] (http://www.slimframework.com/)
-* [AdminLTE] (https://github.com/almasaeed2010/AdminLTE)
-* [FPDF] (http://www.fpdf.org/)
+* [php-google-map-api](https://github.com/streetlogics/php-google-map-api)
+* [mailchimp-mailchimp-api-php](https://github.com/horechek/mailchimp-mailchimp-api-php)
+* [Slim Framework](http://www.slimframework.com/)
+* [AdminLTE](https://github.com/almasaeed2010/AdminLTE)
+* [FPDF](http://www.fpdf.org/)
 
 *	Javascript / DHTML Calendar by Mihai Bazon
 *	DOM Menu by Dan Allen
