@@ -35,10 +35,10 @@ ChurchCRM Supports Localization is 20+ languages.
 * Thai
 * Vietnamese
 
-## The system uses gettext for localization
+## Localization Providers
 
-checkout [GNU gettext Manual](http://www.gnu.org/software/gettext/manual/) 
-
+For PHP server-side code, ChurchCRM uses gettext: [GNU gettext Manual](http://www.gnu.org/software/gettext/manual/) 
+For JavaScript client-side code, ChurchCRM uses i18next: https://www.i18next.com/
 ## Generate Master Localization file 
 
 - ssh into vagrant box 
