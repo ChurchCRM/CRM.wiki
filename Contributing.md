@@ -41,10 +41,12 @@ Issues should be *very* specific so that code changes remain small and scoped to
 
 ### Issue Workflow
 
-Newly reported issues will not be part of a milestone.  The team will try to review issues within 24 hours of being reported.  After the team reviews the issue, we will assign it to either "Backlog" or "On-Deck"
+Newly reported issues will not be part of a milestone.  
 
-  *  Backlog means that the issue or feature request is valid, but is not priority.
-  *  On-Deck means that the issue is under consideration for the upcoming milestones.
+The team will try to review [issues without a milestone](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) within 24 hours of being reported..  After the team reviews the issue, we will assign it to either "Backlog" or "On-Deck"
+
+  *  [Backlog](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog) means that the issue or feature request is valid, but is not priority.
+  *  [On-Deck](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+milestone%3AOn-Deck) means that the issue is under consideration for the upcoming milestones.
 
 When an issue has been resolved, it will be moved to the milestone release which contains the fix.
 
