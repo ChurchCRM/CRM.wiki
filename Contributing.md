@@ -24,7 +24,7 @@ If you are changing something that affects the user interface, please update the
 
 # Development Workflow - Getting Things Done
 
-When contributing to ChurchCRM, please follow these steps in ordeR:
+When contributing to ChurchCRM, please follow these steps in order:
 1. Document the Issue
 2. Make Changes
 3. Submit Changes for review
@@ -38,6 +38,15 @@ All pull requests *must* pertain to an open issue, and the issue number must be 
 If the issue you want to address has not already been reported, first create a new issue.   Include as much detail as you can.  Clearly describe the issue including steps to reproduce when it is a bug.  If possible, use the built-in bug reporter to collect various parameters from your installation.  
 
 Issues should be *very* specific so that code changes remain small and scoped to a particular issue.   Large changes, while sometimes necessary, are generally discouraged.
+
+### Issue Workflow
+
+Newly reported issues will not be part of a milestone.  The team will try to review issues within 24 hours of being reported.  After the team reviews the issue, we will assign it to either "Backlog" or "On-Deck"
+
+  *  Backlog means that the issue or feature request is valid, but is not priority.
+  *  On-Deck means that the issue is under consideration for the upcoming milestones.
+
+When an issue has been resolved, it will be moved to the milestone release which contains the fix.
 
 ## 2.  Making Changes
 
