@@ -1,5 +1,3 @@
-# Users
-
 ## How do I add new Users?
 
 Users can be added by
