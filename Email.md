@@ -14,12 +14,11 @@ Before you can send emails via ChurchCRM email functionality must first be confi
 
 ## Email via _Mailchimp_
 
-The recommended method for mass emailing your members is via MailChimp.
+MailChimp is an email marketing service, It is recommended mass emailing your members. It offers free accounts for up to 2000 users and 20,000 emails a month.
 
-- You must first signup and generate an api key via _Mailchimp_ http://kb.mailchimp.com/accounts/management/about-api-keys
-
-- Add Mailchimp API key to `sMailChimpApiKey` under _"Edit General Settings"_ accessible in the ⚙ (gear) menu.
-
-- Enable newsletter under _"Family View"_ for each family that wishes to be part of the Newsletter
-
-- You can then import the family's email via _Mailchimp_ subscribers
+### What do i need for use MailChimp
+1. Create an Account
+2. [Generate an API Key] (http://kb.mailchimp.com/accounts/management/about-api-keys)
+3. Add the key to the "General Configuration Settings" page, under "sMailChimpApiKey"
+4. Enable newsletter under _"Family View"_ for each family that wishes to be part of the Newsletter
+5. You can then import the family's email via _Mailchimp_ subscribers
