@@ -7,7 +7,7 @@ Swagger Resources:
 *  https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer
 
 
-# ChurchCRM API
+## Current API
 ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
 
 ## People
