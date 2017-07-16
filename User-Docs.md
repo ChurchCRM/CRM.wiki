@@ -7,17 +7,17 @@
 * [Families](Families)
 * [Persons](Persons)
 * [Notes](Notes)
-* [Custom Fields](Custom Fields)
-  *  [Custom Fields Types](Custom Fields Types)
+* [Custom Fields](Custom-Fields)
+  *  [Custom Fields Types](Custom-Fields-Types)
 * [Cart](Cart)
 
 ## Groups
 * [Groups](Groups)
-* [Sunday School](Sunday School)
+* [Sunday School](Sunday-School)
 
 ## Tools
 * [Geographic Utilities](Geographic)
-* [Data Import](Data Import)
+* [Data Import](Data-Import)
 * [Email](Email)
 * [Canvass](Canvass)
 
@@ -29,4 +29,4 @@
 * [Volunteers](Volunteers)
 * [Events](Events)
 * [Properties](Properties)
-* [Reports and Queries](Reports and Queries)
+* [Reports and Queries](Reports-and-Queries)
