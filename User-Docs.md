@@ -1,22 +1,32 @@
+## Administration
 * [Administration](Administration)
-* [Canvass](Canvass)
-* [Cart](Cart)
+* [Users](Users)
+
+## Members
 * [Classifications](Classifications)
+* [Families](Families)
+* [Persons](Persons)
+* [Notes](Notes)
 * [Custom Fields](Custom Fields)
   *  [Custom Fields Types](Custom Fields Types)
+* [Cart](Cart)
+
+## Groups
+* [Groups](Groups)
+* [Sunday School](Sunday School)
+
+## Tools
+* [Geographic Utilities](Geographic)
 * [Data Import](Data Import)
 * [Email](Email)
-* [Events](Events)
-* [Families](Families)
+* [Canvass](Canvass)
+
+## Finances
 * [Finances](Finances)
 * [Fundraiser](Fundraiser)
-* [Geographic Utilities](Geographic)
-* [Groups](Groups)
-* [MailChimp](MailChimp)
-* [Notes](Notes)
-* [Persons](Persons)
+
+## Other
+* [Volunteers](Volunteers)
+* [Events](Events)
 * [Properties](Properties)
 * [Reports and Queries](Reports and Queries)
-* [Sunday School](Sunday School)
-* [Users](Users)
-* [Volunteers](Volunteers)
