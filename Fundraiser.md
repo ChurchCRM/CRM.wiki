@@ -1,4 +1,4 @@
-Fundraiser automation is used for [events](Events.md) where members are buying and selling items and/or services to benefit the church. One example is a goods and services auction, where members donate items and services to be auctioned off. This feature is designed for events where most of the buyers and sellers are in the database.
+Fundraiser automation is used for [events](Events) where members are buying and selling items and/or services to benefit the church. One example is a goods and services auction, where members donate items and services to be auctioned off. This feature is designed for events where most of the buyers and sellers are in the database.
 
 ## How is a fundraiser created?
 
@@ -14,7 +14,7 @@ The fields are:
 
 - **Multiple items: Sell to everyone** If this is enabled many copies of this item may be sold. There will be a count on the buyer's page and the buyer will be charged for whatever count is entered.
 
-- **Donor** The donor is a [person](person.md) in the database.
+- **Donor** The donor is a [person](Person) in the database.
 
 - **Title** This is a very short description of the item.
 

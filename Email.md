@@ -1,6 +1,6 @@
 How to send mass emails from ChurchCRM
 
-Before you can send emails via ChurchCRM email functionality must first be configured. See the [Configuration](Configuration.md) page in the User Guide.
+Before you can send emails via ChurchCRM email functionality must first be configured. See the [Configuration](Configuration) page in the User Guide.
 
 ## To send email from an email client on your PC:
 

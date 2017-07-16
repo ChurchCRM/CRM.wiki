@@ -1,4 +1,4 @@
-A Group is a collection of [People](person.md), all of which occupy Roles within the Group. Groups can be used to represent organization, educational, and social constructs within the church.
+A Group is a collection of [People](Person), all of which occupy Roles within the Group. Groups can be used to represent organization, educational, and social constructs within the church.
 
 For example, a Group may be "Friday Night Bible Study." Roles within this group may be Leader, Assistant Leader, and Member. If 16 people are assigned to this group, 13 may occupy the Role of Member, 2 may occupy the Role of Assistant Leader, and 1 may occupy the Role of Leader.
 
@@ -122,8 +122,8 @@ All People will be added to the Group in that group's Default Role.
 
 Adding group members to the cart is an easy way to add a group of individuals to the cart. Right now, the cart can be used to add individuals to a group. However, in future releases, the cart will be able to make group mailing lists and other features.
 
-For more information, see the [Cart](Cart.md) help topic.
+For more information, see the [Cart](Cart) help topic.
 
 ### How do I assign a Property to a Group?
 
-See the [Properties](Properties.md) help topic.
+See the [Properties](Properties) help topic.

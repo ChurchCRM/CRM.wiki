@@ -6,6 +6,6 @@ After you have created some volunteer types and have associated them with indivi
 
 2. Down at the bottom, click _"Volunteers"_
 
-3. [People](person.md) can be added to the cart after the query identifies them.
+3. [People](Person) can be added to the cart after the query identifies them.
 
 4. Once they are in the cart you can make a mini-directory for contact information, print address labels, etc.

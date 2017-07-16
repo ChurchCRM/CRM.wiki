@@ -1,6 +1,6 @@
 # Reports and Queries
 
-Reports are built-in reports that give specific reports about user information. Queries are pre-built queries on the database that return [individuals](person.md)/[families](families.md).
+Reports are built-in reports that give specific reports about user information. Queries are pre-built queries on the database that return [individuals](Person)/[families](Families).
 
 ## Built in Reports
 
@@ -27,7 +27,7 @@ Reports are built-in reports that give specific reports about user information. 
 - Families to canvass: People in families that are ok to canvass.
 - Class & Attendance Reports
 
-### [Sunday School](Sunday School.md) Reports: Generate class lists and attendance sheets
+### [Sunday School](Sunday-School) Reports: Generate class lists and attendance sheets
 
 - Event Attendance: Generate attendance -AND- non-attendance reports for events
 
@@ -41,9 +41,9 @@ Reports are built-in reports that give specific reports about user information. 
 
 ### Finance Reports
 
-- [Financial Reports](Finances.md): Pledges and Payments
+- [Financial Reports](Finances): Pledges and Payments
 
-- [Canvass Automation](Canvass.md): support for conducting an every-member canvass.
+- [Canvass Automation](Canvass): support for conducting an every-member canvass.
 
 - Pledge comparison: Compare pledges between two fiscal years
 
@@ -54,7 +54,7 @@ A Free-Text Query allows you to run any query on the database. Since ChurchCRM i
 
 ## What is a Cart-Enabled Query?
 
-A [Cart](Cart.md)-Enabled Query is one in which the results of the query can be entered into the cart.
+A [Cart](Cart)-Enabled Query is one in which the results of the query can be entered into the cart.
 
 ## How do I use Cart-Enabled Queries?
 

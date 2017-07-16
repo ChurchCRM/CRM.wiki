@@ -5,4 +5,4 @@ Database diagram created with ```npm run graph-viz```
 
 Generated .dot file is opened with [GraphViz](http://www.graphviz.org)
 
-[Data Dictionary / Database Entity Description](https://github.com/ChurchCRM/CRM/blob/master/generated-datadictionary/default.schema.md)
+[Data Dictionary / Database Entity Description](https://github.com/ChurchCRM/CRM/blob/master/generated-datadictionary/default.schema)

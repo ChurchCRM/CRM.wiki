@@ -1,6 +1,6 @@
 # Custom Fields
 
-Custom Fields allow you to expand the functionality of ChurchCRM beyond the base information that can be stored as a default. Custom fields allow you to personalize the database to meet your specific needs. Custom fields can be added to [persons](person.md), [families](families.md), and [groups](Groups.md). For persons, you could, for example, have a custom field that shows an individual's mentor. For groups, you could have a start and stop date for a group of ushers.
+Custom Fields allow you to expand the functionality of ChurchCRM beyond the base information that can be stored as a default. Custom fields allow you to personalize the database to meet your specific needs. Custom fields can be added to [persons](Person), [families](Families), and [groups](Groups). For persons, you could, for example, have a custom field that shows an individual's mentor. For groups, you could have a start and stop date for a group of ushers.
 
 ## How do I assign Custom Fields?
 
@@ -8,7 +8,7 @@ Custom Fields allow you to expand the functionality of ChurchCRM beyond the base
 
 #### For people and families:
 
-1. Click the ⚙ (gear) icon dropdown menu (see [Administration](Administration.md))
+1. Click the ⚙ (gear) icon dropdown menu (see [Administration](Administration))
   - For people click on _"Edit Custom Person Fields"_
   - For families click on _"Edit Custom Family Fields"_
 2. To add a new field, select the type, a name and the side on which it should appear.
@@ -24,7 +24,7 @@ If this link is not visible, this group may not have group-specific properties e
 
 ## What are the Types?
 
-See the [Types](Types.md) help topic.
+See the [Types](Types) help topic.
 
 ## How do I edit a Custom Field?
 

@@ -1,4 +1,4 @@
-Included in ChurchCRM is a geographic mapping feature that lets you map groups of [people](person.md) or [families](families.md).
+Included in ChurchCRM is a geographic mapping feature that lets you map groups of [people](Person) or [families](Families).
 
 ## How does ChurchCRM know exactly where Families live?
 
