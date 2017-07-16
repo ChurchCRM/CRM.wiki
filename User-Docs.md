@@ -3,7 +3,7 @@
 * [Cart](Cart)
 * [Classifications](Classifications)
 * [Custom Fields](Custom Fields)
-   * [Custom Fields Types](Custom Fields Types)
+  *  [Custom Fields Types](Custom Fields Types)
 * [Data Import](Data Import)
 * [Email](Email)
 * [Events](Events)
