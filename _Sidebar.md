@@ -6,4 +6,5 @@
 * [Features](Features)
 * [Help](Help)
 * [Development](Development)
-* [Database Structure](Database-Structure)
+** [Database Structure](Database-Structure)
+* [User Docs](User-Docs)
