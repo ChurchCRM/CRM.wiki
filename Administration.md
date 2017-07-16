@@ -1,6 +1,5 @@
 The admin menu is accessible by clicking the ⚙ icon in the top right corner (see screenshot).
 
-![Admin (gear) menu](images/gear_menu.png)
 
 ## How do I add new Users?
 
