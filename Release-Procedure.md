@@ -146,6 +146,6 @@
 
   * Create a new branch to merge master into develop
   * Create a PR to get approval for the merge - sometimes regressions can sneak in here, so be careful!
-  * It's common for PO and JS files to see very many conflicts.  In this case, it may be useful to re-run the download script
+  * It's common for PO and JS files to see very many conflicts.  In this case, it may be useful to re-run the download script.  Ensure that the current develop version has terms tagged in POEdtor, or else the files will not be downloaded correctly
   
 
