@@ -56,7 +56,7 @@ half the point of why it was written!
 
 *Also see our [Docker Hub](https://hub.docker.com/r/churchcrm/crm/)*
 
-#FAQ
+# FAQ
 
 ## What if my host doesn't have register_globals turned OFF?
 
