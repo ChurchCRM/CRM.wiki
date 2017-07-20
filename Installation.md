@@ -1,8 +1,4 @@
-## Installation Demo Video
-
-[![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
-
-## ChurchCRM Requirements?
+# ChurchCRM Requirements?
 
 ChurchCRM requires a PHP-compatible Web server (such as Apache), 
 and can run a MySQL database server.  We highly recommend Linux, but the choice is yours. 
@@ -38,13 +34,15 @@ For Debian GNU/Linux users, you should install these packages:
 ChurchCRM can be run entirely with free software.  In fact, that's
 half the point of why it was written!
 
-## What if my host doesn't have register_globals turned OFF?
 
-There is a simple work around if your server does not have register_globals
-turned off. Create a file called ".htaccess" with a simple text editor and 
-insert the following line into that new file:
-	php_flag register_globals off
-Save this file and upload this file into the main ChurchCRM directory.
+# Installation 
+
+[![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
+
+## Also see  
+
+* [System locale](System-locale)
+* [WAMP](WAMP)
 
 
 ## Docker
@@ -58,7 +56,15 @@ Save this file and upload this file into the main ChurchCRM directory.
 
 *Also see our [Docker Hub](https://hub.docker.com/r/churchcrm/crm/)*
 
+#FAQ
 
+## What if my host doesn't have register_globals turned OFF?
+
+There is a simple work around if your server does not have register_globals
+turned off. Create a file called ".htaccess" with a simple text editor and 
+insert the following line into that new file:
+	php_flag register_globals off
+Save this file and upload this file into the main ChurchCRM directory.
 
 
 ## How can I enable the Phar extension?
@@ -86,11 +92,6 @@ Apache is available from www.apache.org
 PHP is available from www.php.net
 
 
-## Also see  
-
-* [System locale](System-locale)
-* [Docker](docker)
-* [WAMP](WAMP)
 
 
 # Debug 
