@@ -2,18 +2,6 @@
 
 [![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
 
-## Docker
-
-* Download and install [docker] (http://www.docker.com) toolbox
-* Docker Pull Command
-
-  ```
-  docker pull churchcrm/crm
-  ```
-
-*Also see our [Docker Hub](https://hub.docker.com/r/churchcrm/crm/)*
-
-
 ## ChurchCRM Requirements?
 
 ChurchCRM requires a PHP-compatible Web server (such as Apache), 
@@ -58,6 +46,21 @@ insert the following line into that new file:
 	php_flag register_globals off
 Save this file and upload this file into the main ChurchCRM directory.
 
+
+## Docker
+
+* Download and install [docker] (http://www.docker.com) toolbox
+* Docker Pull Command
+
+  ```
+  docker pull churchcrm/crm
+  ```
+
+*Also see our [Docker Hub](https://hub.docker.com/r/churchcrm/crm/)*
+
+
+
+
 ## How can I enable the Phar extension?
 
 Some web hosts allow you to selectively enable PHP extensions by the use of a [phprc](http://php.net/manual/en/configuration.php) file.
@@ -93,6 +96,12 @@ PHP is available from www.php.net
 # Debug 
 
 Explore various methods for debugging the ChurchCRM application, including turning on error reporting and enabling app logs.
+
+## Internal Server Error 
+
+As seen in [the following bug report](https://github.com/ChurchCRM/CRM/issues/1059) the fix is to run the following command
+
+`chmod 755 churchcrm/ -R`
 
 ## Error reporting in PHP
 
