@@ -103,3 +103,7 @@ Payments are very similar to pledges.  There are two ways in which payments can 
   5. Use the report layout below for reference:
 
       ![Admin (gear) menu](images/qbdt.png)
+
+## How do I Add a new Deposit Fund?
+
+1.  Click on the gears in the upper right corner.  Click on the right-most settings icon 
