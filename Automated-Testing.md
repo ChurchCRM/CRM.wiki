@@ -87,4 +87,5 @@ Unit testing is not yet fully implemented.
 *  https://www.linkedin.com/pulse/github-travis-ci-saucelabs-connecting-dots-natarajan-cms-cste-
 *  http://mink.behat.org/en/latest/guides/session.html
 *  https://gist.github.com/mnapoli/5848556
-* http://www.tentacode.net/10-tips-with-behat-and-mink
+*  http://www.tentacode.net/10-tips-with-behat-and-mink
+*  http://elnur.pro/use-the-domain-language-in-bdd-features/
