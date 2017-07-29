@@ -21,6 +21,7 @@ MinkExtension provides additional capabilities to Behat
 *  Gherkin
 
 Gherkin is the language used to write the browser automation tests.  It is considered an External Domain Specific Language because it allows a QA developer to write a test for ChurchCRM without any PHP knowledge.  The tests read as "plain English"
+  Syntax Examples: https://gist.github.com/mnapoli/5848556
 
 *  SauceLabs
 
