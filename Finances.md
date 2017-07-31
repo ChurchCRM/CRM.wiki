@@ -107,3 +107,8 @@ Payments are very similar to pledges.  There are two ways in which payments can 
 ## How do I Add a new Deposit Fund?
 
 1.  Click on the gears in the upper right corner.  Click on the right-most settings icon 
+[[images/Finances/funds-1.PNG]]
+
+2.  Select "Edit Donation Funds"
+
+3.  Use the on-screen editor to add / remove donation funds.
