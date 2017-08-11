@@ -67,6 +67,6 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 1. Add new column (plg_PerID) to pledge_plg table after plg_FamID
 2. Iterate through each pledge
   * Lookup family, Identify Head of Household PerID
-  * If no HOH, create new person in family "Default"
+    * If no HOH, create new person in family "Default"
   * Store HOH PerID in plg_PerID
 3. Remove column plg_FamID 
