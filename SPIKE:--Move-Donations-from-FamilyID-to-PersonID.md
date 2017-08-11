@@ -36,6 +36,8 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * CanvassUtilities.php
 * FamilyView.php
 * FinancialService.php
+* FinancialReports.php
+
 
 # ORM Models Affected
 * Family
