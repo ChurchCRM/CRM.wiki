@@ -10,6 +10,8 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * PersonView is updated to display the person's giving (borrow logic from existing FamilyView)
 * Split-Fund donations remain intact (i.e. a single payment can be split between multiple donation funds)
 * All donation database interactions are handled via the ORM.  All Legacy SQL Concatenated strings are removed.
+* Permissions are respected
+   - Only members with bFinance, or self are able to see donations.
 
 
 # Related Issues
