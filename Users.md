@@ -37,7 +37,7 @@ Users can be edited by clicking on _"Edit Users"_ in the Admin ⚙ menu. A list 
 
 New users will receive an email containing their username and initial password.
 
-The first time a new user logs in, they will be prompted to change their password.
+The first time a new user logs in, they will be forced to change their password.
 
 ## Password Change Behavior
 
