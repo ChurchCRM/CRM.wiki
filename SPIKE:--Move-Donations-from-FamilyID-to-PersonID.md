@@ -2,8 +2,8 @@
 Donations are currently tracked by the giving family.  This causes difficulty with IRS reporting of donations made by members living in the same household, but filing taxes separately.
 
 # Related Issues
-* #336
-* #612
+* [#336](../issues/336)
+* [#612](../issues/612)
 * #1993
 * #2563
 * #2585
