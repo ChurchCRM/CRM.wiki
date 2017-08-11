@@ -4,10 +4,10 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 # Related Issues
 * [#336](../issues/336)
 * [#612](../issues/612)
-* #1993
-* #2563
-* #2585
-* #2972
+* [#1993](../issues/1993)
+* [#2563](../issues/2563)
+* [#2585](../issues/2585)
+* [#2972](../issues/2972)
 
 # Tables Affected:
 * autopayment_aut
