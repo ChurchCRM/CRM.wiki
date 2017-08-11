@@ -1,6 +1,16 @@
 # Synopsis
 Donations are currently tracked by the giving family.  This causes difficulty with IRS reporting of donations made by members living in the same household, but filing taxes separately.
 
+# Success Criteria
+* All pledges (past and future) are assigned to a person, not a family
+* Tax reports are updated to reflect individuals, not families
+* A Family Giving report is created to show a family's total giving
+* PledgeEditor is updated to allow person entry, not family entry
+* FamilyView is updated to display family's total giving across all members
+* PersonView is updated to display the person's giving (borrow logic from existing FamilyView)
+* Split-Fund donations remain intact (i.e. a single payment can be split between multiple donation funds)
+
+
 # Related Issues
 * [#336](../issues/336)
 * [#612](../issues/612)
@@ -9,7 +19,7 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * [#2585](../issues/2585)
 * [#2972](../issues/2972)
 
-# Tables Affected:
+# Related Tables:
 * autopayment_aut
 * deposit_dep
 * donationfund_fun
@@ -45,3 +55,12 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * Pledge
 * Deposit
 * DonationFund
+
+# Pain Points
+* pledge_plg uses "groupkey" to "group" split pledges across different funds.  This key includes the family id.
+
+
+
+# Plan
+## Database Structure
+1. 
