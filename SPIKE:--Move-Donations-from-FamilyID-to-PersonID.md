@@ -62,6 +62,7 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 # Pain Points
 * pledge_plg uses "groupkey" to "group" split pledges across different funds.  This key includes the family id.  Will need a migration script to update these group keys.
    -  GroupKey is a string concatenation of ```$methodSpecificID.'|'.$uniqueNum.'|'.$famID.'|'.$fundIDs.'|'.$date;``` as defined in https://github.com/ChurchCRM/CRM/blob/master/src/Include/Functions.php#L1873
+*  This database migration will be complex, and possibly beyond what's reasonable within MySQL.  A PHP-based upgrade script will probably be necessary.  Tracking in [#2983](../issues/2983)
 
 
 # Plan
