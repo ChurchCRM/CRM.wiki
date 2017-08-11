@@ -57,7 +57,7 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * DonationFund
 
 # Pain Points
-* pledge_plg uses "groupkey" to "group" split pledges across different funds.  This key includes the family id.
+* pledge_plg uses "groupkey" to "group" split pledges across different funds.  This key includes the family id.  Will need a migration script to update these group keys.
 
 
 
