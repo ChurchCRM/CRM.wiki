@@ -18,7 +18,7 @@ ChurchCRM adds the following features to the previous generations of the project
 
   * [Charles Crossan](http://www.ccrossan.com)
   * [George Dawoud](http://blog.dawouds.com/)
-  * [See other contributors] (https://github.com/ChurchCRM/CRM/graphs/contributors)
+  * [See other contributors](https://github.com/ChurchCRM/CRM/graphs/contributors)
 
 ## Getting started
 
