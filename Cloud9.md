@@ -13,5 +13,29 @@ Since our repo is storied in github, this is the best way to login to your Cloud
  - git URL: git@github.com:ChurchCRM/CRM.git
  - template: PHP
 
-# 4. 
+# 4. Setup Apache 
 
+using the bash tab on the bottom type the following commands
+
+- backup old Apache config:  `sudo mv /etc/apache2/sites-enabled/001-cloud9.conf  /etc/apache2/sites-enabled/001-cloud9.conf.old`
+- copy new config file that update the root to `src` and changes the php log file location
+ `sudo cp ./cloud9/001-cloud9.conf /etc/apache2/sites-enabled/001-cloud9.conf`
+
+# 5. Upgrade PHP
+
+- change script to executable `chmod +x ./cloud9/upgradePhp7.sh` 
+- upgrade PHP packages `./cloud9/upgradePhp7.sh`
+- verify php version to be 7+ `php --version`
+
+# 6. Download and gen project files.
+
+- copy your own config files `cp BuildConfig.json.example BuildConfig.json`
+- update the json file with your own API keys from github and POEditor.com
+- NPM install `npm install`
+- update composer `npm run composer-update`
+
+# 7. Setup DB
+
+Cloud9 by default shuts down mysql unless un start the project
+- click the `run project` button
+- 
