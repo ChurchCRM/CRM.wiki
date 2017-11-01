@@ -26,8 +26,7 @@ using the bash tab on the bottom type the following commands
 - upgrade PHP packages
   - `chmod +x ./cloud9/upgradePhp7.sh` 
   - `./cloud9/upgradePhp7.sh`
-  - until the [PR](https://github.com/ChurchCRM/CRM/pull/3159) is merge please run this also `sudo apt-get install php7.0-xml`
-- verify php version to be 7+ `php --version`
+  - verify php version to be 7+ `php --version`
 
 # 6. Download and gen project files.
 
