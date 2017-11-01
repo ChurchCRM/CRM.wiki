@@ -23,8 +23,9 @@ using the bash tab on the bottom type the following commands
 
 # 5. Upgrade PHP
 
-- change script to executable `chmod +x ./cloud9/upgradePhp7.sh` 
-- upgrade PHP packages `./cloud9/upgradePhp7.sh`
+- upgrade PHP packages
+  - `chmod +x ./cloud9/upgradePhp7.sh` 
+  - `./cloud9/upgradePhp7.sh`
 - verify php version to be 7+ `php --version`
 
 # 6. Download and gen project files.
@@ -33,9 +34,12 @@ using the bash tab on the bottom type the following commands
 - update the json file with your own API keys from github and POEditor.com
 - NPM install `npm install`
 - update composer `npm run composer-update`
+- gen ORM classes `npm run orm-gen`
 
-# 7. Setup DB
+# 7. Setup DB / tools
 
 Cloud9 by default shuts down mysql unless un start the project
 - click the `run project` button
-- 
+- run bootstrap script
+  - `chmod +x ./cloud9/bootstrap.sh`
+  - `./cloud9/bootstrap.sh`
