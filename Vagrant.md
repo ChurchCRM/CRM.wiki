@@ -1,5 +1,3 @@
-Steps
-
 ### 1. Prerequisites
 
 Install the following prerequisite applications:
