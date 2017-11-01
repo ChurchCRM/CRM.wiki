@@ -8,4 +8,6 @@
 * [Help](Help)
 * [Development](Development)
   * [Database Structure](default.schema)
+  * [Vagrant](Vagrant)
+  * [Cloud9](Cloud9)
 * [User Docs](User-Docs)
