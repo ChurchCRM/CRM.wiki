@@ -7,7 +7,7 @@ Since our repo is storied in github, this is the best way to login to your Cloud
 
 # 3. Create a workspace
 
-- Workspace name: ChurchCRM
+- Workspace name: `churchcrm`
 - Hosted WorkSpace:
  - Private  (you get 1 free private workspace)
  - git URL: git@github.com:ChurchCRM/CRM.git
@@ -27,7 +27,7 @@ using the bash tab on the bottom type the following commands
   - `chmod +x ./cloud9/upgradePhp7.sh` 
   - `./cloud9/upgradePhp7.sh`
   - verify php version to be 7+ `php --version`
-
+  - upload_max_file needs to be increased in /etc/php/7.0/apache2/php.ini if you are testing large image uploads.
 # 6. Download and gen project files.
 
 - copy your own config files `cp BuildConfig.json.example BuildConfig.json`
@@ -43,3 +43,11 @@ Cloud9 by default shuts down mysql unless un start the project
 - run bootstrap script
   - `chmod +x ./cloud9/bootstrap.sh`
   - `./cloud9/bootstrap.sh`
+
+# 8. Setup app
+- visit the url in the apache run tab
+- ChurchCRM File Integrity Check will be marked as failed. This seems to be expected as we are building new files.
+- keep urls as the defaults 
+- db connections are 
+  - localhost for server 
+  - churchcrm for user/password/db
