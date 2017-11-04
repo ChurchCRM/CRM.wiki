@@ -28,6 +28,16 @@ ChurchCRM is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork f
 2. [Cloud9](Cloud9) 
 
 
-
 ## Directly on box
  * Node may be named incorrectly if installed from apt https://github.com/nodejs/node-v0.x-archive/issues/3911
+
+# eMail Testing
+
+## mailcatcher 
+
+needs to installed on your system 
+
+## mailtrap.io
+
+SaaS offering. 
+
