@@ -52,7 +52,7 @@ Cloud9 by default shuts down mysql unless un start the project
   - localhost for server 
   - churchcrm for user/password/db
 
-# 9b Setup email SMTP Server 
+# 9 Setup email SMTP Server 
 
 - `gem install mailcatcher`
 - `mailcatcher --http-ip $IP --http-port 8081`
