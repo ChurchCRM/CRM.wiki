@@ -58,13 +58,13 @@ Cloud9 by default shuts down mysql unless un start the project
 - `mailcatcher --http-ip $IP --http-port 8081`
 
 In the setting update the following values in the Settings:
-sSMTPHost: "127.0.0.1:1025"
-bSMTPAuth: "False"
+- sSMTPHost: "127.0.0.1:1025"
+- bSMTPAuth: "False"
  
 # 9b use mailtrap.io 
 
 - signup for an account on `mailtrap.io`
 
 In the setting update the following values in the Settings:
-sSMTPHost: "XXXX"
-bSMTPAuth: "XXX"
+- sSMTPHost: "XXXX"
+- bSMTPAuth: "XXX"
