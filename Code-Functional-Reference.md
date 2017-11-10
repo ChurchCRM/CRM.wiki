@@ -21,7 +21,12 @@ Sometimes you just need a 10,000 foot "birds eye view" of what's going on inside
     *  These classes are automatically generated at build time, and are located at src/ChurchCRM/model/*
   *  As of 2.4.0, there is still a lot of legacy code that relies on direct calls to SQL.  These should all be replaced by ORM calls.
 
+Base Model generation looks like this:
+```
 
+Model.xml ---> (/propel/propel.php) ----|---> /src/ChurchCRM/model/ChurchCRM/Base
+                                        |---> /src/ChurchCRM/model/ChurchCRM/Map
+```
 ### Legacy Code
 
   There is a lot of legacy code that obscures the line between logic and page rendering.  Wherever possible, program / business logic shoudl be separate from page rendering.
