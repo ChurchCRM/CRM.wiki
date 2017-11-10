@@ -21,7 +21,7 @@ Sometimes you just need a 10,000 foot "birds eye view" of what's going on inside
     *  These classes are automatically generated at build time, and are located at src/ChurchCRM/model/*
   *  As of 2.4.0, there is still a lot of legacy code that relies on direct calls to SQL.  These should all be replaced by ORM calls.
 
-Base Model generation looks like this:
+[schema.xml](https://github.com/ChurchCRM/CRM/blob/master/propel/schema.xml) is used to automatically generate the base model like this:
 ```
 
 /propel/schema.xml ---> (/propel/propel.php) ----|---> /src/ChurchCRM/model/ChurchCRM/Base
