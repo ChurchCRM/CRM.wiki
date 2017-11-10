@@ -2,6 +2,7 @@
 * [Contributing](Contributing)
   *  [Issue Workflow](https://github.com/ChurchCRM/CRM/wiki/Contributing#issue-workflow)
   *  [Release Procedure](Release-Procedure)
+  *  [Code Functional Reference](Code-Functional-Reference)
 * [Localization](Localization)
 * [Installation](Installation)
 * [Features](Features)
