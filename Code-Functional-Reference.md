@@ -27,6 +27,13 @@ Sometimes you just need a 10,000 foot "birds eye view" of what's going on inside
 /propel/schema.xml ---> (/propel/propel.php) ----|---> /src/ChurchCRM/model/ChurchCRM/Base
                                                  |---> /src/ChurchCRM/model/ChurchCRM/Map
 ```
+
+To debug the ORM queries, you can use syntax similar to the following:
+```
+$rawSql = (new BookQuery)::create()->filterById(25)->toString();
+```
+[Source](https://stackoverflow.com/questions/16336472/propel-get-raw-sql-from-query-object)
+
 ### Legacy Code
 
   There is a lot of legacy code that obscures the line between logic and page rendering.  Wherever possible, program / business logic shoudl be separate from page rendering.
