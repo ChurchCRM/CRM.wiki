@@ -24,8 +24,8 @@ Sometimes you just need a 10,000 foot "birds eye view" of what's going on inside
 Base Model generation looks like this:
 ```
 
-Model.xml ---> (/propel/propel.php) ----|---> /src/ChurchCRM/model/ChurchCRM/Base
-                                        |---> /src/ChurchCRM/model/ChurchCRM/Map
+/propel/schema.xml ---> (/propel/propel.php) ----|---> /src/ChurchCRM/model/ChurchCRM/Base
+                                                 |---> /src/ChurchCRM/model/ChurchCRM/Map
 ```
 ### Legacy Code
 
