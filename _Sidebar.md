@@ -1,5 +1,5 @@
 * [Home](Home)
-* [FAQ](FAQ)
+* [FAQs](FAQs)
 * [Contributing](Contributing)
   *  [Issue Workflow](https://github.com/ChurchCRM/CRM/wiki/Contributing#issue-workflow)
   *  [Release Procedure](Release-Procedure)
