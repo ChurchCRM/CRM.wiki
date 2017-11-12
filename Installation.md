@@ -6,11 +6,26 @@ As for PHP and MySQL, we do
 have the following requirements:
 
 1. PHP   
-      * Version 7.0 or greater
-      * GD enabled
-      * PEAR enabled
-      * gettext enabled
-      * register_globals turned OFF (see below)
+ * Version 7.0 or greater
+ * The following php extentions 
+   * php-curl
+   * php-cli 
+   * php-dev 
+   * php-gd 
+   * php-intl 
+   * php-mcrypt 
+   * php-json 
+   * php-mysql 
+   * php-opcache 
+   * php-bcmath 
+   * php-mbstring 
+   * php-soap 
+   * php-xml 
+   * php-zip
+     
+
+ * gettext enabled
+ * register_globals turned OFF (see below)
       * Phar extension must be enabled.
 
 2. MySQL 
