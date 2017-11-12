@@ -26,11 +26,11 @@ Update the copy of [Include\Config.php](https://github.com/ChurchCRM/CRM/blob/ma
 
 also see a listing of all [PHP error reporting]( http://php.net/manual/en/errorfunc.constants.php) that can be use
 
-# Debug 
+## Debug 
 
 Explore various methods for debugging the ChurchCRM application, including turning on error reporting and enabling app logs.
 
-Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up the admin to clean files. 
+Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up to the admin to clean files. 
 
 
 
