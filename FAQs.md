@@ -11,3 +11,26 @@ see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/001-cloud9.conf](https:
 ## How do i upgrade my VM to php 7
 
 see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh](https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh)
+
+## Internal Server Error 
+
+As seen in [the following bug report](https://github.com/ChurchCRM/CRM/issues/1059) the fix is to run the following command
+
+`chmod 755 churchcrm/ -R`
+
+## Error reporting in PHP
+
+Update the copy of [Include\Config.php](https://github.com/ChurchCRM/CRM/blob/master/src/Include/Config.php.example) file change line 56 
+
+`error_reporting(E_ERROR);` to `error_reporting(E_ALL);`
+
+also see a listing of all [PHP error reporting]( http://php.net/manual/en/errorfunc.constants.php) that can be use
+
+# Debug 
+
+Explore various methods for debugging the ChurchCRM application, including turning on error reporting and enabling app logs.
+
+Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up the admin to clean files. 
+
+
+
