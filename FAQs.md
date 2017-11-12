@@ -12,7 +12,7 @@ see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/001-cloud9.conf](https:
 
 see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh](https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh)
 
-## Internal Server Error 
+## Internal Server Error 500
 
 As seen in [the following bug report](https://github.com/ChurchCRM/CRM/issues/1059) the fix is to run the following command
 
