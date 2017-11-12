@@ -1,13 +1,17 @@
+# Installation 
+
+[![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
+
 # ChurchCRM Requirements?
 
-ChurchCRM requires a PHP-compatible Web server (such as Apache), 
+ChurchCRM requires a PHP-compatible Web server (such as Apache) 
 and can run a MySQL database server.  We highly recommend Linux, but the choice is yours. 
 As for PHP and MySQL, we do
 have the following requirements:
-
-1. PHP   
- * Version 7.0 or greater
- * The following php extentions 
+  
+## PHP 
+ * PHP Version 7.0 or greater
+ * Certain PHP modules (sometimes referred to as extensions) must be enabled:
    * php-curl
    * php-cli 
    * php-dev 
@@ -23,42 +27,42 @@ have the following requirements:
    * php-xml 
    * php-zip
      
-
  * gettext enabled
  * register_globals turned OFF (see below)
-      * Phar extension must be enabled.
+ * Phar extension must be enabled.
 
-2. MySQL 
+## MySQL Server
       * Version 5.5 or greater
 
-Certain PHP modules (sometimes referred to as extensions) must be enabled:
-'mysql' and 'gd' version 2 or higher.  On some platforms, you may need to
-install specific packages for these modules.
+## WebServer
+  * We are tested on apache2 with the following settings.
+    
+```
+<VirtualHost *:8080>
+    DocumentRoot /home/ubuntu/workspace/src
+    ServerName https://${C9_HOSTNAME}:443
 
-For Debian GNU/Linux users, you should install these packages:
-+ httpd
-+ mysql-server
-+ php
-+ php-gd
-+ php-mcrypt
-+ php-mysql
-+ php-mbstring
-+ php-pear
-+ php-phar
+    LogLevel info
 
-ChurchCRM can be run entirely with free software.  In fact, that's
-half the point of why it was written!
+    ErrorLog /home/ubuntu/workspace/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
 
+    <Directory /home/ubuntu/workspace>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
 
-# Installation 
+ServerName https://${C9_HOSTNAME}
+# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 
-[![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
+```
 
 ## Also see  
 
 * [System locale](System-locale)
 * [WAMP](WAMP)
-
 
 ## Docker
 
@@ -75,7 +79,7 @@ half the point of why it was written!
 
 ## What if my host doesn't have register_globals turned OFF?
 
-There is a simple work around if your server does not have register_globals
+There is a simple workaround if your server does not have register_globals
 turned off. Create a file called ".htaccess" with a simple text editor and 
 insert the following line into that new file:
 	php_flag register_globals off
@@ -85,7 +89,7 @@ Save this file and upload this file into the main ChurchCRM directory.
 ## How can I enable the Phar extension?
 
 Some web hosts allow you to selectively enable PHP extensions by the use of a [phprc](http://php.net/manual/en/configuration.php) file.
-If your web host does not enable Phar by default, and allows the use of phprc files,
+If your web host does not enable Phar by default and allows the use of phprc files,
 you can add the following to your phprc file:
 ```
 extension=phar.so
@@ -105,9 +109,6 @@ Where do I get a MySQL database and Apache web server?
 MySQL is available from www.mysql.com
 Apache is available from www.apache.org
 PHP is available from www.php.net
-
-
-
 
 # Debug 
 
