@@ -7,6 +7,7 @@
 * [Installation](Installation)
   * [FAQs](FAQs)
   * [WAMP](WAMP)
+* [Upgrade](Upgrade)
 * [Features](Features)
 * [Help](Help)
 * [Development](Development)
