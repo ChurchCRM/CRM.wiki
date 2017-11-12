@@ -6,6 +6,7 @@
 * [Localization](Localization)
 * [Installation](Installation)
   * [FAQs](FAQs)
+  * [WAMP](WAMP)
 * [Features](Features)
 * [Help](Help)
 * [Development](Development)
