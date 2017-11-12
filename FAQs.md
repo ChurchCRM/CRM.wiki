@@ -34,3 +34,21 @@ Enable the logs in the System Settings, the default value is INFO but you may wa
 
 
 
+## What if my host doesn't have register_globals turned OFF?
+
+There is a simple workaround if your server does not have register_globals
+turned off. Create a file called ".htaccess" with a simple text editor and 
+insert the following line into that new file:
+	php_flag register_globals off
+Save this file and upload this file into the main ChurchCRM directory.
+
+
+## How can I enable the Phar extension?
+
+Some web hosts allow you to selectively enable PHP extensions by the use of a [phprc](http://php.net/manual/en/configuration.php) file.
+If your web host does not enable Phar by default and allows the use of phprc files,
+you can add the following to your phprc file:
+```
+extension=phar.so
+```
+
