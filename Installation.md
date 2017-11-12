@@ -77,7 +77,7 @@ ServerName https://${C9_HOSTNAME}
 
 # FAQ
 
-see [FAQ](FAQ)
+see [FAQs](FAQs)
 
 
 
