@@ -7,3 +7,7 @@ Please check whether mod_rewrite is working on your server.  In addition, read t
 ## Apache2 VirtualHost Config
 
 see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/001-cloud9.conf](https://github.com/ChurchCRM/CRM/blob/master/cloud9/001-cloud9.conf) for the config used by our cloud9 dev system.
+
+## How do i upgrade my VM to php 7
+
+see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh](https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh)
