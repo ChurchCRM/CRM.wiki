@@ -32,10 +32,10 @@ have the following requirements:
  * Phar extension must be enabled.
 
 ## MySQL Server
-      * Version 5.5 or greater
+  Version 5.5 or greater
 
 ## WebServer
-  * We are tested on apache2 with the following settings.
+  We are tested on apache2 with the following settings.
     
 ```
 <VirtualHost *:8080>
@@ -130,8 +130,9 @@ also see a listing of all [PHP error reporting]( http://php.net/manual/en/errorf
 
 ## Enable Debug Logs
 
-Update the copy of [Include\Config.php](https://github.com/ChurchCRM/CRM/blob/master/src/Include/Config.php.example) file change line 62/63
-to uncomment, remove `//`. Also ensure you have access to the location of the logs.
+Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up the admin to clean files. 
+
+
 
 
 
