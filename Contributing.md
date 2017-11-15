@@ -1,3 +1,5 @@
+
+
 # How to contribute
 We love to hear ideas from other ChurchInfo and ChurchCRM users!  It's what makes this platform so great and versatile.  If you have an idea to contribute, please take a few moments to share it with us!
 
