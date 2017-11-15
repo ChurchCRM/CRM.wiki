@@ -43,7 +43,7 @@ Issues should be *very* specific so that code changes remain small and scoped to
 
 Newly reported issues will not be part of a milestone.  
 
-The team will try to review [issues without a milestone](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) within 24 hours of being reported..  After the team reviews the issue, we will assign it to either "Backlog" or "On-Deck"
+The team will try to review [issues without a milestone](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) within 7 days of being reported..  After the team reviews the issue, we will assign it to either "Backlog" or "On-Deck"
 
   *  [Backlog](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog) means that the issue or feature request is valid, but is not priority.
   *  [On-Deck](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+milestone%3AOn-Deck) means that the issue is under consideration for the upcoming milestones.
@@ -54,15 +54,11 @@ When an issue has been resolved, it will be moved to the milestone release which
 
 Create a topic branch from where you want to base your work.  This makes it easier to see exactly what you're changing, and allows us to ask questions if necessary.
 
-Use the following logic to determine your branch's base:
-* For new features, use develop
-* For bug fixes to existing features, use master
-
-To quickly create a topic branch based on master; `git checkout -b <bug>/<issue number>-<description>`.  Please note the naming scheme: while not strictly required, it helps to keep things clear.  Please avoid working directly on the `master` branch, as this makes PRs difficult
+To quickly create a topic branch based on master; `git checkout -b <bug>/<issue number>-<description>`.  Please note the naming scheme. Please avoid working directly on the `master` branch, as this makes PRs difficult
 
 Make commits of logical units -  Whenever you get a specific piece of code working is a good time to commit.  Include comments about what changes you made in the commit.  
 
->Commit Early, Commit Often is a great motto.
+> Commit Early, Commit Often is a great motto.
 
 Check for unnecessary whitespace with `git diff --check` before committing.
 
@@ -80,7 +76,7 @@ When you're confident that the changes you've made are ready to be incorporated 
 
 If your changes affect the UI/UX, Please include a screenshot or screencast ([LICEcap](http://www.cockos.com/licecap/) is a free animated GIF screen cast application)
 
-The core team looks at Pull Requests on a regular basis.  We are 100% volunteer, so patience is appreciated.
+The core team looks at Pull Requests on a regular basis.  We are 100% volunteer, so your patience is appreciated.
 
 After feedback has been given we expect responses within two weeks. After two  weeks we may close the pull request if it isn't showing any activity.
 
@@ -88,8 +84,4 @@ Pull requests are the ___only way___ that code changes may be incorporated into 
 
 ## 4.  Merging Changes 
 
-"Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.
-
-"Develop" is less strict.  If code is not perfect, but provides adequate functionality, it may be merged into develop with approval from one or more ChurchCRM Project Maintainers.  All known bugs should have new issues opened so that the issues are tracked.
-
-Features should be developed in a separate branch named accordingly before being merged into develop
+"Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.  After code is merged to master, a release should occur within 7 days.
