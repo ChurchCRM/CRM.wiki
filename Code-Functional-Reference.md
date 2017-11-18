@@ -34,6 +34,16 @@ $rawSql = (new BookQuery)::create()->filterById(25)->toString();
 ```
 [Source](https://stackoverflow.com/questions/16336472/propel-get-raw-sql-from-query-object)
 
+#### Changes to the DB Schema
+  
+Any change to the db schema must increment the _minor_ revision number by one. (i.e: 2.x.0.).
+
+Schema changes must be applied to:
+*  The UI pages that reference the changes
+*  The Schema.xml document used to generate the ORM
+*  The Install.sql file used for initial installation
+*  The Upgrade.sql file to be used during the upgrade of existing installations.
+
 ### Legacy Code
 
   There is a lot of legacy code that obscures the line between logic and page rendering.  Wherever possible, program / business logic shoudl be separate from page rendering.
