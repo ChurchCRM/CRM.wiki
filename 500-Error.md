@@ -20,6 +20,8 @@ By Default, zip file does not carry the correct file pers. After you unzip the f
 
 `chmod 755 churchcrm/ -R`
 
+[cPanel File Manager does not allow for recursive permission update...](https://stackoverflow.com/questions/36170381/change-change-mode-of-all-files-and-folders-in-cpanel-at-once) 
+
 ## Check cPanal Logs for Errors
 
 cPanal Should have a section to review your hosting Errors. 
