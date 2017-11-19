@@ -12,3 +12,18 @@ More information about this error may be available in the server error log.
 Additionally, a 500 Internal Server Error error was encountered while trying to use an ErrorDocument to handle the request.
 ```
 
+# If you see this before the Setup Screens.
+
+## File Perms
+
+By Default, zip file does not carry the correct file pers. After you unzip the file on the server run the following command.
+
+`chmod 755 churchcrm/ -R`
+
+## Check cPanal Logs for Errors
+
+cPanal Should have a section to review your hosting Errors. 
+
+## Check VM php Errors for issues.
+
+if you running your own VM system, the PHP logs will include Error, please review them.
