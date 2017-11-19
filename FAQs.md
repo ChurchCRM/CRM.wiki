@@ -24,7 +24,7 @@ Update the copy of [Include\Config.php](https://github.com/ChurchCRM/CRM/blob/ma
 
 `error_reporting(E_ERROR);` to `error_reporting(E_ALL);`
 
-also see a listing of all [PHP error reporting]( http://php.net/manual/en/errorfunc.constants.php) that can be use
+also, see a listing of all [PHP error reporting]( http://php.net/manual/en/errorfunc.constants.php) that can be used
 
 ## Debug 
 
