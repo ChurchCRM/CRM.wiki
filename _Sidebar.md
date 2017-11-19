@@ -6,6 +6,7 @@
 * [Localization](Localization)
 * [Installation](Installation)
   * [FAQs](FAQs)
+  * [500 Error](500-Error)
   * [WAMP](WAMP)
 * [Upgrade](Upgrade)
 * [Features](Features)
