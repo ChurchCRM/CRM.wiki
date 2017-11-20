@@ -18,6 +18,7 @@ You can also create free-form text fields allowing you to identify the type of i
 3.	Make your entries and choose *Save Changes*.
 
 **Example**
+
 You want to create an event type to support the "Newcomers' Lunch" you host once in a while at your church. The lunch doesn't take place on a regular basis, and you want to be able to see the number of regular churchgoers (whether they are members or not) as well as newcomers who attended this lunch.
 
 To do this, you will add a new event type and make the following settings:
