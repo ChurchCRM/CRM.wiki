@@ -5,7 +5,9 @@ Once an event is created, you can:
 - Manage child care security by checking children in and out of classrooms
 
 ## Creating an Event Type
-Event types define the parameters for events you will create in the future, such as the recurrence frequency, the default start time, and the member classification you wish to track.
+Event types behave like templates which define the parameters for events you will create in the future. Event types allow you to set details such as the recurrence frequency and the default start time an event can have. 
+
+You can also create free-form text fields allowing you to identify the type of individuals you would like to count for the purpose of attendance. These fields are arbitrary, carry no inherent meaning, and possess no relationship with the ChurchCRM database itself. 
 
 **To create an event type:**
 
@@ -14,6 +16,16 @@ Event types define the parameters for events you will create in the future, such
 2.	Choose *Add Event Type*.
 
 3.	Make your entries and choose *Save Changes*.
+
+**Example**
+You want to create an event type to support the "Newcomers' Lunch" you host once in a while at your church. The lunch doesn't take place on a regular basis, and you want to be able to see the number of regular churchgoers (whether they are members or not) as well as newcomers who attended this lunch.
+
+To do this, you will add a new event type and make the following settings:
+
+- **Event Type Name**: Newcomers' Lunch
+- **Recurrence Pattern**: None
+- **Default Start Time**: 12:30PM
+- **Attendance Counts**: Regular Churchgoers, Newcomers
 
 ## Creating an Event
 Events inherit some properties from event types.  You can additionally define the event title, description, date range, event sermon (if any), and status.
