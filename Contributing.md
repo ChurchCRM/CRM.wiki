@@ -84,7 +84,7 @@ After feedback has been given we expect responses within two weeks. After two  w
 
 Pull requests are the ___only way___ that code changes may be incorporated into the project.  Any code changes submitted via snippets, zip archives, or other means will be rejected.
 
-### Branches
+### Personal Branches
 All unreleased code within organizational repositories should not be used in production. All branches in the ChurchCRM organization are subject to modification by organization members.  
 
 If you require a personal branch that is not to be modified by ChurchCRM maintainers, please [Create a Fork](https://help.github.com/articles/fork-a-repo/) of the project in your own GitHub account. You can still create pull requests to the core project from your fork. We cannot guarantee compatibility with future release from personal forks.
