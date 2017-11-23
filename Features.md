@@ -22,7 +22,7 @@
 * [Backup / Restore](Backup-Restore) 
 * [Canvass](Canvass)
 * [Localization](Localization) 
-* User Management
+* [User Management](Users)
 
 # External Integration
 
