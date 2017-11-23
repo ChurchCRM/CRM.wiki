@@ -1,26 +1,26 @@
 ## Core Features
 
 * Congregation Management
-    * Families
-    * Persons 
+    * [Families](Families)
+    * [Persons](Persons) 
     * Self Registration
     * Online Verification 
-    * Notes
-    * Properties
-* Finance 
+    * [Notes](Notes)
+    * [Properties](Properties)
+* [Finances](Finances)
     * Donations
     * Envelope
     * Deposits
-* Events
-* Groups
+* [Events](Events)
+* [Groups](Groups)
 * Sunday School
 * Calendar
-* Fundraiser
-* Reports
-* Volunteers
+* [Fundraiser](Fundraiser)
+* [Reports and Queries](Reports-and-Queries)
+* [Volunteers](Volunteers)
 * Data Import / Export 
 * [Backup / Restore](Backup-Restore) 
-* Canvass
+* [Canvass](Canvass)
 * [Localization](Localization) 
 * User Management
 
