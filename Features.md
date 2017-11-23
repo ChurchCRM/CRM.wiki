@@ -26,5 +26,6 @@
 
 # External Integration
 
-* [Mailchimp](http://mailchimp.com) 
+* [Email](Email)
+  * [Mailchimp](http://mailchimp.com) 
 * [Gravatar](http://gravatar.com)
