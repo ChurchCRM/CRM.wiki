@@ -8,14 +8,14 @@ The Cart is user- and session-specific. Every User has his or her own Cart, and 
 
 On the top menu, second row, right side, a real-time counter will tell you how many records you have in the Cart. This counter will go up or down as you add or remove records.
 
-To see the actual records in your Cart, click on _"List Cart Items"_ (under "Cart"). This will display all records currently in the Cart.
+To see the actual records in your Cart, click on the cart icon in the upper right corner. This will display a context menu for quick cart actions.  You may also choose to "View Cart" to show all people currently in the cart.
 
 # How do I add a Person to the Cart?
 
 There several ways to do this:
 
 - To add an individual Person:
-  1. From the top menu, either click on _"View All Persons"_ (under _"Members"_) and list all persons,
+  1. From the top menu, either click on _"View All Persons"_ (under _"People"_) and list all persons,
   2. Or enter a name into the filter box in the top menu and press Enter.
   3. When the results of the filter are displayed, there will be a link on the far right of every Person record called _"Add to Cart."_ Click this link for the desired Person.
   4. If this Person does not already exist in the cart, they will be added.

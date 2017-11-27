@@ -2,7 +2,7 @@
 * [Administration](Administration)
 * [Users](Users)
 
-## Members
+## People
 * [Classifications](Classifications)
 * [Families](Families)
 * [Persons](Persons)

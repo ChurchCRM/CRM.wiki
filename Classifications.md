@@ -2,7 +2,7 @@ Classifications allow you to place your people into specific classifications for
 
 ## How do I change the Classifications?
 
-Click on the link _"Classification Manager"_ (under _"Members"_) in the menu.
+Click on the link _"Classification Manager"_ (under _"People"_) in the menu.
 
 - If you want to add a new classification, type in a new name and click _"Add New Classification"_.
 

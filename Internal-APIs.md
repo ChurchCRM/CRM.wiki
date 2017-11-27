@@ -12,7 +12,7 @@ ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
 
 ## People
 * [GET] /api/persons/search/:query
-  * Returns a list of the members who's first name or last name matches the :query parameter
+  * Returns a list of people who's first name or last name matches the :query parameter
 
 ## Families
 

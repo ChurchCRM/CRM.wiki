@@ -10,7 +10,7 @@ Every Person should belong to a family.
 
 ## How do I add a new Family?
 
-1. From the top menu, select _"Add New Family"_ (under _"Members"_).
+1. From the top menu, select _"Add New Family"_ (under _"People"_).
 
 2. Complete the form. Note that you can insert up to ten family members from directly from this form.
 
@@ -24,11 +24,11 @@ There are two ways to view a family:
 
 1. Enter a name to look for in the search field at the top of the page, click the button beside _"Family"_ and press enter.
 
-2. Click on _"View All Families"_ (under _"Members"_).
+2. Click on _"View All Families"_ (under _"People"_).
 
 ## How do I change the available Family Roles?
 
-- If you have permission, you should find a link called _"Family Roles Manager"_ (under _"Members"_).
+- If you have permission, you should find a link called _"Family Roles Manager"_ (under _"People"_).
 
 - If you want to add a new Family Role, type it into the blank field on the bottom of the page
 

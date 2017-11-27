@@ -8,11 +8,11 @@ Reports are built-in reports that give specific reports about user information. 
 
 - Contact lists
 - Reports on groups and roles
-- Members Directory: Printable directory of all members, grouped by family where assigned
+- People Directory: Printable directory of all people, grouped by family where assigned
 - Letters and Mailing Labels
 - Birthdays: Members with birthdays in a particular month
 - Family Member Count: Returns each family and the total number of people assigned to them.
-- Membership anniversaries: Members who joined in a particular month
+- Membership anniversaries: People who joined in a particular month
 - Person by Age: Returns any person records with ages between two given ages.
 - Person by properties: Returns person records which are assigned the given property.
 - Person by Role and Gender: Selects person records with the family role and gender specified.

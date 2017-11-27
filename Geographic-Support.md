@@ -8,11 +8,11 @@ ChurchCRM stores the latitude and longitude with each Family. These numbers may 
 
 ## How do I find Families that live close to each other?
 
-Select _"Family Geographic Utilities"_ from the _"Members"_ menu, then select a Family from the list. Press _"Show Neighbors"_ and this page will update with the nearest neighbor families listed at the bottom. The Maximum number of neighbors and Maximum distance fields are used to limit the number of neighbor families displayed.
+Select _"Family Geographic Utilities"_ from the _"People"_ menu, then select a Family from the list. Press _"Show Neighbors"_ and this page will update with the nearest neighbor families listed at the bottom. The Maximum number of neighbors and Maximum distance fields are used to limit the number of neighbor families displayed.
 
 ## How do I see where Families live on a map?
 
-The easiest way is to select _"Family Map"_ from the _"Members"_ menu. This map is generated using the Google mapping service. For this feature to work, the Google map key must be set specifically for your web site URL. The setting is near the bottom of the General Settings page available from the Admin menu. You can obtain a unique Google Maps API key on the [Google Developers page](https://developers.google.com/maps/documentation/javascript/?hl=en).
+The easiest way is to select _"Family Map"_ from the _"People"_ menu. This map is generated using the Google mapping service. For this feature to work, the Google map key must be set specifically for your web site URL. The setting is near the bottom of the General Settings page available from the Admin menu. You can obtain a unique Google Maps API key on the [Google Developers page](https://developers.google.com/maps/documentation/javascript/?hl=en).
 
 ## Are other types of maps available?
 
