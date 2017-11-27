@@ -5,6 +5,7 @@
   *  [Code Functional Reference](Code-Functional-Reference)
 * [Localization](Localization)
 * [Installation](Installation)
+  * [First Run](First-Run-Configuration-Items)
   * [FAQs](FAQs)
   * [500 Error](500-Error)
   * [WAMP](WAMP)
