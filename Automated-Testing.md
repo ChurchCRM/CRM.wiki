@@ -78,6 +78,20 @@ Feature: Calendar
 
 ## Unit Tests
 Unit testing is not yet fully implemented.
+    
+# View Test Results
+
+1.  On the bottom of the PR for which you want to view test results, click "Details" next to the appropriate test:
+
+    [[images/Automated Testing/Results.png]]
+
+2.  Click on "Details"
+3.  Click one of the builds
+    [[images/Automated Testing/Builds.png]]
+
+
+4.  Review the logs.  The bottom of the log will contain Selenium test results:
+    [[images/Automated Testing/SeleniumTests.png]]
 
 # Links
 
