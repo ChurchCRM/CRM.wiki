@@ -21,6 +21,29 @@ Sometimes you just need a 10,000 foot "birds eye view" of what's going on inside
     *  These classes are automatically generated at build time, and are located at src/ChurchCRM/model/*
   *  As of 2.4.0, there is still a lot of legacy code that relies on direct calls to SQL.  These should all be replaced by ORM calls.
 
+[schema.xml](https://github.com/ChurchCRM/CRM/blob/master/propel/schema.xml) is used to automatically generate the base model like this:
+```
+
+/propel/schema.xml ---> (/propel/propel.php) ----|---> /src/ChurchCRM/model/ChurchCRM/Base
+                                                 |---> /src/ChurchCRM/model/ChurchCRM/Map
+```
+
+To debug the ORM queries, you can use syntax similar to the following:
+```
+$rawSql = (new BookQuery)::create()->filterById(25)->toString();
+```
+[Source](https://stackoverflow.com/questions/16336472/propel-get-raw-sql-from-query-object)
+
+#### Changes to the DB Schema
+  
+Any change to the db schema must increment the _minor_ revision number by one. (i.e: 2.x.0.).
+
+Schema changes must be applied to:
+*  The UI pages that reference the changes
+*  The Schema.xml document used to generate the ORM
+*  The Install.sql file used for initial installation
+*  The Upgrade.sql file to be used during the upgrade of existing installations.
+*  The ChurchCRM-Database.sql file in the demo directory for TravisCI tests to pass.
 
 ### Legacy Code
 

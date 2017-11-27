@@ -59,11 +59,8 @@ For JavaScript client-side code, ChurchCRM uses i18next: https://www.i18next.com
 
 ## Download Localization 
 
-- Go to POEditor.com and genrate an API Key
+- Go to POEditor.com and generate an API Key
 - Add the API Key to Build BuildConfig.json
-- ssh into vagrant box
-- cd /vagrant
-- Run `npm run locale-download`
+- In CLI of your dev (local/remote) system run `npm run locale-download` 
 - Review Changes 
-- Commit Changes
-- Create a Pull Request for changes
+- Send a message to the team to download and create a locale-only-build or wait for the next release.

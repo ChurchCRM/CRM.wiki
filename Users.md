@@ -35,7 +35,9 @@ Users can be edited by clicking on _"Edit Users"_ in the Admin ⚙ menu. A list 
 
 ## What is the default password assigned to new Users?
 
-The default password is set and can be changed in the System Settings via the top right admin menu.
+New users will receive an email containing their username and initial password.
+
+The first time a new user logs in, they will be forced to change their password.
 
 ## Password Change Behavior
 
