@@ -96,3 +96,9 @@ In other words, if you modify a file that is also modified in a future release, 
 ## 4.  Merging Changes 
 
 "Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.  After code is merged to master, a release should occur within 7 days.
+
+
+
+
+
+See Pull Request Reviews: https://dev.to/vaidehijoshi/crafting-better-code-reviews
