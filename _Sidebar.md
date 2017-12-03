@@ -7,6 +7,7 @@
 * [Installation](Installation)
   * [First Run](First-Run-Configuration-Items)
   * [FAQs](FAQs)
+  * [System Locale](System-locale)
   * [500 Error](500-Error)
   * [WAMP](WAMP)
 * [Upgrade](Upgrade)
