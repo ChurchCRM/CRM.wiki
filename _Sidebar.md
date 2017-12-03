@@ -17,5 +17,5 @@
   * [Database Structure](default.schema)
   * [Vagrant](Vagrant)
   * [Cloud9](Cloud9)
-  * [Localization Testing] (Localization-Testing)
+  * [Localization Testing](Localization-Testing)
 * [User Docs](User-Docs)
