@@ -1,0 +1,93 @@
+1. Download your choice of xampp build
+2. For the purpose of this FAQ we use:- xampp-win32-7.1.9-0-VC14-installer.exe
+3. Start xampp installation
+(screenshot)
+4. Select required components
+(screenshot)
+5. Choose your installation folder, preferably the root of a drive, without spaces. Avoid "C" drive, "Programs files" folders due to permission issues that may come up later. You can also use a removable drive, pen/flash drive, SD card etc
+(screenshot)
+6. Step through the following screens
+(screenshot)
+(screenshot)
+7. If you choose to start the control panel in the above screen (this is good as it will help confirm if your installation is ok), 2 screens down, you may get warnings about administrator rights since control panel will not be started with administrator rights, in this case, click quit and restart the control panel.
+8. Choose your language
+(screenshot)
+9. Quit control panel
+(screenshot)
+10. To Start up xampp control panel with administrator rights
+11. Go to your installation directory. In this case g:/xampp719
+12. Right click on xampp-control
+(screenshot)
+13. Choose run as administrator
+(screenshot)
+14. Accept the next prompt
+15. The running xampp control panel will be displayed
+(screenshot)
+16. Start the Apache and MySql servers (this are the minimum requirement)
+17 Accept windows firewall prompts if you use windows firewall, or configure your firewall to allow these servers to be accessed on your network.
+(screenshot)
+18. You may enable the servers as service, if you want to automatically start them when windows start. (Not a good idea if you install on a removable drive/ flash drive) Otherwise, start servers when required through xampp-control panel as described above.
+19. You will need to configure MySql server to use password, (to make life easy when installing churchCRM or other applications requiring database access) as the default installation uses no password.
+20. You can do this with the "XAMPP Shell" (command prompt). 
+21. Open the shell from the XAMPP control panel and execute this command:
+	mysqladmin.exe -u root password secret
+	This sets the root password to 'secret'.
+ or edit the config file directly
+ (screenshot)
+ (screenshot)
+22. After changing the password you'll have to reconfigure phpMyAdmin to use the new password, otherwise it won't be able to access the databases. 
+23. To do that, open the file config.inc.php in \xampp\phpmyadmin\ and edit the following lines:
+
+		$cfg['Servers'][$i]['user']            = 'root';   // MySQL User
+$cfg['Servers'][$i]['auth_type']       = 'http';   // HTTP authentification
+
+So first the 'root' password is queried by the MySQL server, before phpMyAdmin may access.
+
+24. ChurchCRM and some other web applications require more than the default 2Mb php max file size upload limits in xampp. 
+25. To increase the allowed file size for uploads through PHP, follow these steps:
+
+Edit the php.ini file in the php/ subdirectory of your XAMPP installation directory (in this example- g:\xampp719\php). Within this file, find the post_max_size and upload_max_filesize variables and change them to reflect the new file upload limit.
+
+	For example, to restrict uploads to not more than 16M, change these variables as shown below:
+	; Maximum size of POST data that PHP will accept.
+	; Its value may be 0 to disable the limit. It is ignored if POST data reading
+	; is disabled through enable_post_data_reading.
+	; http://php.net/post-max-size
+	post_max_size=16M
+...
+	; Maximum allowed size for uploaded files.
+	; http://php.net/upload-max-filesize
+upload_max_filesize=16M
+(screenshot)
+(screenshot)
+26. Save your changes to the file.
+27. Restart the Apache server. The new file upload limit will now come into effect.
+28. Start your browser and type http://127.0.0.1 or http://localhost in the location bar. This would take you to the xampp dashboard.
+29. Go to http://localhost/dashboard for more help, how to, and FAQ
+Note that  http://localhost  may not work on some windows 10 intallations, use http://127.0.0.1 instead.
+Apache server may not start if you have skype, vmware or some other applications using port 80.
+
+	NOTES
+XAMPP is not meant for production use but only for development environments. The way XAMPP is configured is to be open as possible to allow the developer anything s/he wants. For development environments this is great but in a production environment it could be fatal.
+	
+	
+	###### ApacheFriends XAMPP Version 7.1.9 ######
+	
+	Important! PHP in this package needs the Microsoft Visual C++ 2008 Redistributable package from
+	http://www.microsoft.com/en-us/download/details.aspx?id=5582. Please ensure that the VC++ 2008 runtime
+	libraries are installed on your system.    
+	
+	  + Apache 2.4.27
+	  + MariaDB 10.1.26
+	  + PHP 7.1.9 (VC14 X86 32bit thread safe) + PEAR
+	  + phpMyAdmin 4.7.4
+	  + OpenSSL 1.0.2f
+	  + ADOdb 518a
+	  + Mercury Mail Transport System v4.63 (not included in the portable version)
+	  + FileZilla FTP Server 0.9.41 (not included in the portable version)
+	  + Webalizer 2.23-04 (not included in the portable version) 
+	  + Strawberry Perl 5.16.1.1 Portable
+	  + Tomcat 7.0.56
+	  + XAMPP Control Panel Version 3.2.2 by hackattack142 (Great Thanks!!))
+	    See: http://www.apachefriends.org/f/viewtopic.php?f=16&t=46743
+	  + XAMPP mailToDisk 1.0 (write emails via PHP on local disk in <xampp>\mailoutput. Activated in the php.ini as mail default.)
