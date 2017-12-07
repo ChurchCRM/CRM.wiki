@@ -80,7 +80,7 @@ When you're sure that the functionality(ies), you will introduce, aren't breakin
 
 Don't forget the rules, more than three clicks lose the user.
 
-If you introduce a code that will take a more complex comprehension for the user to do the same task, you'll lose the user.
+If you introduce a code that will take a more complex comprehension for the user to do the same thing will lose the user.
 
 We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user but a backward.
 
