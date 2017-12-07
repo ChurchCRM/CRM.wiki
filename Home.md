@@ -32,4 +32,6 @@ The application is based on the concepts of people who are members of families a
 * Who can add or change records?
 
 ## Other Open Source code used in this project:
-[See our Dependencies](https://github.com/ChurchCRM/CRM/network/dependencies)
+
+* [Php Composer Dev/Test Dependencies](https://github.com/ChurchCRM/CRM/blob/master/src/composer.json)
+* [JavaScript NPM Dev/Test/Build Dependencies](https://github.com/ChurchCRM/CRM/network/dependencies)
