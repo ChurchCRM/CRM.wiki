@@ -78,11 +78,15 @@ When you're sure that the functionality(ies), you will introduce, aren't breakin
 
 Don't forget the rules, more than three clicks you will lose the user.
 
-If you introduce a functionality that will take a more complex workflow for the user to do the same job, you'll lose the user.
+If you introduce a code that will take a more complex comprehension for the user to do the same task, you'll lose the user.
 
-We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user.
+We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user but a backward.
 
 Focus ever on user friendly application and user friendly code, it's nice that another new contributor could understand what was done.
+
+Don't forget to add tooltip everywhere.
+
+Last : focus on the user and only the user.
 
 When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
 
