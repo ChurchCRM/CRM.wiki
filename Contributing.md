@@ -74,6 +74,7 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 ## 3. Submitting changes
 
+**USER part**
 When you're sure that the functionality(ies), you will introduce, aren't breaking something or introduce a complex workflow for the user, you can add your PR to the community.
 
 Don't forget the rules, more than three clicks you will lose the user.
@@ -87,6 +88,12 @@ Focus ever on user friendly application and user friendly code, it's nice that a
 Don't forget to add tooltip everywhere and comment in the code, comprehension in the CRM nor for the new contributors is a main point.
 
 Last : focus on the user and only the user.
+
+** CODING part **
+If the goal of your PR is to change the kernel, don't forget that all the code above are really fit the last kernel.
+It's potentially many bugs at the end in many parts of ChurchCRM and many things to corrected, for nothing more for the user. So our goal is to involve the functionalities of ChurchCRM and not ever to change the kernel.
+
+We're focusing to involve the functionalities and to correct bugs they will introduce and not to introduce new one with only kernel changes.
 
 When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
 
