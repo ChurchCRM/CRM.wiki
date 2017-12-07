@@ -1,7 +1,8 @@
 # Known Working
 * HostGator
 * Bluehost
-
+* [A Small Orange](http://asmallorange.com/)
+* [Linode](https://www.linode.com/pricing)
 
 # Issues Reported
 * FatCow
