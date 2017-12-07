@@ -74,7 +74,7 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 ## 3. Submitting changes
 
-a. USER part
+**a. USER part**
 When you're sure that the functionality(ies), you will introduce, aren't breaking something or introduce a complex workflow for the user, you can add your PR to the community.
 
 Don't forget the rules, more than three clicks you lose the user.
@@ -89,7 +89,7 @@ Don't forget to add tooltip everywhere and comment in the code, comprehension in
 
 Last : focus on the user and only the user.
 
-b. CODING part
+**b. CODING part**
 If the goal of your PR is to change the kernel, don't forget that all the code above are really fit the last kernel.
 It's potentially many bugs at the end in many parts of ChurchCRM and many things to corrected, and for nothing (because the user couldn't see the reflected changes). 
 So our goal is to involve the kernel to increase the functionalities of ChurchCRM or to stabilise the CRM.
