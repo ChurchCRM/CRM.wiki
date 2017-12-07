@@ -74,7 +74,7 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 ## 3. Submitting changes
 
-**a. USER part**
+**a. Genuine User Interface (USER endpoint)**
 
 When you're sure that the functionality(ies), you will introduce, aren't breaking something or introduce a complex workflow for the user, you can add your PR to the community.
 
