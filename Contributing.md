@@ -93,11 +93,11 @@ Last : focus on the user and only the user.
 
 **b. CODING part**
 
-If the goal of your PR is to change the kernel, don't forget that all the code above are really fit the last kernel.
+* If the goal of your PR is to change the kernel, don't forget that all the code above are really fit the last kernel.
 It's potentially many bugs at the end in many parts of ChurchCRM and many things to corrected, and for nothing (because the user couldn't see the reflected changes). 
 So our goal is to involve the kernel to increase the functionalities of ChurchCRM or to stabilise the CRM.
 
-We're focusing to involve the functionalities and to correct bugs they will introduce and not to introduce new one with only kernel changes.
+* We're focusing to involve the functionalities and to correct bugs they will introduce and not to introduce new one with only kernel changes.
 
 When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
 
@@ -120,12 +120,12 @@ In other words, if you modify a file that is also modified in a future release, 
 
 ## 4.  Merging Changes 
 
-Don't forget before merging that a contributor has tested his own code a long time, so modifying a code just before merging it, is potentially a very big chance of breaking the code nor to introduce a bug. 
+* Don't forget before merging that a contributor has tested his own code a long time, so modifying a code just before merging it, is potentially a very big chance of breaking the code nor to introduce a bug. 
 So the rule should be : never changing a code just before merging it.
 
-When the code doesn't really fit the team, it could decide not to merge it or to merge it and after to add a new PR to fit the will of the team.
+* When the code doesn't really fit the team, it could decide not to merge it or to merge it and after to add a new PR to fit the will of the team.
 
-"Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.  After code is merged to master, a release should occur within 7 days.
+* "Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.  After code is merged to master, a release should occur within 7 days.
 
 
 
