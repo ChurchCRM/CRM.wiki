@@ -78,6 +78,8 @@ When you're sure that the functionality(ies), you will introduce, aren't breakin
 
 Don't forget the rules, more than three clicks you will lose the user.
 
+If you introduce a functionality that will take a more complex workflow for the user to do the same job, you'll lose the user.
+
 We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user.
 
 Focus ever on user friendly application and user friendly code, it's nice that another new contributor could understand what was done.
