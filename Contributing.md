@@ -84,7 +84,7 @@ We are working with real time application, so reflecting the result when you rel
 
 Focus ever on user friendly application and user friendly code, it's nice that another new contributor could understand what was done.
 
-Don't forget to add tooltip everywhere.
+Don't forget to add tooltip everywhere and comment in the code, comprehension in the CRM nor for the new contributors is a main point.
 
 Last : focus on the user and only the user.
 
