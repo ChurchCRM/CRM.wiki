@@ -74,20 +74,21 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 ## 3. Submitting changes
 
-**a. Genuine User Interface (USER endpoint)**
+**a. Genuine User Interface (GUI)**
 
-When you're sure that the functionality(ies), you will introduce, aren't breaking something or introduce a complex workflow for the user, you can add your PR to the community.
+* When you're sure that the functionality(ies), you will introduce, aren't breaking something or introducing a more complex workflow for the user, you can add your PR to the community.
 
-Don't forget the rules, more than three clicks lose the user.
+* Don't forget the rules, more than three clicks lose the user.
 
-If you introduce a code that will take a more complex comprehension for the user to do the same thing will lose the user.
+* If you introduce a code that will take a more complex comprehension for the user to do the same thing will lose the user.
 
-We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user but a backward.
+* We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user but a backward.
 
-Focus ever on user friendly application and user friendly code, it's nice that another new contributor could understand what was done.
+* Focus ever on user friendly application and user friendly code, it's nice that another new contributor could understand what was done.
 
 Don't forget to add tooltip everywhere and comment in the code, comprehension in the CRM nor for the new contributors is a main point.
 
+Our goal is to have the easier CRM of the world to manage a church.
 Last : focus on the user and only the user.
 
 **b. CODING part**
