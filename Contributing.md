@@ -109,6 +109,8 @@ In other words, if you modify a file that is also modified in a future release, 
 
 ## 4.  Merging Changes 
 
+Don't forget before merging that a contributor has tested His code a long time, to modifying a code just before merging it is potentially a very big chance of breaking the code. So the rule is : never changing a code just before merging it.
+
 "Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.  After code is merged to master, a release should occur within 7 days.
 
 
