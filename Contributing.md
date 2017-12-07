@@ -118,7 +118,7 @@ If you require a personal branch that is not to be modified by ChurchCRM maintai
 **We cannot guarantee compatibility with future release from personal forks.**
 In other words, if you modify a file that is also modified in a future release, your changes will be lost.
 
-## 4.  Merging Changes 
+## 4.  Merging Changes (TEAM part)
 
 * Don't forget before merging that a contributor has tested his own code a long time, so modifying a code just before merging it, is potentially a very big chance of breaking the code nor to introduce a bug. 
 So the rule should be : never changing a code just before merging it.
