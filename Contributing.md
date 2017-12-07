@@ -78,7 +78,7 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 When you're sure that the functionality(ies), you will introduce, aren't breaking something or introduce a complex workflow for the user, you can add your PR to the community.
 
-Don't forget the rules, more than three clicks you lose the user.
+Don't forget the rules, more than three clicks lose the user.
 
 If you introduce a code that will take a more complex comprehension for the user to do the same task, you'll lose the user.
 
