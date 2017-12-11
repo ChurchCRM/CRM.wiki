@@ -10,6 +10,7 @@
   * [System Locale](System-locale)
   * [500 Error](500-Error)
   * [WAMP](WAMP)
+  * [Shared Hosting Providers](https://github.com/ChurchCRM/CRM/wiki/Shared-Hosting-Providers)
 * [Upgrade](Upgrade)
 * [Features](Features)
 * [Help](Help)
