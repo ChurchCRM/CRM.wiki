@@ -21,4 +21,5 @@
   * [Vagrant](Vagrant)
   * [Cloud9](Cloud9)
   * [Localization Testing](Localization-Testing)
+  * [Installing xampp for ChurchCRM](https://github.com/ChurchCRM/CRM/wiki/Installing-xampp-for-ChurchCRM)
 * [User Docs](User-Docs)
