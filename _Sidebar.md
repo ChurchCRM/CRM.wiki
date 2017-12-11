@@ -11,6 +11,7 @@
   * [500 Error](500-Error)
   * [WAMP](WAMP)
   * [Shared Hosting Providers](https://github.com/ChurchCRM/CRM/wiki/Shared-Hosting-Providers)
+  * [Installing-ChurchCRM-in-Cpanel-shared-hosting](https://github.com/ChurchCRM/CRM/wiki/Installing-ChurchCRM-in-Cpanel-shared-hosting)
 * [Upgrade](Upgrade)
 * [Features](Features)
 * [Help](Help)
