@@ -30,14 +30,15 @@
 19. You will need to configure MySql server to use password, (to make life easy when installing churchCRM or other applications requiring database access) as the default installation uses no password.
 20. You can do this with the "XAMPP Shell" (command prompt). 
 21. Open the shell from the XAMPP control panel and execute this command:
-	`mysqladmin.exe -u root password secret`
-	`This sets the root password to 'secret'.`
+	`mysqladmin.exe -u root password secret
+	This sets the root password to 'secret'.`
  or edit the config file directly
  (screenshot)
  (screenshot)
 22. After changing the password you'll have to reconfigure phpMyAdmin to use the new password, otherwise it won't be able to access the databases. 
-23. To do that, open the file config.inc.php in \`xampp\phpmyadmin`\ and edit the following lines:
-
+23. To do that, open the file config.inc.php in `\xampp\phpmyadmin` and edit the following lines:
+`$cfg['Servers'][$i]['user']            = 'root';   // MySQL User`
+`$cfg['Servers'][$i]['auth_type']       = 'http';   // HTTP authentification`
 		
 So first the 'root' password is queried by the MySQL server, before phpMyAdmin may access.
 
