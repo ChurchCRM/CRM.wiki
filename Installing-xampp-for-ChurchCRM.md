@@ -61,32 +61,32 @@ Edit the php.ini file in the php/ subdirectory of your XAMPP installation direct
 (screenshot)
 26. Save your changes to the file.
 27. Restart the Apache server. The new file upload limit will now come into effect.
-28. Start your browser and type http://127.0.0.1 or http://localhost in the location bar. This would take you to the xampp dashboard.
-29. Go to http://localhost/dashboard for more help, how to, and FAQ
-Note that  http://localhost  may not work on some windows 10 intallations, use http://127.0.0.1 instead.
+28. Start your browser and type `http://127.0.0.1` or `http://localhost` in the location bar. This would take you to the xampp dashboard.
+29. Go to `http://localhost/dashboard` for more help, how to, and FAQ
+Note that  `http://localhost`  may not work on some windows 10 intallations, use `http://127.0.0.1` instead.
 Apache server may not start if you have skype, vmware or some other applications using port 80.
 
 	NOTES
 XAMPP is not meant for production use but only for development environments. The way XAMPP is configured is to be open as possible to allow the developer anything s/he wants. For development environments this is great but in a production environment it could be fatal.
 	
 	
-	###### ApacheFriends XAMPP Version 7.1.9 ######
+	`###### ApacheFriends XAMPP Version 7.1.9 ######`
 	
-	Important! PHP in this package needs the Microsoft Visual C++ 2008 Redistributable package from
-	http://www.microsoft.com/en-us/download/details.aspx?id=5582. Please ensure that the VC++ 2008 runtime
-	libraries are installed on your system.    
+	`Important! PHP in this package needs the Microsoft Visual C++ 2008 Redistributable package from`
+	``http://www.microsoft.com/en-us/download/details.aspx?id=5582`. Please ensure that the VC++ 2008 runtime`
+	`libraries are installed on your system.    `
 	
-	  + Apache 2.4.27
-	  + MariaDB 10.1.26
-	  + PHP 7.1.9 (VC14 X86 32bit thread safe) + PEAR
-	  + phpMyAdmin 4.7.4
-	  + OpenSSL 1.0.2f
-	  + ADOdb 518a
-	  + Mercury Mail Transport System v4.63 (not included in the portable version)
-	  + FileZilla FTP Server 0.9.41 (not included in the portable version)
-	  + Webalizer 2.23-04 (not included in the portable version) 
-	  + Strawberry Perl 5.16.1.1 Portable
-	  + Tomcat 7.0.56
-	  + XAMPP Control Panel Version 3.2.2 by hackattack142 (Great Thanks!!))
-	    See: http://www.apachefriends.org/f/viewtopic.php?f=16&t=46743
-	  + XAMPP mailToDisk 1.0 (write emails via PHP on local disk in <xampp>\mailoutput. Activated in the php.ini as mail default.)
+	  `+ Apache 2.4.27`
+	  `+ MariaDB 10.1.26`
+	  `+ PHP 7.1.9 (VC14 X86 32bit thread safe) + PEAR`
+	  `+ phpMyAdmin 4.7.4`
+	  `+ OpenSSL 1.0.2f`
+	  `+ ADOdb 518a`
+	  `+ Mercury Mail Transport System v4.63 (not included in the portable version)`
+	  `+ FileZilla FTP Server 0.9.41 (not included in the portable version)`
+	  `+ Webalizer 2.23-04 (not included in the portable version) `
+	  `+ Strawberry Perl 5.16.1.1 Portable`
+	  `+ Tomcat 7.0.56`
+	  `+ XAMPP Control Panel Version 3.2.2 by hackattack142 (Great Thanks!!))`
+	    `See: http://www.apachefriends.org/f/viewtopic.php?f=16&t=46743`
+	  `+ XAMPP mailToDisk 1.0 (write emails via PHP on local disk in <xampp>\mailoutput. Activated in the php.ini as mail default.)`
