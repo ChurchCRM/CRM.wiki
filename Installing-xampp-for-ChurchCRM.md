@@ -30,17 +30,15 @@
 19. You will need to configure MySql server to use password, (to make life easy when installing churchCRM or other applications requiring database access) as the default installation uses no password.
 20. You can do this with the "XAMPP Shell" (command prompt). 
 21. Open the shell from the XAMPP control panel and execute this command:
-	mysqladmin.exe -u root password secret
-	This sets the root password to 'secret'.
+	`mysqladmin.exe -u root password secret`
+	`This sets the root password to 'secret'.`
  or edit the config file directly
  (screenshot)
  (screenshot)
 22. After changing the password you'll have to reconfigure phpMyAdmin to use the new password, otherwise it won't be able to access the databases. 
-23. To do that, open the file config.inc.php in \xampp\phpmyadmin\ and edit the following lines:
+23. To do that, open the file config.inc.php in \`xampp\phpmyadmin`\ and edit the following lines:
 
-		$cfg['Servers'][$i]['user']            = 'root';   // MySQL User
-$cfg['Servers'][$i]['auth_type']       = 'http';   // HTTP authentification
-
+		
 So first the 'root' password is queried by the MySQL server, before phpMyAdmin may access.
 
 24. ChurchCRM and some other web applications require more than the default 2Mb php max file size upload limits in xampp. 
@@ -48,16 +46,16 @@ So first the 'root' password is queried by the MySQL server, before phpMyAdmin m
 
 Edit the php.ini file in the php/ subdirectory of your XAMPP installation directory (in this example- g:\xampp719\php). Within this file, find the post_max_size and upload_max_filesize variables and change them to reflect the new file upload limit.
 
-	For example, to restrict uploads to not more than 16M, change these variables as shown below:
-	; Maximum size of POST data that PHP will accept.
-	; Its value may be 0 to disable the limit. It is ignored if POST data reading
-	; is disabled through enable_post_data_reading.
-	; http://php.net/post-max-size
-	post_max_size=16M
+	`For example, to restrict uploads to not more than 16M, change these variables as shown below:`
+	`; Maximum size of POST data that PHP will accept.`
+	`; Its value may be 0 to disable the limit. It is ignored if POST data reading`
+	`; is disabled through enable_post_data_reading.`
+	`; http://php.net/post-max-size`
+	`post_max_size=16M`
 ...
-	; Maximum allowed size for uploaded files.
-	; http://php.net/upload-max-filesize
-upload_max_filesize=16M
+`	; Maximum allowed size for uploaded files.`
+	`; http://php.net/upload-max-filesize`
+`upload_max_filesize=16M`
 (screenshot)
 (screenshot)
 26. Save your changes to the file.
