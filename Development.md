@@ -19,7 +19,7 @@ This application uses Open Source components. You can find the source code of th
 * [PHP Tips](http://www.martinstoeckli.ch/php/php.html)
 * [ORM Cheatsheet](http://ormcheatsheet.com/propel/)
 * [Code Functional Reference](Code-Functional-Reference)
-
+* [Git Cheetsheet](https://ndpsoftware.com/git-cheatsheet.html)
 ChurchCRM is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork from [InfoCentral](https://sourceforge.net/projects/infocentral/).  Refer to the ChurchInfo and InfoCentral project sites for additional credits and history.
 
 # Development Methods
