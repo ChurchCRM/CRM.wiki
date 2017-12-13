@@ -23,4 +23,6 @@
   * [Cloud9](Cloud9)
   * [Localization Testing](Localization-Testing)
   * [Installing xampp for ChurchCRM](https://github.com/ChurchCRM/CRM/wiki/Installing-xampp-for-ChurchCRM)
+  * IDEs
+      * [NetBeans](https://github.com/ChurchCRM/CRM/wiki/IDE---NetBeans)
 * [User Docs](User-Docs)
