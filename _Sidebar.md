@@ -18,6 +18,7 @@
 * [Help](Help)
 * [Development](Development)
   * [Database Structure](default.schema)
+  * [Style Guide](https://github.com/ChurchCRM/CRM/wiki/Code-Conventions---Style-Guide)
   * [Vagrant](Vagrant)
   * [Cloud9](Cloud9)
   * [Localization Testing](Localization-Testing)
