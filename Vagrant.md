@@ -25,7 +25,7 @@ Use either the GitHub Desktop Application, or the command line to get the Church
 ### 3. Start Vagrant
 
 Vagrant takes care of building a VM with the proper prerequisutes and other configuration as specified by the ChurchCRM Project maintainers.
-Specifically, we use [Scotch box](https://github.com/scotch-io/scotch-box#get-started) to provide a a quick LAMP stack in the Vagrant environment.
+We use [a customized image based on Ubuntu 16.04 LTS](https://github.com/ChurchCRM/VagrantBox) to provide a a quick LAMP stack in the Vagrant environment with all of our development dependencies pre-installed
 
 
 `vagrant up`
