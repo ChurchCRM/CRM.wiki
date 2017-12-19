@@ -73,21 +73,21 @@ Four new tables will be necessary for this adjustment, and to pave the way for a
 
 This schema change is inspired by the [GNUCash schema implementation](https://wiki.gnucash.org/wiki/SQL) and [relationship graph](https://wiki.gnucash.org/wiki/images/8/86/Gnucash_erd.png)
 
-###  Accounts
-    *  Accounts may be:
-       *  Donor accounts (INCOME)
-       *  Donation Funds (ASSET)
+### New Table: Accounts
+  *  Accounts may be:
+     *  Donor accounts (INCOME)
+     *  Donation Funds (ASSET)
 
-###  Account Owners
-    *  This table links accounts to the account owner(s).
-    *  An account may be owned by one or more person, a group, or a family.
+### New Table:  Account Owners
+  *  This table links accounts to the account owner(s).
+  *  An account may be owned by one or more person, a group, or a family.
 
-###  Transactions
+### New Table: Transactions
   *  Transactions "link together" individual splits (or payments)
   *  This table will clean-up the ugly "group key" issue we have now.
   *  All transactions must have two or more splits with credits and debits being equal.
 
-###  Splits
+### New Table: Splits
   *  Each split represents either a credit or a debit from an account
 
 
