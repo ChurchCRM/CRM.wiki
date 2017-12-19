@@ -95,9 +95,9 @@ This schema change is inspired by the [GNUCash schema implementation](https://wi
 ## Upgrade Script
 1. Create new tables defined above
 2. Create new account for each family
-2b.  Create account owner link to that family.
-2c.  If system has "bEnableNonDeductible" enabled, create secondary account for the family for non-deductible contributions.  Link ownership
-3. Iterate through each pledge
+3.  Create account owner link to that family.
+4.  If system has "bEnableNonDeductible" enabled, create secondary account for the family for non-deductible contributions.  Link ownership
+5. Iterate through each pledge
    1.  Lookup family account (and optionally non-deductible account)
    2.  Lookup the donation fund account
    3.  Create a transaction to which all splits are linked.
