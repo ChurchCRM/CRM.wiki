@@ -17,4 +17,14 @@ To share a calendar:
 
 # Events
 
-## Pinning an event
+Events exists as a stand-alone entity.  An event is not owned by any single person or calendar, but rather, events are *pinned* to various calendars.  This allows one event to be represented on a variety of specific calendars. 
+
+### Examples
+Consider A small group that meets at a church building who wants meetings to be published on a sub-page of the public webpage.   A single event could be created for the meeting.  This event should be pinned on a "Small Group" calendar, and on the "Building Use" calendar.  
+*  The "Small group" calendar may be displayed on the public website via the JSON URL
+*  The "Building Use" calendar may be linked to the cleaning staff's personal Gmail Calendar via the ICS Subscription URL
+Only one event is created and it's represented on the various calendars to which it pertains.
+
+##  Pinning an event
+To pin an event, first create or edit an existing event.
+After filling out the required demographic fields, use the multi-select boxes to select the calendars onto which the event should be pinned.
