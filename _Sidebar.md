@@ -5,6 +5,7 @@
   *  [Code Functional Reference](Code-Functional-Reference)
 * [Localization](Localization)
 * [Installation](Installation)
+  * [Self Hosted vs Shared Hosting](https://github.com/ChurchCRM/CRM/wiki/Self-Hosted-vs-Shared-Hosting)
   * [First Run](First-Run-Configuration-Items)
   * [FAQs](FAQs)
   * [System Locale](System-locale)
