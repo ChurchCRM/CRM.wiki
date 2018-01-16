@@ -10,6 +10,7 @@
   * [System Locale](System-locale)
   * [500 Error](500-Error)
   * [WAMP](WAMP)
+  * [Self Hosted Linux](https://github.com/ChurchCRM/CRM/wiki/Install---Self-Hosted-Linux)
   * [Shared Hosting Providers](https://github.com/ChurchCRM/CRM/wiki/Shared-Hosting-Providers)
   * [Installing ChurchCRM in-Cpanel/shared hosting](https://github.com/ChurchCRM/CRM/wiki/Installing-ChurchCRM-in-Cpanel-shared-hosting)
   * [Installing xampp for ChurchCRM](https://github.com/ChurchCRM/CRM/wiki/Installing-xampp-for-ChurchCRM)
