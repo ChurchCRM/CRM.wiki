@@ -2,12 +2,13 @@
 
 ## Install How to 
 - [Self Hosted vs Shared Hosting](Self-Hosted-vs-Shared-Hosting)
-- [Recommended Shared Hosting Providers](Shared-Hosting)
+- [Recommended Shared Hosting Providers](Shared-Hosting-Providers)
+- [Installing ChurchCRM In-Cpanel/shared hosting](Installing-ChurchCRM-in-Cpanel-shared-hosting)
+- [Softaculous](http://www.softaculous.com/softaculous/apps/erp/ChurchCRM)
 - [Self Hosted Linux](Install---Self-Hosted-Linux)
 - [Installing On Azure](Installing-LAMP-and-ChurchCRM-on-Azure)
 - [WAMP](WAMP)
 - [XAMPP](Installing-xampp-for-ChurchCRM)
-- [Installing ChurchCRM In-Cpanel/shared hosting](Installing-ChurchCRM-in-Cpanel-shared-hosting)
 
 
 ## Video 
