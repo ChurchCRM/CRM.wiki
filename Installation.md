@@ -1,6 +1,16 @@
 # Installation 
 
+## Install How to 
+- [Self Hosted vs Shared Hosting](Self-Hosted-vs-Shared-Hosting)
+- [Recommended Shared Hosting Providers](Shared-Hosting-Providers)
+- [Installing On Azure](Installing-LAMP-and-ChurchCRM-on-Azure)
+- [WAMP](WAMP)
+- [XAMPP](Installing-xampp-for-ChurchCRM)
+
+## Video 
+
 [![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
+
 
 # ChurchCRM Requirements?
 
