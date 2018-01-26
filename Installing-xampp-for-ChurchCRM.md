@@ -1,3 +1,6 @@
+After installing xampp, 
+Proceed to install ChurchCRM
+
 1. Download your choice of xampp build
 2. For the purpose of this FAQ we use:- xampp-win32-7.1.9-0-VC14-installer.exe
 3. Start xampp installation
@@ -65,7 +68,7 @@ Edit the php.ini file in the php/ subdirectory of your XAMPP installation direct
 29. Go to `http://localhost/dashboard` for more help, how to, and FAQ
 Note that  `http://localhost`  may not work on some windows 10 intallations, use `http://127.0.0.1` instead.
 Apache server may not start if you have skype, vmware or some other applications using port 80.
-
+30.
 	NOTES
 XAMPP is not meant for production use but only for development environments. The way XAMPP is configured is to be open as possible to allow the developer anything s/he wants. For development environments this is great but in a production environment it could be fatal.
 	
