@@ -1,8 +1,11 @@
-After installing xampp, 
-Proceed to install ChurchCRM
+XAMPP is meant for development purposes, It will help you try out and test ChurchCRM,
+after installing XAMPP, you would need to install ChurchCRM
+
+Follow this link to [Install ChurchCRM in XAMPP](https://github.com/ChurchCRM/CRM/wiki/WAMP)
 
 1. Download your choice of xampp build
 2. For the purpose of this FAQ we use:- xampp-win32-7.1.9-0-VC14-installer.exe
+
 3. Start xampp installation
 (screenshot)
 4. Select required components
