@@ -14,7 +14,7 @@ Additionally, a 500 Internal Server Error error was encountered while trying to 
 
 # If you see this before the Setup Screens.
 
-## File Perms
+## File Permissions
 
 By Default, zip file does not carry the correct file pers. After you unzip the file on the server run the following command.
 
