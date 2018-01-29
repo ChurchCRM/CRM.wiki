@@ -8,7 +8,7 @@
 
 # API Docs
 - Please see [postman](https://www.getpostman.com) 
-- Import our Postman (scripts)[https://github.com/ChurchCRM/CRM/tree/master/postman]
+- Import our Postman [scripts](https://github.com/ChurchCRM/CRM/tree/master/postman)
   - Import Env 
     - Local Vagrant Box
     - demo.churchcrm.io
@@ -16,4 +16,4 @@
 
 
 # Current 3rd Party Software
-- WordPress calendar
+- (WordPress Calendar)[https://github.com/ChurchCRM/WordPress-ChurchCRM-Calendar]
