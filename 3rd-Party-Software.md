@@ -1,10 +1,19 @@
-#Gen a Key
+# Gen a Key
 - Visit your user / person page
 - Click view User
 - Copy/Gen a new API Key
 
-#Use the API Key
+# Use the API Key
 - add header called - `x-api-key` with the value from above. 
 
-#Current 3rd Party Software
+# API Docs
+- Please see [postman](https://www.getpostman.com) 
+- Import our Postman (scripts)[https://github.com/ChurchCRM/CRM/tree/master/postman]
+  - Import Env 
+    - Local Vagrant Box
+    - demo.churchcrm.io
+  - Import the API collections
+
+
+# Current 3rd Party Software
 - WordPress calendar
