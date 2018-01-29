@@ -9,6 +9,7 @@
   * [FAQs](FAQs)
   * [System Locale](System-locale)
   * [500 Error](500-Error)
+* [3rd Party Software](3rd-Party-Software)
 * [Upgrade](Upgrade)
 * [Features](Features)
 * [Help](Help)
