@@ -16,4 +16,4 @@
 
 
 # Current 3rd Party Software
-- (WordPress Calendar)[https://github.com/ChurchCRM/WordPress-ChurchCRM-Calendar]
+- [WordPress Calendar](https://github.com/ChurchCRM/WordPress-ChurchCRM-Calendar)
