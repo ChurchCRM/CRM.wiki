@@ -3,32 +3,57 @@ after installing XAMPP, you would need to install ChurchCRM
 Follow this link to [Install ChurchCRM in XAMPP](https://github.com/ChurchCRM/CRM/wiki/WAMP)
 
 1. Download your choice of xampp build
-2. For the purpose of this FAQ we use:- xampp-win32-7.1.9-0-VC14-installer.exe
-[[images/xampp/XAMPP Version.png]]
+2. For the purpose of this FAQ we use:- xampp-win32-7.1.9-0-VC14-installer.exe <br />
+[[images/xampp/XAMPP Version.png]]  
+
 3. Start xampp installation
+
 [[images/xampp/Start Installation.png]]
-4. Select required components[[images/xampp/Select Component.png]]
-5. Choose your installation folder, preferably the root of a drive, without spaces. Avoid "C" drive, "Programs files" folders due to permission issues that may come up later. You can also use a removable drive, pen/flash drive, SD card etc
+
+4. Select required components 
+ 
+[[images/xampp/Select Component.png]]
+
+5. Choose your installation folder, preferably the root of a drive, without spaces. 
+Avoid "C" drive, "Programs files" folders due to permission issues that may come up later. 
+You can also use a removable drive, pen/flash drive, SD card etc
+
 [[images/xampp/Installation Folder.png]]
+
 6. Step through the following screens
+
 [[images/xampp/5.png]]
+
 [[images/xampp/6.png]]
+
 7. If you choose to start the control panel in the above screen (this is good as it will help confirm if your installation is ok), 2 screens down, you may get warnings about administrator rights since control panel will not be started with administrator rights, in this case, click quit and restart the control panel.
 8. Choose your language
+
 [[images/xampp/Install Language.png]]
+
 9. Quit control panel
+
 [[images/xampp/quit control panel.png]]
+
 10. To Start up xampp control panel with administrator rights. Go to your installation directory. In this case g:/xampp719
 11. Right click on xampp-control
+
 [[images/xampp/XAMPP Control.png]]
+
 12. Choose run as administrator
+
 [[images/xampp/Run As Administrator.png]]
+
 13. Accept the next prompt
 14. The running xampp control panel will be displayed
+
 [[images/xampp/XAMPP Control Panel Running.png]]
+
 15. Start the Apache and MySql servers (this are the minimum requirement)
 16. Accept windows firewall prompts if you use windows firewall, or configure your firewall to allow these servers to be accessed on your network.
+
 [[images/xampp/Windows Firewall.png]]
+
 17. You may enable the servers as service, if you want to automatically start them when windows start. (Not a good idea if you install on a removable drive/ flash drive) Otherwise, start servers when required through xampp-control panel as described above.
 18. You will need to configure MySql server to use password, (to make life easy when installing churchCRM or other applications requiring database access) as the default installation uses no password.
 19. You can do this with the "XAMPP Shell" (command prompt). 
@@ -36,18 +61,30 @@ Follow this link to [Install ChurchCRM in XAMPP](https://github.com/ChurchCRM/CR
 	`mysqladmin.exe -u root password secret`
 	This sets the root password to 'secret'.
 	Or edit the config file directly
+
 [[images/xampp/Open Shell Command.png]]
+
 [[images/xampp/Shell Window.png]]
+
 21. After changing the password you'll have to reconfigure phpMyAdmin to use the new password, otherwise it won't be able to access the databases. 
-22. To do that, open the file config.inc.php in `\xampp\phpmyadmin` and edit the following lines:
+22. To do that, open the file config.inc.php in 
+`\xampp\phpmyadmin` and edit the following lines:
+
 `$cfg['Servers'][$i]['user']		= 'root';   // MySQL User`
 `$cfg['Servers'][$i]['auth_type']	= 'http';   // HTTP authentification`
+
 From This:-
+
 [[images/xampp/Old Auth.png]]
+
 To This:-
+
 [[images/xampp/New Auth.png]]
-So first the 'root' password is queried by the MySQL server, before phpMyAdmin may access.
-23. ChurchCRM and some other web applications require more than the default 2Mb php max file size upload limits in xampp. 
+
+So first the 'root' password is queried by the MySQL server, before phpMyAdmin may access.  
+
+23. ChurchCRM and some other web applications require more than the default 2Mb php max file size upload limits in xampp  
+ 
 24. To increase the allowed file size for uploads through PHP, follow these steps:
 
 Edit the php.ini file in the php/ subdirectory of your XAMPP installation directory (in this example- g:\xampp719\php). Within this file, find the post_max_size and upload_max_filesize variables and change them to reflect the new file upload limit.
@@ -58,20 +95,35 @@ Edit the php.ini file in the php/ subdirectory of your XAMPP installation direct
 	`; is disabled through enable_post_data_reading.`
 	`; http://php.net/post-max-size`
 	`post_max_size=128M`
+
 [[images/xampp/Post Max Size.png]]
+
 	`; Maximum allowed size for uploaded files.`
 	`; http://php.net/upload-max-filesize`
 	`upload_max_filesize=128M`
+
 [[images/xampp/Upload Max Size.png]]
-25. Save your changes to the file.
-26. Restart the Apache server. The new file upload limit will now come into effect.
-27. Start your browser and type `http://127.0.0.1` or `http://localhost` in the location bar. This would take you to the xampp dashboard.
-28. Go to `http://localhost/dashboard` for more help, how to, and FAQ
-Note that  `http://localhost`  may not work on some windows 10 intallations, use `http://127.0.0.1` instead.
+
+25. Save your changes to the file
+26. Restart the Apache server. The new file upload limit will now come into effect
+27. Start your browser and type `http://127.0.0.1` or `http://localhost` in the location bar. 
+This would take you to the xampp dashboard.
+28. Go to `http://localhost/dashboard` 
+for more help, how to, and FAQ
+
+Note that  `http://localhost`  may not work on some windows 10 installations, 
+use `http://127.0.0.1` instead.
+
 Apache server may not start if you have skype, vmware or some other applications using port 80.
-...
+
+***
+
 	NOTES
-XAMPP is not meant for production use but only for development environments. The way XAMPP is configured is to be open as possible to allow the developer anything s/he wants. For development environments this is great but in a production environment it could be fatal.
+XAMPP is not meant for production use but only for development environments.
+
+The way XAMPP is configured is to be open as possible to allow the developer anything s/he wants.
+ 
+For development environments this is great but in a production environment it could be fatal.
 	
 	
 	`###### ApacheFriends XAMPP Version 7.1.9 ######`
