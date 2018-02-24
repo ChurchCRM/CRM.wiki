@@ -1,14 +1,7 @@
-[Starting to use Swagger](https://github.com/ChurchCRM/CRM/blob/docs/swagger-api/swagger.json)
-
-Swagger Resources: 
-*  http://swagger.io/specification/
-*  http://swagger.io/docs/swagger-tools/#swagger-editor-documentation-0
-*  http://editor.swagger.io/#/
-*  https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer
-
-
-## Current API
+# Current API
 ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
+
+Please see the [Postman collections and Dev Env settings](https://github.com/ChurchCRM/CRM/tree/master/postman).
 
 ## People
 * [GET] /api/persons/search/:query
@@ -126,19 +119,4 @@ ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
 ## Search
 *  [GET]  /api/search/:query
   *  a search query.  Returns all instances of Persons, Families, Groups, Deposits, Checks, Payments that match the search query
-
-
-## Events
-No API Calls yet for Events
-
-## Utilities
-### Seed Data (/data/seed)
-* [GET] /data/seed/families/{count}
-  * Expects: A JSON element containing one element: families of type (int)
-  * Actions: Generates the supplied number of families in the ChurchCRM database using the randomuser.me web service.
-  * Returns: A JSON element containing statistics about the families added, as well as the raw data from the  randomuser.me data query.
-* [POST] /data/seed/sundaySchoolClasses (Not yet implemented)
-  * Expects:
-  * Actions:
-  * Returns:
 
