@@ -3,9 +3,6 @@ ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
 
 Please see the [Postman collections and Dev Env settings](https://github.com/ChurchCRM/CRM/tree/master/postman).
 
-## People
-* [GET] /api/persons/search/:query
-  * Returns a list of people who's first name or last name matches the :query parameter
 
 ## Families
 
