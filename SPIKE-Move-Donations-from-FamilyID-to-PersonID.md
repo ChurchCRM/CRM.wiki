@@ -63,7 +63,7 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * pledge_plg uses "groupkey" to "group" split pledges across different funds.  This key includes the family id.  Will need a migration script to update these group keys.
    -  GroupKey is a string concatenation of ```$methodSpecificID.'|'.$uniqueNum.'|'.$famID.'|'.$fundIDs.'|'.$date;``` as defined in https://github.com/ChurchCRM/CRM/blob/master/src/Include/Functions.php#L1873
 *  This database migration will be complex, and possibly beyond what's reasonable within MySQL.  A PHP-based upgrade script will probably be necessary.  Tracking in [#2983](../issues/2983)
-
+*  The double entry framework will create an "assets" account that will only grow since the users are not creating "expense" journal entries. As journal entries from donor accounts to donation funds accrue without related expenses, the donation fund accounts will not be accurate if/when expense tracking is created.   This will require a journal entry to "zero-out" or "balance" the relevant donation fund accounts.
 
 # Plan
 
