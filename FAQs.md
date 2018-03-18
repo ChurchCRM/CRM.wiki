@@ -54,13 +54,13 @@ extension=phar.so
 
 ## How do I setup my Logo or Letter Head?
 
-Many of the reports and documents you can generate from Church CRM allo the inclusion of a logo or letter head. By default, this will be the following files in the `/Images` directory:
+Many of the reports and documents you can generate from Church CRM allow the inclusion of a logo or letter head. By default, this will be the following files in the `/Images` directory:
 ```
 church_letterhead.jpg
 church_letterhead.png
 ```
 
-It may be tempting to simply upload your own artwork and rename the files as above, **but this is not "upgrade-safe"**. System upgrades will overwrite your files with the deafult ones again. The **correct method** is:
+It may be tempting to simply upload your own artwork and rename the files as above, **but this is not "upgrade-safe"**. System upgrades will overwrite your files with the default ones again. The **correct method** is:
 1. Ensure your letterhead or logo is 500x80 pixels or an exact multiple of this ratio (eg. 1000x160 is also acceptable).
 2. Your logo should be either PNG or JPEG/JPG format. Be aware only PNG supports transparency (*alpha channel*).
 3. Upload your image to `/Images` using FTP/sFTP/SSH (*whatever your hosting provider supports*).
