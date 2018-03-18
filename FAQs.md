@@ -51,3 +51,25 @@ you can add the following to your phprc file:
 ```
 extension=phar.so
 ```
+
+
+## How do I setup my Logo or Letter Head?
+
+Many of the reports and documents you can generate from Church CRM allo the inclusion of a logo or letter head. By default, this will be the following files in the `/Images` directory:
+```
+church_letterhead.jpg
+church_letterhead.png
+```
+
+It may be tempting to simply upload your own artwork and rename the files as above, **but this is not "upgrade-safe"**. System upgrades will overwrite your files with the deafult ones again. The **correct method** is:
+1. Ensure your letterhead or logo is 500x80 pixels or an exact multiple of this ratio (eg. 1000x160 is also acceptable).
+2. Your logo should be either PNG or JPEG/JPG format. Be aware only PNG supports transparency (*alpha channel*).
+3. Upload your image to `/Images` using FTP/sFTP/SSH (*whatever your hosting provider supports*).
+   eg. using SSH secure copy:
+
+   ```scp my_fancy_letterhead.jpg user@hostingprovider:ChurchCRM/Images```
+4. Log into your Church CRM with admin privileges.
+5. Go to Admin -> Edit General Settings ->R eport Settings
+6. Change the value of `sDirLetterHead` to `../Images/<your_file_name>` and hit "Save Settings".
+
+   *Where ``<your_file_name>`` is the name of the image you uploaded in step #3*
