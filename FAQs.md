@@ -68,7 +68,7 @@ It may be tempting to simply upload your own artwork and rename the files as abo
 
    ```scp my_fancy_letterhead.jpg user@hostingprovider:ChurchCRM/Images```
 4. Log into your Church CRM with admin privileges.
-5. Go to Admin -> Edit General Settings ->R eport Settings
+5. Go to Admin -> Edit General Settings -> Report Settings
 6. Change the value of `sDirLetterHead` to `../Images/<your_file_name>` and hit "Save Settings".
 
    *Where ``<your_file_name>`` is the name of the image you uploaded in step #3*
