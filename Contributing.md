@@ -74,31 +74,6 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 ## 3. Submitting changes
 
-**a. Genuine User Interface (GUI)**
-
-* When you're sure that the functionality(ies), you will introduce, aren't breaking something or introducing a more complex workflow for the user, you can add your PR to the community.
-
-* Don't forget the rules, more than three clicks lose the user.
-
-* If you introduce a code that will take a more complex comprehension for the user to do the same thing will lose the user.
-
-* We are working with real time application, so reflecting the result when you reload the page nor after more than 5 seconds isn't really a feature for the user but a backward.
-
-* Focus ever on user friendly application and user friendly code, it's nice that another new contributor could understand what was done.
-
-Don't forget to add tooltip everywhere and comment in the code, comprehension in the CRM nor for the new contributors is a main point.
-
-Our goal is to have the easier CRM of the world to manage a church.
-Last : focus on the user and only the user.
-
-**b. CODING part**
-
-* If the goal of your PR is to change the kernel, don't forget that all the code above are really fit the last kernel.
-It's potentially many bugs at the end in many parts of ChurchCRM and many things to corrected, and for nothing (because the user couldn't see the reflected changes). 
-So our goal is to involve the kernel to increase the functionalities of ChurchCRM or to stabilise the CRM.
-
-* We're focusing to involve the functionalities and to correct bugs they will introduce and not to introduce new one with only kernel changes.
-
 When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
 
 If your changes affect the UI/UX, Please include a screenshot or screencast ([LICEcap](http://www.cockos.com/licecap/) is a free animated GIF screen cast application)
