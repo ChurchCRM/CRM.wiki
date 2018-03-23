@@ -89,6 +89,50 @@ All unreleased code within organizational repositories should not be used in pro
 
 If you require a personal branch that is not to be modified by ChurchCRM maintainers, please [Create a Fork](https://help.github.com/articles/fork-a-repo/) of the project in your own GitHub account. You can still create pull requests to the core project from your fork. 
 
+### Personal Forks
+If you have already cloned the ChurchCRM/CRM repository and now wish to contribute to development efforts, you may need to take additional steps:
+
+1) Obtain a list of ["Git remotes"](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) from your current repository:
+```
+> git remote -v
+```
+You will likely see the official remote listed:
+```
+origin  https://github.com/ChurchCRM/CRM.git (fetch
+origin  https://github.com/ChurchCRM/CRM.git (push)
+```
+2) Remove the reference to the official ChurchCRM origin:
+```
+> git remote remove origin
+> git remote -v
+origin
+```
+Note that there is no longer an HTTPS url associated with ```origin```
+
+3) Update your copy of the repository to point at your personal fork:
+```
+> git remote add origin https://github.com/<YOUR GIT USERNAME>/CRM.git
+> git remote -v
+origin  https://github.com/<YOUR GIT USERNAME>/CRM.git (fetch)
+origin  https://github.com/<YOUR GIT USERNAME>/CRM.git (push)
+```
+
+4) Push your local copy of the repository to your personal fork
+```
+> git push --set-upstream origin master
+Counting objects: 2941, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (1932/1932), done.
+Writing objects: 100% (2941/2941), 4.72 MiB | 4.04 MiB/s, done.
+Total 2941 (delta 1951), reused 1485 (delta 746)
+remote: Resolving deltas: 100% (1951/1951), completed with 259 local objects.
+To https://github.com/crossan007/CRM.git
+   7c3f2af86..2c2373dea  master -> master
+Branch 'master' set up to track remote branch 'master' from 'origin'.
+```
+
+
+
 
 **We cannot guarantee compatibility with future release from personal forks.**
 In other words, if you modify a file that is also modified in a future release, your changes will be lost.
