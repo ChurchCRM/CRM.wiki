@@ -44,8 +44,6 @@ In addition to the above roles, the following actions are controlled granularly 
 
 ###bAddEvent
 
-###bSeePrivacyData
-
 ## Developer Notes
 Security is currently handled by $_SESSION variables.  If a user has been assigned a given role, the name of that role will be present as a key in the $_SESSION array.
 
