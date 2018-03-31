@@ -23,5 +23,5 @@ Unfortunately, in the 3.0.0 release, a bug was introduced that prevents auto-upg
 1. Ensure you have access to the deployed ChurchCRM code.
 2. Edit the following File - `ChurchCRM/Service/SystemService.php`
 3. Update Line 382 from `$release = $this->getLatestRelese();` to `$release = $this->getLatestRelease();`	
-4. Try the "Auto Upgrade" process listed at the top of this page. 
+4. Try the **Auto Upgrade** process listed at the top of this page. 
 
