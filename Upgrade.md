@@ -18,9 +18,10 @@
 
 # 3.0.0 and 3.0.1 Automatic Upgrade Fix
 
-I'm afraid we broke the automatic upgrade while cleaning some code smell. The good news it is an easy fix.
+Unfortunately, in the 3.0.0 release a bug was introduced that prevents auto-upgrade from succeeding.  This bug also affects 3.0.1.   The good news is that it's an easy fix:
 
 1. Ensure you have access to the deployed ChurchCRM code.
 2. Edit the following File - `ChurchCRM/Service/SystemService.php`
 3. Update Line 382 from `$release = $this->getLatestRelese();` to `$release = $this->getLatestRelease();`	
-4. Try the Auto upgrade listed above 
+4. Try the "Auto Upgrade" process listed at the top of this page. 
+
