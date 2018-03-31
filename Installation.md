@@ -9,7 +9,7 @@
 - [Installing On Azure](Installing-LAMP-and-ChurchCRM-on-Azure)
 - [WAMP](WAMP)
 - [XAMPP](Installing-xampp-for-ChurchCRM)
-- [CentOS 7](Install-on-CentOS-7)
+- [CentOS 7](https://github.com/rbeerster/CRM/wiki/Install-on-CentOS-7)
 
 ## Video 
 
