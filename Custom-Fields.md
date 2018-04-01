@@ -24,7 +24,7 @@ Custom Fields allow you to expand the functionality of ChurchCRM beyond the base
 2. Click on _"Edit Group-Specific Properties Form"_.
 If this link is not visible, this group may not have group-specific properties enabled (_see step 1 above_).
    ![Add/Edit Group-Specific Property](images/Features/Custom_Fields/Custom_Fields_Group_Add_Edit_Prop.png)
-4. To add a new field, select the type, name, description and click _"Add New Field"_.
+3. To add a new field, select the type, name, description and click _"Add New Field"_.
    ![Group-Specific Field Form](images/Features/Custom_Fields/Custom_Fields_Group_Spec_Form.png)
 
 ## What are the Types?
