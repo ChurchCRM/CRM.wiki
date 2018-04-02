@@ -54,7 +54,7 @@ Custom Person Fields is a powerful feature that allows you to add any fields tha
 
 ## How do I use Custom Person Fields?
 
-See the [Custom Fields](Custom Fields) help topic.
+See the [Custom Fields](Custom-Fields) help topic.
 
 ## How do I put a Person in the Cart?
 
