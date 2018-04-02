@@ -4,23 +4,28 @@ Custom Fields allow you to expand the functionality of ChurchCRM beyond the base
 
 ## How do I assign Custom Fields?
 
-![Gear menu](images/gear_menu.png)
-
 #### For people and families:
 
-1. Click the ⚙ (gear) icon dropdown menu (see [Administration](Administration))
-  - For people click on _"Edit Custom Person Fields"_
-  - For families click on _"Edit Custom Family Fields"_
-2. To add a new field, select the type, a name and the side on which it should appear.
-3. The name will appear in the shaded box on Person View and the side determines which column it shows up in when viewing the Person View.
+1. Click the _"People"_ menu on the left side panel
+2. Then click _"Admin"_
+  - For people click on _"Person Custom Fields"_
+  - For families click on _"Family Custom Fields"_
+  ![People Admin](images/Features/Custom_Fields/Custom_Fields_Admin_Side_Menu.png)
+3. To add a new field, select the type, a name and the side on which it should appear along with any security options this new field requires.
+  ![Person Custom Field](images/Features/Custom_Fields/Custom_Fields_Person_Add.png)
+4. The name will appear in the shaded box on Person View and the side determines which column it shows up in when viewing the Person View.
 
 #### For groups:
 
-1. Click on the group you wish to add a custom field to
+1. Click on the group you wish to add a custom field to, and ensure Group Specific Properties has been enabled. When prompted, answer 
+   ![Enable Group Specific Properties](images/Features/Custom_Fields/Custom_Fields_Group_Spec_Toggle.png)
+   Then confirm...
+   ![Confirm Enable of Group Specific Properties](images/Features/Custom_Fields/Custom_Fields_Group_Spec_Confirm.png)
 2. Click on _"Edit Group-Specific Properties Form"_.
-If this link is not visible, this group may not have group-specific properties enabled.
-3. Click on _"Edit this Group"_ and select the checkbox by _"Use group-specific properties?"_.
-4. Too add a new field, select the type, name, description and click _"Add new field"_.
+If this link is not visible, this group may not have group-specific properties enabled (_see step 1 above_).
+   ![Add/Edit Group-Specific Property](images/Features/Custom_Fields/Custom_Fields_Group_Add_Edit_Prop.png)
+3. To add a new field, select the type, name, description and click _"Add New Field"_.
+   ![Group-Specific Field Form](images/Features/Custom_Fields/Custom_Fields_Group_Spec_Form.png)
 
 ## What are the Types?
 
