@@ -6,14 +6,6 @@ Please see the [Postman collections and Dev Env settings](https://github.com/Chu
 
 ## Families
 
-* [GET] /families/byCheckNumber/:tScanString
-  * Returns a family string based on the scan string of an MICR reader containing a routing and account number
-* [GET] /families/byEnvelopeNumber/:tEnvelopeNumber
-  * Returns a family string based on the the requested envelope number
-* [GET] /api/families/search/:query
-  * Returns a list of the families who's name matches the :query parameter
-* [GET] /api/families/lastedited
-  * Returns a the last 10 updated families
 * [POST]  /api/families/:familyId/activate/:status
   * Update the family status to activated or deactivated with :familyId and :status true/false. Pass true to activate and false to deactivate.
 
@@ -65,8 +57,6 @@ Please see the [Postman collections and Dev Env settings](https://github.com/Chu
 *  [POST]  /api/:groupID/settings/email/export/{true/false}
   *  sets the email export status to true or false
 
-
-
 ## Deposits
 *  [GET] /
   * Returns all deposits
@@ -112,8 +102,3 @@ Please see the [Postman collections and Dev Env settings](https://github.com/Chu
 
 * [DELETE] /:groupKey
   * Deleted the payment with the specified GroupKey
-
-## Search
-*  [GET]  /api/search/:query
-  *  a search query.  Returns all instances of Persons, Families, Groups, Deposits, Checks, Payments that match the search query
-
