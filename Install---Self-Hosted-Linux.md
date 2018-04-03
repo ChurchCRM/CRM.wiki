@@ -1,4 +1,4 @@
-Update April 3, 2018: A newer intallation page is available at (Installing-on-CentOS-7).
+__Update__ April 3, 2018: A newer intallation page is available at [Installing on CentOS 7](Installing-on-CentOS-7).
 
 This page needs a lot of love, and is currently a pastebin of possibly-working server config snippets.
 
