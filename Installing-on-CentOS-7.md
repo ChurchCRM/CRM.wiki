@@ -427,6 +427,10 @@ If you are using SELinux, you will need to set these permissions.
 setsebool -P httpd_unified 1
 setsebool -P httpd_execmem 1
 ```
+Additionally, if you set the SMTP host (sSMTPHost variable) to localhost for emailing you will need to set this.
+```
+setsebool -P httpd_can_sendmail 1
+```
 ## Test the installation
 Open a browser to `http://YOURSITE.DOMAIN/churchcrm` and your site should redirect to https and display the setup dialog.
 
