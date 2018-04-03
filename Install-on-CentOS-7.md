@@ -432,13 +432,13 @@ Open a browser to `http://YOURSITE.DOMAIN/churchcrm` and your site should redire
 
 #### Setup Dialog
 Review the information on the first setup page and correct any issues marked with an 'X'.
-![alt text](https://raw.githubusercontent.com/wiki/rbeerster/CRM/images/Setup/setup-1.png "Setup Screen 1")
+![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-1.png "Setup Screen 1")
 Make any changes and reload the page in your browser until you have all checkmarks. Then click Next.
-![alt text](https://raw.githubusercontent.com/wiki/rbeerster/CRM/images/Setup/setup-2.png "Setup Screen 2")
+![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-2.png "Setup Screen 2")
 Review this information and click Next.
-![alt text](https://raw.githubusercontent.com/wiki/rbeerster/CRM/images/Setup/setup-3.png "Setup Screen 3")
+![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-3.png "Setup Screen 3")
 Enter the Root Path for your installation. In this example it is `/churchcrm`.  Enter the Base URL.  The example development VM used here was `church-dev.home`. You will need to enter `https://YOURSITE.DOMAIN` and click Next.
-![alt text](https://raw.githubusercontent.com/wiki/rbeerster/CRM/images/Setup/setup-4.png "Setup Screen 4")
+![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-4.png "Setup Screen 4")
 Enter the database host, typically `localhost`.
 Enter the database port, typically `3306` for MySQL.
 Enter the datebase, `churchcrm` in this example.
