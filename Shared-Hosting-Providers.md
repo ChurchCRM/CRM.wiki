@@ -7,3 +7,6 @@
 # Issues Reported
 * FatCow
     - [#3646](https://github.com/ChurchCRM/CRM/issues/3646)
+
+* Name Cheap
+    - [#3329](https://github.com/ChurchCRM/CRM/issues/3329)
