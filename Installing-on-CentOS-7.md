@@ -1,4 +1,4 @@
-# Installation on CentOS 7
+# Installing on CentOS 7
 
 These installation instructions assume some familiarity with the Linux operating system and using the command line interpreter. Successful installation of the ChurchCRM application will require root privilege, editing configuration files, and restarting processes. Just take care when you cut and paste or type the commands.
 
