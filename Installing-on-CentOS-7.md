@@ -225,7 +225,8 @@ chown -R apache:apache /var/www/html/churchcrm/Images
 chown root:apache /var/www/html/churchcrm/tmp_attach
 chmod g+w /var/www/html/churchcrm/tmp_attach/
 cd /var/www/html/churchcrm
-ln -s signatures.json integrityCheck.json
+cp /var/www/html/churchcrm{signatures,integrityCheck}.json 
+chown apache:apache /var/www/html/churchcrm/integrityCheck.json
 ```
 #### Configure the Apache web server to serve the ChurchCRM application
 Edit `/etc/httpd/conf.d/ssl.conf` removing, but __saving__ everything from `<Virtualhost>` to `</Virtualhost>`.  The `<Virtualhost>` part will be the beginning of `/etc/httpd/conf.d/YOURSITE.conf`. Save `/etc/httpd/conf.d/ssl.conf`.
@@ -463,9 +464,12 @@ In the event that the application is not correctly integrating with the PHP Hype
 * The Apache web server `/var/log/httpd/*`
 * SELinux `/var/log/audit/audit.log`
 
-#### The ChurchCRM Application
-If the site renders without CSS, check the permissions on the `/var/www/html/churchcrm` directory.
+#### Page rendering or style (CSS) issues
+If you are experiencing any page rendering or style (CSS) issues, start by clearing your browser cache. If you are unsure how to do this, just use Google to search for `clear browser cache` and follow the instructions.
 
+If the site renders without style (CSS), check the permissions on the `/var/www/html/churchcrm` directory.
+
+If this does not fix the issue, review the log files mentioned above.
 #### SELinux
 If you suspect SELinux is causing problems or you find `denied` actions in the `/var/log/audit/audit.log`, your can __temporarily__ set SELinux from Enforcing to Permissive:
 ```
