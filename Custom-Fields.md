@@ -29,7 +29,7 @@ If this link is not visible, this group may not have group-specific properties e
 
 ## What are the Types?
 
-See the [Custom Fields Types](Custon-Fields-Types) help topic.
+See the [Custom Fields Types](Custom-Fields-Types) help topic.
 
 ## How do I edit a Custom Field?
 
