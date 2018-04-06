@@ -105,6 +105,7 @@ This process requires the following steps:
    If you are using phpMyAdmin
 
    a. expand the `churchcrm` database and click on the "**Tables**" - this will populate the right panel with all the tables in the database:
+
       ![Expand database and select tables](images/Rollback/phpMyAdmin-tables-1.png)
 
    b. Scroll to the bottom of the tables list on the right.
@@ -115,7 +116,7 @@ This process requires the following steps:
 
    e. Select "**Drop**"
 
-      ![Select all tables and drop](/images/Rollback/phpMyAdmin-tables-2.png)
+      ![Select all tables and drop](images/Rollback/phpMyAdmin-tables-2.png)
 
 4. Deploy the desired version of the ChurchCRM zip file - essentially, treat this as a "new" installation and follow the relevant [installation instructions](Installation) for your hosting setup.
 5. Open the URL for your ChurchCRM instance and run through the ChurchCRM setup process.
