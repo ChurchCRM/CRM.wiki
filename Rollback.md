@@ -105,7 +105,7 @@ This process requires the following steps:
    If you are using phpMyAdmin
 
    a. expand the `churchcrm` database and click on the "**Tables**" - this will populate the right panel with all the tables in the database:
-      ![Expand database and select tables](/images/Rollback/phpMyAdmin-tables-1.png)
+      ![Expand database and select tables](images/Rollback/phpMyAdmin-tables-1.png)
 
    b. Scroll to the bottom of the tables list on the right.
 
