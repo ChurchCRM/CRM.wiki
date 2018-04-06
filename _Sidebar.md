@@ -11,6 +11,7 @@
   * [500 Error](500-Error)
 * [3rd Party Software](3rd-Party-Software)
 * [Upgrade](Upgrade)
+  * [Rollback](Rollback)
 * [Features](Features)
 * [Help](Help)
 * [Development](Development)
