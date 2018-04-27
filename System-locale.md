@@ -4,7 +4,7 @@
     The hosting system must have the correct locale as gettext depends on system libs for localization
      - see [HowTo : Change Locale (Language and Character Set) in Linux](http://www.shellhacks.com/en/HowTo-Change-Locale-Language-and-Character-Set-in-Linux)
 
-2. Click the gears icon on the top right corner
+2. Click the "Admin" left-nav menu, and choose "Edit General Settings"
 3. Select Settings tab
 4. Click System Settings  
 3. Select ```Localization``` tab
