@@ -1,5 +1,6 @@
-The admin menu is accessible by clicking the ⚙ icon in the top right corner (see screenshot).
+The admin menu is accessible by clicking the "Admin" left-nav menu (see screenshot).
 
+![Admin Menu](images/Setup/admin-left-nav-1.png)
 
 ## How do I add new Users?
 
@@ -34,4 +35,4 @@ In General Settings | System Settings, modify the following values:
 
 * **sExternalBackupAutoInterval**
   If you'd like backups to occur automatically, enter the interval (in hours) at which you would like an automatic backup to take place.  ChurchCRM does not rotate backup files.  
-  ChurchCRM evaulates whether to make a backup with each page request, so the interval between backups is not guaranteed.
+  ChurchCRM evaluates whether to make a backup with each page request, so the interval between backups is not guaranteed.
