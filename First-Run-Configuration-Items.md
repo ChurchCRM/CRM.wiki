@@ -1,7 +1,9 @@
 ## Configuring ChurchCRM
 
 ### General Settings
-At the top right of the page select the gear icon ⚙ then select >>Edit General Settings
+At the top right of the page select the "Admin" left-nav menu, and choose "Edit General Settings"
+
+![Edit General Settings](images/Setup/admin-gen-settings-1.png)
 
 * You might want to change the `sDefaultPass` to something that pertains to your organization. This is the default password that all new accounts are assigned until they log in and set their own.
 * Set `sLanguage` in the Localization tab, to change the language of system.
