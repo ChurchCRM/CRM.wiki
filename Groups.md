@@ -90,7 +90,7 @@ Group-Specific Properties is a powerful feature that allows you to add any field
 
 ### How do I use Group-Specific Properties?
 
-See the Custom Fields help topic.
+See the [Custom Fields](https://github.com/ChurchCRM/CRM/wiki/Custom-Fields) help topic.
 
 ### How do I add People to a Group?
 
