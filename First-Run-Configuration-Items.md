@@ -66,10 +66,12 @@ Otherwise, with the right timing, anybody can download and read the temporary
 files used in creating database backups. Different web servers have various means of access
 control.  For example, in Apache you might add this to your httpd.conf:
 
+```
 <Directory /home/httpd/html/churchcrm/SQL>
  Order deny,allow
  Deny from all
 </Directory>
+```
 
 Please see your web server's documentation if you need further help.
 
