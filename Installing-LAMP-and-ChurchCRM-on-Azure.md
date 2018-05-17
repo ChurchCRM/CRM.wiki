@@ -1,4 +1,5 @@
-big thanks to [@merkorios](https://github.com/merkorios) for this doc
+_Big thanks to [@merkorios](https://github.com/merkorios) for this doc_
+
 ***Installing LAMP and ChurchCRM on Azure***
 
 1.  On Azure
@@ -76,140 +77,138 @@ big thanks to [@merkorios](https://github.com/merkorios) for this doc
 
 4.  Updates
 
-    1.  sudo bash
+    1.  `sudo bash`
 
-    2.  apt-get update
+    2.  `apt-get update`
 
-    3.  apt-get -y upgrade
+    3.  `apt-get -y upgrade`
 
-    4.  apt-get -y dist-upgrade
+    4.  `apt-get -y dist-upgrade`
 
-    5.  apt-get -y autoremove
+    5.  `apt-get -y autoremove`
 
 5.  Configuring LAMP
 
-    1.  apt-get -y install apache2
+    1.  `apt-get -y install apache2`
 
-    2.  apt-get -y install mysql-server
+    2.  `apt-get -y install mysql-server`
 
-    3.  MySQLPassword
+    3.  Enter _MySQLPassword_
 
-    4.  MySQLRepeat password
+    4.  Confirm _MySQLPassword_
 
-    5.  apt-get -y install php
+    5.  `apt-get -y install php`
 
-    6.  apt-get -y install php-curl php-cli php-dev php-gd php-intl
-        php-mcrypt php-json php-mysql php-opcache php-bcmath
-        php-mbstring php-soap php-xml php-zip gettext unzip
+    6.  `apt-get -y install php-curl php-cli php-dev php-gd php-intl 
+        php-mcrypt php-json php-mysql php-opcache php-bcmath 
+        php-mbstring php-soap php-xml php-zip gettext unzip`
 
 6.  Allow custom URLs
 
-    1.  a2enmod rewrite
+    1.  `a2enmod rewrite`
 
 7.  Create a database
 
-    1.  mysql -u root -p
+    1.  `mysql -u root -p`
 
-    2.  MySQLPassword
+    2.  Enter _MySQLPassword_
 
-    3.  CREATE DATABASE churchcrm;
+    3.  `CREATE DATABASE churchcrm;`
 
-    4.  CREATE USER 'churchcrm'@'localhost' IDENTIFIED BY
-        'Put\_your\_database\_password\_here';
+    4.  `CREATE USER 'churchcrm'@'localhost' IDENTIFIED BY
+        'Put\_your\_database\_password\_here';`
 
-    5.  GRANT ALL ON churchcrm.\* TO churchcrm@'localhost';
+    5.  `GRANT ALL ON churchcrm.\* TO churchcrm@'localhost';`
 
-    6.  Exit
+    6.  `exit;`
 
-8.  Edit 000-default.conf file
+8.  Edit `000-default.conf` file
 
     1.  Hostname
 
         -   Take note of your hostname
 
-    2.  nano /etc/apache2/sites-available/000-default.conf
+    2.  `nano /etc/apache2/sites-available/000-default.conf`
 
         -   Find “\#ServerName
             [www.example.com](http://www.example.com)”
 
-        -   Remove the \# and change www.example.com to the hostname
+        -   Remove the \# and change `www.example.com` to the hostname (_See step #1_)
 
-        -   Find “DocumentRoot /var/www/html” and put a forward slash on
-            the end so it looks like this: DocumentRoot /var/www/html/
+        -   Find “`DocumentRoot /var/www/html`” and put a forward slash on
+            the end so it looks like this: `DocumentRoot /var/www/html/`
 
-    3.  CTRL+x ; Y ; Enter
+    3.  `CTRL+x` ; `Y` ; `Enter`
 
 9.  Edit hosts file
 
-    1.  ifconfig
+    1.  `ifconfig`
 
         -   Take note of your local IP address
 
-    2.  nano /etc/hosts
+    2.  `nano /etc/hosts`
 
-        -   Under 127.0.0.1 localhost put in your local IP address and
+        -   Under `127.0.0.1 localhost` put in your local IP address and
             hostname so it looks like this (yours might be different):
 
+            ```
             127.0.0.1 localhost
-
             10.0.0.4 LAMPServer
+            ```
 
-    3.  CTRL+x ; Y ; Enter
+    3.  `CTRL+x` ; `Y` ; `Enter`
 
-10. Edit apache2.conf file
+10. Edit `apache2.conf` file
 
-    1.  nano /etc/apache2/apache2.conf
+    1.  `nano /etc/apache2/apache2.conf`
 
         -   Find:
 
-            &lt;Directory /var/www/&gt;
+            ```
+            <Directory /var/www/>
+                Options Indexes FollowSymLinks
+                AllowOverride None
+                Require all granted
+            </Directory>
+            ```
 
-            Options Indexes FollowSymLinks
+        -   Change `AllowOverride` from `None` to `All`
 
-            AllowOverride None
+    2.  `CTRL+x` ; `Y` ; `Enter`
 
-            Require all granted
+11. Edit `php.ini` file
 
-            &lt;/Directory&gt;
+    1.  `nano /etc/php/7.0/apache2/php.ini`
 
-        -   Change AllowOverride to All
+        -   Under “`[PHP];`”
 
-    2.  CTRL+x ; Y ; Enter
+        -   Add: `register_globals=0;`
 
-11. Edit php.ini file
+        -   Find `memory_limit = 128M` and change it to `32M`
 
-    1.  nano /etc/php/7.0/apache2/php.ini
+        -   Find `upload_max_filesize = 2M` and change it to `24M`
 
-        -   Under “\[PHP\];”
+        -   Find `post_max_size = 8M` and change it to `32M`
 
-        -   Add: register\_globals=0;
+    2.  `CTRL+x` ; `Y` ; `Enter`
 
-        -   Find “memory\_limit = 128M” and change it to 32M
+12. Remove `index.html`
 
-        -   Find “upload\_max\_filesize = 2M” and change it to 24M
-
-        -   Find “post\_max\_size = 8M” and change it to 32M
-
-    2.  CTRL+x ; Y ; Enter
-
-12. Remove index.html
-
-    1.  rm /var/www/html/index.html
+    1.  `rm /var/www/html/index.html`
 
 13. Configure ChurchCRM (USE THIS VERSION!!!)
 
-    1.  wget
-        <https://github.com/ChurchCRM/CRM/releases/download/2.9.4/ChurchCRM-2.9.4.zip>
+    1.  `wget https://github.com/ChurchCRM/CRM/releases/download/2.9.4/ChurchCRM-2.9.4.zip`
 
-    2.  unzip ChurchCRM-2.9.4.zip
+    2.  `unzip ChurchCRM-2.9.4.zip`
 
-    3.  rsync -av churchcrm/ /var/www/html/
+    3.  `rsync -av churchcrm/ /var/www/html/`
 
-    4.  chown -R www-data:www-data /var/www/html
+    4.  `chown -R www-data:www-data /var/www/html`
 
-    5.  chmod -R 755 /var/www/html
+    5.  `chmod -R 755 /var/www/html`
 
-14. RESTART the virtual machine
+14. *RESTART* the virtual machine
 
 15. On Azure
 
@@ -221,29 +220,29 @@ big thanks to [@merkorios](https://github.com/merkorios) for this doc
 
     4.  Click Add inbound port rule
 
-        -   In the Service drop down select HTTP
+        -   In the Service drop down select `HTTP`
 
-        -   Change the Name to HTTP\_in and click OK
+        -   Change the Name to `HTTP_in` and click OK
 
     5.  Click Add outbound port rule
 
         -   In the Service drop down select HTTP
 
-        -   Change the Name to HTTP\_out and click OK
+        -   Change the Name to `HTTP_out` and click OK
 
     6.  Click Add outbound port rule
 
-        -   In the Service drop down select SMTP
+        -   In the Service drop down select `SMTP`
 
-        -   Change the Name to SMTP25\_out and click OK
+        -   Change the Name to `SMTP25_out` and click OK
 
     7.  Click Add outbound port rule
 
-        -   In the Service drop down select Custom
+        -   In the Service drop down select `Custom`
 
-        -   Change the Port ranges to 587
+        -   Change the Port ranges to `587`
 
-        -   Change the Name to SMTP587\_out and click OK
+        -   Change the Name to `SMTP587_out` and click OK
 
 16. In your browser
 
@@ -257,11 +256,11 @@ big thanks to [@merkorios](https://github.com/merkorios) for this doc
 
     4.  Click Next
 
-    5.  Database Server Name: localhost
+    5.  Database Server Name: `localhost`
 
-    6.  Database Name: churchcrm
+    6.  Database Name: `churchcrm`
 
-    7.  user: churchcrm
+    7.  user: `churchcrm`
 
     8.  password: \*\*\*\*
 
@@ -271,19 +270,20 @@ big thanks to [@merkorios](https://github.com/merkorios) for this doc
 
 17. On the login page
 
-    1.  Username: Admin
+    1.  Username: `Admin`
 
-    2.  Password: changeme
+    2.  Password: `changeme`
 
     3.  Click Login
 
-    4.  Old Password: changeme
+    4.  Old Password: `changeme`
 
     5.  New Password: \*\*\*\*
 
 18. Update to the latest version
 
-    1.  Click the gear icon in top right corner and click new release
+    1.  Click the Tasks icon in top right corner and click new release
+        ![Task Menu Icon](images/Setup/admin-task-menu-1.png)
 
     2.  follow the prompts
 
