@@ -65,7 +65,7 @@ in this form, except for the last six fields.  Of the last six fields, the first
 
 * **Fix problems with payments that did not clear** Press _"Details"_ for any transactions that do not clear to see why the transaction failed.  Edit the automatic transaction record using the Family view to correct any errors.  After making corrections, repeat the _"Process payments"_ step to re-submit the failed transactions. Successful transactions will not be submitted again.
 
-* **Close the deposit slip** Enable _"Close deposit slip"_ when finished  with this deposit slip, and press _"Save"_.
+* **Close the deposit slip** Enable _"Close deposit slip"_ when finished with this deposit slip, and press _"Save"_.
 
 ## How do I enter a payment?
 
@@ -84,31 +84,16 @@ Payments are very similar to pledges.  There are two ways in which payments can 
 
   The layout for most QuickBooks deposit tickets should nearly identical; however, differences in printers and deposit ticket providers may require you to adjust the position of various elements of the report.
 
-  1. Click on the 'Gear' in the upper right corner, and select 'General Settings'
+  1. Click on the "Admin" left-nav menu, and choose "Edit General Settings"
 
-      ![Admin (gear) menu](images/gear_menu.png)
+      ![Admin (gear) menu](images/Setup/admin-gen-settings-1.png)
 
   2. Select the 'Report Settings' tab.
-
-      ![Admin (gear) menu](images/report_settings.png)
-
   3. Find the sQBDTSettings setting, and choose 'Edit Settings'
-
-      ![Admin (gear) menu](images/sQBDTSettings.png)
-
-  4. Adjust the values for each setting according.
-
-      ![Admin (gear) menu](images/sQBDTSettings2.png)
-
-  5. Use the report layout below for reference:
-
-      ![Admin (gear) menu](images/qbdt.png)
+  4. Adjust the values for each setting according to our needs.
 
 ## How do I Add a new Deposit Fund?
 
-1.  Click on the gears in the upper right corner.  Click on the right-most settings icon 
-[[images/Finances/funds-1.PNG]]
-
-2.  Select "Edit Donation Funds"
-
-3.  Use the on-screen editor to add / remove donation funds.
+1.  Click on the "Fundraiser" left-nav menu, and choose "Edit Fundraiser".
+    ![Fundraiser Admin](images/Finances/fund-raiser-admin-1.png)
+2.  Use the on-screen editor to add / remove donation funds.
