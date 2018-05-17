@@ -29,7 +29,7 @@ At the top right of the page select the "Admin" left-nav menu, and choose "Edit 
 
 
 ### Report Settings
-At the top right of the page, select the gear icon ⚙ and then select >>Edit Report Settings.
+At the top right of the page, select the "Admin" left-nav menu, and choose "Edit General Settings" then select the "Report Settings" tab at the top.
 The settings in this section define various reports, such as giving statements.
 
 ##### Church Information
@@ -55,8 +55,9 @@ These are the different signatures used on your financial reports.
 * Set `bDirLetterHead`
 
 ### Register your copy
-At the top right of the page select the gear icon ⚙ and then select >>Update Registration.
+At the top right of the page select the "Tasks" icon (_see screen shot below_) and then select >>Update Registration.
 This information is used to inform you of updates to the system.
+![Task Menu Icon](images/Setup/admin-task-menu-1.png)
 
 Security Considerations:
 ---------------------
@@ -72,15 +73,13 @@ control.  For example, in Apache you might add this to your httpd.conf:
 
 Please see your web server's documentation if you need further help.
 
-##System locale 
+## System locale 
 
 1. Ensure System has correct locals ```sudo locale-gen es_ES```
 
-    The hosting system must have the correct locale as gettext depends on system libs for localization
+    The hosting system must have the correct locale as `gettext` depends on system libs for localization
      - see [HowTo : Change Locale (Language and Character Set) in Linux](http://www.shellhacks.com/en/HowTo-Change-Locale-Language-and-Character-Set-in-Linux)
 
-2. Click the gears icon on the top right corner
-3. Select Settings tab
-4. Click System Settings  
+2. Click the "Admin" left-nav menu, and choose "Edit General Settings"
 3. Select ```Localization``` tab
-3. Change ```sLanguage``` to one of the available languages in the drop down. 
+4. Change ```sLanguage``` to one of the available languages in the drop down. 
