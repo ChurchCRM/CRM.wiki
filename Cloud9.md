@@ -55,9 +55,6 @@ Cloud9 by default shuts down mysql unless un start the project.  Cloud9 also shi
 
 - copy your own config files `cp BuildConfig.json.example BuildConfig.json`
 - update the json file with your own API keys from github and POEditor.com
-- NPM install `npm install`
-- update composer `npm run composer-update`
-- gen ORM classes `npm run orm-gen`
 
 # 8. Setup app
 - visit the url in the apache run tab
