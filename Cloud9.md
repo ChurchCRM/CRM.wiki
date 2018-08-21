@@ -15,34 +15,49 @@ Since our repo is storied in github, this is the best way to login to your Cloud
 
 # 4. Setup Apache 
 
-using the bash tab on the bottom type the following commands
+Using the bash tab on the bottom type the following commands to backup the old Apache config and copy new config file that update the root to `src` and changes the php log file location: 
 
-- backup old Apache config:  `sudo mv /etc/apache2/sites-enabled/001-cloud9.conf  /etc/apache2/sites-enabled/001-cloud9.conf.old`
-- copy new config file that update the root to `src` and changes the php log file location
- `sudo cp ./cloud9/001-cloud9.conf /etc/apache2/sites-enabled/001-cloud9.conf`
+```
+sudo mv /etc/apache2/sites-enabled/001-cloud9.conf  /etc/apache2/sites-enabled/001-cloud9.conf.old
+sudo cp ./cloud9/001-cloud9.conf /etc/apache2/sites-enabled/001-cloud9.con
+```
 
 # 5. Upgrade PHP
 
-- upgrade PHP packages
-  - `chmod +x ./cloud9/upgradePhp7.sh` 
-  - `./cloud9/upgradePhp7.sh`
+- upgrade PHP packages:
+
+```
+chmod +x ./cloud9/upgradePhp7.sh
+./cloud9/upgradePhp7.sh
+```
+
   - verify php version to be 7+ `php --version`
-  - upload_max_file needs to be increased in /etc/php/7.0/apache2/php.ini if you are testing large image uploads.
-# 6. Download and gen project files.
+  - upload_max_file needs to be increased in /etc/php/7.0/apache2/php.ini if you are testing large image uploads:
+
+```
+sudo sed -i 's/^upload_max_filesize.*$/upload_max_filesize = 2G/g' /etc/php/7.0/apache2/php.ini
+sudo sed -i 's/^post_max_size.*$/post_max_size = 2G/g' /etc/php/7.0/apache2/php.ini
+sudo sed -i 's/^memory_limit.*$/memory_limit = 2G/g' /etc/php/7.0/apache2/php.ini
+sudo sed -i 's/^memory_limit.*$/memory_limit = 2G/g' /etc/php/7.0/cli/php.ini
+```
+
+
+# 6. Setup DB / tools
+
+Cloud9 by default shuts down mysql unless un start the project.  Cloud9 also ships with an old version of Node/NPM, so this switches to 8LTS.
+
+- click the `run project` button
+- run bootstrap script
+  - `chmod +x ./cloud9/bootstrap.sh`
+  - `./cloud9/bootstrap.sh`
+
+# 7. Download and gen project files.
 
 - copy your own config files `cp BuildConfig.json.example BuildConfig.json`
 - update the json file with your own API keys from github and POEditor.com
 - NPM install `npm install`
 - update composer `npm run composer-update`
 - gen ORM classes `npm run orm-gen`
-
-# 7. Setup DB / tools
-
-Cloud9 by default shuts down mysql unless un start the project
-- click the `run project` button
-- run bootstrap script
-  - `chmod +x ./cloud9/bootstrap.sh`
-  - `./cloud9/bootstrap.sh`
 
 # 8. Setup app
 - visit the url in the apache run tab
