@@ -5,6 +5,7 @@
 The installation and setup process creates an admin user which can then use to create other users etc:
 
 Username: `admin`
+
 Password: `changeme`
 
 As the default password suggests, **you should change this as immediately after installation**.
