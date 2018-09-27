@@ -1,5 +1,14 @@
 # Installation
 
+## How do I log into a fresh install??
+
+The installation and setup process creates an admin user which can then use to create other users etc:
+
+Username: `admin`
+Password: `changeme`
+
+As the default password suggests, **you should change this as immediately after installation**.
+
 ## I get "Too Many Redirects" or errors while making API calls
 
 Please check whether mod_rewrite is working on your server.  In addition, read the comment thread at [#3153](https://github.com/ChurchCRM/CRM/issues/3153) for more steps on how to diagnose mod_rewrite.
