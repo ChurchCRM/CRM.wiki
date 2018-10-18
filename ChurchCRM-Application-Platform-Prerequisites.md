@@ -7,7 +7,18 @@ Validation occurs in https://github.com/ChurchCRM/CRM/blob/master/src/ChurchCRM/
 ## Prerequisites
 
 ### PHP 7.0+
+**Synopsis**
 
+ChurchCRM makes use of many features added with PHP 7.0.  Lower versions will not work.
+
+**Symptoms of failure**
+* Errors and warnings about missing functions (especially `random_bytes()`)
+
+**Steps for Resolution**
+* Shared Hosting (CPanel)
+  *  Ensure that you have PHP 7.0 or higher selected for this site.
+* Self-Hosted Linux:
+  *  Follow the steps at https://github.com/ChurchCRM/CRM/wiki/Install---Self-Hosted-Linux
 
 ### PCRE and UTF-8 Support
 
