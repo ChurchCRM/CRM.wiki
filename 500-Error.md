@@ -31,7 +31,7 @@ cPanal Should have a section to review your hosting Errors.
 if you running your own VM system, the PHP logs will include Error, please review them.
 
 ## Coaxing SLIM to display the real error:
-Described (here)[https://www.slimframework.com/docs/v3/handlers/error.html], remove the keys from the slim `$app`:
+Described [here](https://www.slimframework.com/docs/v3/handlers/error.html), remove the keys from the slim `$app`:
 ```
 unset($app->getContainer()['errorHandler']);
 unset($app->getContainer()['phpErrorHandler']);
