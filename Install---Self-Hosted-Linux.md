@@ -6,13 +6,6 @@ This page needs a lot of love, and is currently a pastebin of possibly-working s
 
 Currently, as ChurchCRM is still in development, an install script is not yet available. ChurchCRM can run on a LAMP server (Linux, Apache, Mysql, PHP) or a Shared Hosting account through a manual installation.
 
-## Check your server
-
-[Upload] (https://github.com/ChurchCRM/Check) `check.php` to your web server's document root, and then visit `check.php` in a web browser.
-
-This page should tell you everything you need to know to determine whether or not you can run ChurchCRM. 
-
-[More at our check repo] (https://github.com/ChurchCRM/Check) 
 
 ## How Do I Install ChurchCRM?
 
