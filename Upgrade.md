@@ -26,3 +26,39 @@ Unfortunately, in the 3.0.0 release, a bug was introduced that prevents auto-upg
 3. Update Line 382 from `$release = $this->getLatestRelese();` to `$release = $this->getLatestRelease();`	
 4. Try the **Auto Upgrade** process listed at the top of this page. 
 
+# 3.2.0 and 3.2.1 Automatic Upgrade Fix
+
+Unfortunately, in the 3.2.0 release, a bug was introduced that prevents auto-upgrade from succeeding.  This bug also affects 3.2.1.   The good news is that it's an easy fix with a few options:
+## Option 1
+Replace line 159 of `UpgradeCRM.php` with this line before opening the upgrade wizard:
+```
+      var downloadButton = "<button class=\"btn btn-primary\" id=\"downloadbutton\" role=\"button\" onclick=\"javascript:downloadbutton('"+data.BackupDownloadFileName+"')\"><i class='fa fa-download'></i>  "+data.BackupDownloadFileName+"</button>";
+```
+
+## Option 2
+While in the upgrade wizard, open a your browser's developer tools console, and paste the following code to generate a backup, and allow the backup wizard to continue:
+```
+window.CRM.APIRequest({
+      method : 'POST',
+      path : 'database/backup',
+      data : JSON.stringify({
+        'iArchiveType' : 3
+      })
+    })
+    .done(function(data) {
+      var downloadButton = "<button class=\"btn btn-primary\" id=\"downloadbutton\" role=\"button\" onclick=\"javascript:downloadbutton('"+data.BackupDownloadFileName+"')\"><i class='fa fa-download'></i>  "+data.BackupDownloadFileName+"</button>";
+      $("#backupstatus").css("color","green");
+      $("#backupstatus").html("<?= gettext('Backup Complete, Ready for Download.') ?>");
+      $("#resultFiles").html(downloadButton);
+      $("#status1").html('<i class="fa fa-check" style="color:orange"></i>');
+      $("#downloadbutton").click(function(){
+        $("#fetchPhase").show("slow");
+        $("#backupPhase").slideUp();
+        $("#status1").html('<i class="fa fa-check" style="color:green"></i>');
+      });
+    }).fail(function()  {
+      $("#backupstatus").css("color","red");
+      $("#backupstatus").html("<?= gettext('Backup Error.') ?>");
+    });
+```
+
