@@ -26,9 +26,9 @@ Unfortunately, in the 3.0.0 release, a bug was introduced that prevents auto-upg
 3. Update Line 382 from `$release = $this->getLatestRelese();` to `$release = $this->getLatestRelease();`	
 4. Try the **Auto Upgrade** process listed at the top of this page. 
 
-# 3.2.0 and 3.2.1 Automatic Upgrade Fix
+# 3.2.0, 3.2.1 and 3.2.2 Automatic Upgrade Fix
 
-Unfortunately, in the 3.2.0 release, a bug was introduced that prevents auto-upgrade from succeeding.  This bug also affects 3.2.1.   The good news is that it's an easy fix with a few options:
+Unfortunately, in the 3.2.0 release, a bug was introduced that prevents auto-upgrade from succeeding.  This bug also affects 3.2.1 and 3.2.2.   The good news is that it's an easy fix with a few options:
 ## Option 1
 Replace line 159 of `UpgradeCRM.php` with this line before opening the upgrade wizard:
 ```
