@@ -18,8 +18,12 @@ Additionally, a 500 Internal Server Error error was encountered while trying to 
 
 By Default, zip file does not carry the correct file pers. After you unzip the file on the server run the following command.
 
-`chmod 755 churchcrm/ -R`
-
+```
+cd <direcetory where you unzipped ChurchCRM>
+find . -type d -exec chmod 755 "{}" \;
+find . -type f -exec chmod 644 "{}" \;
+```
+ 
 [cPanel File Manager does not allow for recursive permission update...](https://stackoverflow.com/questions/36170381/change-change-mode-of-all-files-and-folders-in-cpanel-at-once) 
 
 ## Check cPanal Logs for Errors
