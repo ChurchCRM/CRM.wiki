@@ -13,7 +13,12 @@
 1. Download the latest zip file from https://github.com/ChurchCRM/CRM/releases/latest
 2. Move the zip file in the same level as the /churchcrm 
 3. Unzip the files over the existing files 
-4. Update file permissions to 755
+4. Update file permissions:
+```
+cd <direcetory where you unzipped ChurchCRM>
+find . -type d -exec chmod 755 "{}" \;
+find . -type f -exec chmod 644 "{}" \;
+```
 5. Go back to the main page, click the upgrade database button.
 6. Login to your upgraded system.  
 
@@ -61,4 +66,3 @@ window.CRM.APIRequest({
       $("#backupstatus").html("<?= gettext('Backup Error.') ?>");
     });
 ```
-
