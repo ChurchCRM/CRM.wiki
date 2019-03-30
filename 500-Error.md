@@ -40,3 +40,10 @@ Described [here](https://www.slimframework.com/docs/v3/handlers/error.html), rem
 unset($app->getContainer()['errorHandler']);
 unset($app->getContainer()['phpErrorHandler']);
 ```
+
+## Configure the Bootstrapper debug mode
+In `Include\Config.php`, set `$debugBootstrapper = true;`.   If the variable is not already present in `Config.php`, you should add it.
+
+This will cause the bootstrapper to write verbose logs as it sets up the environment.
+
+The resulting debug log entries will be written to the log file for the current date (ending in `-app.log`).
