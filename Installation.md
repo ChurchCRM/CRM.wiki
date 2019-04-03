@@ -77,6 +77,7 @@ ServerName https://${C9_HOSTNAME}
 
 * [System locale](System-locale)
 * [WAMP](WAMP)
+* [XAMPP](Installing-xampp-for-ChurchCRM)
 
 ## Docker
 
@@ -92,6 +93,5 @@ ServerName https://${C9_HOSTNAME}
 # FAQ
 
 see [FAQs](FAQs)
-
 
 
