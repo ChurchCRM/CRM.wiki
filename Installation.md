@@ -20,8 +20,7 @@
 
 ChurchCRM requires a PHP-compatible Web server (such as Apache) 
 and can run a MySQL database server.  We highly recommend Linux, but the choice is yours. 
-As for PHP and MySQL, we do
-have the following requirements:
+As for PHP and MySQL, we do have the following requirements ([in addition to some platform/system-level prerequisites too](ChurchCRM-Application-Platform-Prerequisites)):
   
 ## PHP 
  * PHP Version 7.0 or greater
@@ -93,5 +92,4 @@ ServerName https://${C9_HOSTNAME}
 # FAQ
 
 see [FAQs](FAQs)
-
 
