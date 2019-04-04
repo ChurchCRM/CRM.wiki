@@ -13,6 +13,7 @@ ChurchCRM makes use of many features added with PHP 7.0.  Lower versions will no
 
 **Symptoms of failure**
 * Errors and warnings about missing functions (especially `random_bytes()`)
+* As of ChurchCRM 3.3.0, the setup process will display a message indicating installation with anything below PHP 7.0 is not possible and will halt the installation.
 
 **Steps for Resolution**
 * Shared Hosting (CPanel)
