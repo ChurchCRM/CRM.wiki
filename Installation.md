@@ -30,7 +30,7 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
    * php-dev 
    * php-gd 
    * php-intl 
-   * php-mcrypt 
+   * ~~php-mcrypt~~ (_Deprecated in 3.3.1; [#4777](https://github.com/ChurchCRM/CRM/issues/4777) refers._)
    * php-json 
    * php-mysql 
    * php-opcache 
