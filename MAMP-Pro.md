@@ -10,16 +10,19 @@ Visit the [MAMP Website](https://www.mamp.info/en/) and download the software
 
 ***
 
-*  Change PHP version to 7.2.x
+* Change default PHP version to 7.2.x
 * Add new Host 
   * point it to the **src** dir of the downloaded Church CRM repo.
   * check `create a database`
   * check `generate a certificate for https access`
 
-* download and generate files from src.
+* Download and generate files from src.
   * `npm install`
   * `npm run composer-install`
   * `npm run orm-gen`
 
-* install ChurchCRM via Setup page
+* Install ChurchCRM via Setup page
   * Note MySQL DB info is `localhost` and `port 8889`
+
+* Login and change default password
+  * current default user is `admin` with password `changeme`
