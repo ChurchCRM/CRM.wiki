@@ -22,4 +22,4 @@ Visit the [MAMP Website](https://www.mamp.info/en/) and download the software
   * `npm run orm-gen`
 
 * install ChurchCRM via Setup page
-  * Note MySQL DB info is http://localhost & Port 8888
+  * Note MySQL DB info is `http://localhost` and `port 8888`
