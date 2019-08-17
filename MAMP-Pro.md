@@ -6,8 +6,18 @@ Visit the [MAMP Website](https://www.mamp.info/en/) and download the software
 
 ***
 
-` Please note this for MAMP PRO 5.4 which cost money ($69.00 US) `
+` Please note this for MAMP PRO 5.4 which costs money ($69.00 US) `
 
 ***
 
+# Change PHP version to 7.2.x
 
+# Add new Host 
+## point it to the **src** dir of the downloaded Church CRM repo.
+## check create a database  
+## check generate certificate for https access
+
+# Auto Gen files from src.
+* `npm install`
+* `npm run composer-install`
+* `npm run orm-gen`
