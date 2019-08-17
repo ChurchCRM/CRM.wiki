@@ -10,14 +10,13 @@ Visit the [MAMP Website](https://www.mamp.info/en/) and download the software
 
 ***
 
-# Change PHP version to 7.2.x
+*  Change PHP version to 7.2.x
+* Add new Host 
+  * point it to the **src** dir of the downloaded Church CRM repo.
+  * check `create a database`
+  * check `generate a certificate for https access`
 
-# Add new Host 
-## point it to the **src** dir of the downloaded Church CRM repo.
-## check create a database  
-## check generate certificate for https access
-
-# Auto Gen files from src.
-* `npm install`
-* `npm run composer-install`
-* `npm run orm-gen`
+* download and generate files from src.
+  * `npm install`
+  * `npm run composer-install`
+  * `npm run orm-gen`
