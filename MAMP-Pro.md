@@ -26,3 +26,6 @@ Visit the [MAMP Website](https://www.mamp.info/en/) and download the software
 
 * Login and change default password
   * current default user is `admin` with password `changeme`
+
+* Import Demo backup
+  * demo backup is located in the `demo` folder and it includes sample member data etc.
