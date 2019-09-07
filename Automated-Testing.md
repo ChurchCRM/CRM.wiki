@@ -81,22 +81,33 @@ Unit testing is not yet fully implemented.
     
 # View Test Results
 
+## Accessing the TravisCI job
+
 1.  On the bottom of the PR for which you want to view test results, click "Details" next to the appropriate test:
 
     [[images/Automated Testing/Results.png]]
  
     Access to the TravisCI tests for a specific commit is also possible by clicking the "Test Status Indicator" to the right of the commit:
 
+    [[images/Automated Testing/AccessTravisJobFromCommit.png]]
 
 
+## Viewing Job Details
 
-2.  Click on "Details"
-3.  Click one of the builds
+1.  Click on "Details"
+2.  Click one of the builds
     [[images/Automated Testing/Builds.png]]
 
-
-4.  Review the logs.  The bottom of the log will contain Selenium test results:
+3.  Review the logs.  The bottom of the log will contain Selenium test results:
     [[images/Automated Testing/SeleniumTests.png]]
+
+## Restarting a job
+
+1.  From the TravisCI job page, click the "Restart Job" button for either all jobs, or a specific job:
+
+    [[images/Automated Testing/TravisCIRestartJob.png]]
+
+
 
 # Links
 
