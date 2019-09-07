@@ -16,6 +16,7 @@
 * [Sunday School](Sunday-School)
 
 ## Tools
+* [Search](Search)
 * [Geographic Utilities](Geographic)
 * [Data Import](Data-Import)
 * [Email](Email)
