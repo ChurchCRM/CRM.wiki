@@ -84,6 +84,11 @@ Unit testing is not yet fully implemented.
 1.  On the bottom of the PR for which you want to view test results, click "Details" next to the appropriate test:
 
     [[images/Automated Testing/Results.png]]
+ 
+    Access to the TravisCI tests for a specific commit is also possible by clicking the "Test Status Indicator" to the right of the commit:
+
+
+
 
 2.  Click on "Details"
 3.  Click one of the builds
