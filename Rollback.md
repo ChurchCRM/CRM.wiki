@@ -164,7 +164,7 @@ The critical thing here is, you need a recent backup of your database! If you ha
 1. Ensure your desired database backup is available, which should be a `.sql` file (*you may need to extract it from the default backup if it was generated with ChurchCRM - see [Anatomy of a ChurchCRM-generated Backup](#anatomy-of-a-churchcrm-generated-backup) above*)
 2. Restore the database over the existing one. This is ONLY possible if you are restoring a database backup from the SAME version of ChurchCRM. **DO NOT** try this for a rollback situtation.
 
-   If you have shell access to your web server:
+   **If you have shell access to your web server:**
 
    a. Copy the `.sql` file to your web server:
 
@@ -174,7 +174,7 @@ The critical thing here is, you need a recent backup of your database! If you ha
 
       `mysql -u churchcrm -ppassword4ccrm -h localhost -D churchcrm < ChurchCRM-Database.sql`
 
-   If you are using phpMyAdmin:
+   **If you are using phpMyAdmin:**
 
    a. Select the `churchcrm` database in the list on the left
 
