@@ -23,6 +23,8 @@ cd <direcetory where you unzipped ChurchCRM>
 find . -type d -exec chmod 755 "{}" \;
 find . -type f -exec chmod 644 "{}" \;
 ```
+
+Note: **DO NOT** set everything to mode 755 as some web server admins use a more restrictive security model that causes problems when `php` scripts have their execute bit set. This is *why* we recommend having files set **without** the execute bit.
  
 [cPanel File Manager does not allow for recursive permission update...](https://stackoverflow.com/questions/36170381/change-change-mode-of-all-files-and-folders-in-cpanel-at-once) 
 
