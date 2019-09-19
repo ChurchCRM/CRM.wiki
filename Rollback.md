@@ -193,6 +193,8 @@ You should now have a restored ChurchCRM system as it was running when the datab
 
 Essentially, this is the same process as a rollback, but without rolling back to an earlier version. It needs to be pointed out though, relocating your ChurchCRM system must maintain the same version from the original installation, eg, you shouldn't relocate a 2.10.4 install to 3.0.2. Relocate in a like-for-like manner, then upgrade if you need to afterward etc.
 
+To be clear, it is *possible* to relocate to a newer version, but it introduces a new set of variables to manage. Relocating like-for-like means the only source of problems would be the new location, not the newer version. If you are confident in your administration skills, relocating from an earlier version to a newer release is *possible*.
+
 This process requires the following steps:
 1. Ensure your previous ChurchCRM-generated backup is available.
 2. Deploy the desired version of the ChurchCRM zip file - essentially, treat this as a "new" installation and follow the relevant [installation instructions](Installation) for your hosting setup.
