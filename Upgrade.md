@@ -1,6 +1,6 @@
 # Automatic Upgrade
 
-1. Login to the system with a user that an `admin` 
+1. Login to the system with a user that is an `admin` 
 2. Review the Open Tasks Notification On the top right corner of the menu.
    ![Task Menu Icon](images/Setup/admin-task-menu-1.png)
 3. If there is a new version of the software, the version will be listed.
