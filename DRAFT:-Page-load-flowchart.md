@@ -34,6 +34,5 @@ subgraph initApi
 LoadGlobals --root--> render(Render Page)
 LoadGlobals --v2--> renderslim(Load Slim App / Routes)
 
-AuthenticationManager --> Apache
 
 ```
