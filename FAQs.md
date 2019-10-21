@@ -24,9 +24,16 @@ see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh](https:/
 
 ## Internal Server Error 500
 
-As seen in [the following bug report](https://github.com/ChurchCRM/CRM/issues/1059) the fix is to run the following command
+We have an [entire page dedicated to resolving 500 errors](https://github.com/ChurchCRM/CRM/wiki/500-Error), but we see in many cases the root cause being incorrect file permissions on the web server. Make sure you set the following permissions:
 
-`chmod 755 churchcrm/ -R`
+```
+cd <direcetory where you unzipped ChurchCRM>
+find . -type d -exec chmod 755 "{}" \;
+find . -type f -exec chmod 644 "{}" \;
+```
+
+This sets all files to `rw-/r--/r--` and directories to `rwx/r-x/r-x` for user/group/other respectively.
+
 
 ## Error reporting in PHP
 
