@@ -16,13 +16,9 @@ Additionally, a 500 Internal Server Error error was encountered while trying to 
 
 ## File Permissions
 
-By Default, zip file does not carry the correct file pers. After you unzip the file on the server run the following command.
+By Default, zip file does not carry the correct file pers.
 
-```
-cd <direcetory where you unzipped ChurchCRM>
-find . -type d -exec chmod 755 "{}" \;
-find . -type f -exec chmod 644 "{}" \;
-```
+Please see our [documentation on setting up permissions correctly](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions) for details.
 
 Note: **DO NOT** set everything to mode 755 as some web server admins use a more restrictive security model that causes problems when `php` scripts have their execute bit set. This is *why* we recommend having files set **without** the execute bit.
  
