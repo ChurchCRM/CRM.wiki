@@ -17,6 +17,9 @@ This document endeavours to outline the process of:
 * You have a basic understanding of the Unix/Linux command line environment
 
 # 1. Web Server Runtime User/Group
+
+**NOTE: If you are using a shared hosting provider, skip section 1 and 2! [Go straight to part 3](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions#3-setting-correct-permissions).**
+
 All processes on a modern operating systems run as a particular user. This allows administrators to limit the access a process has based on the user and associated groups the process runs as. This is particularly important for exposed services like web servers.
 
 ## 1.1 Determining the process user
@@ -44,6 +47,9 @@ www-data : www-data
 The usage is pretty simple `groups username`. Seeing as we know the username (from 1.1) we can see (above) the `www-data` user is only a member of a single group `www-data`, which is the usual case on most systems.
 
 # 2. Setting the Correct Ownership and Group
+
+**NOTE: If you are using a shared hosting provider, skip section 1 and 2! [Go straight to part 3](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions#3-setting-correct-permissions).**
+
 Using the details from 1.1 and 1.2, we now have the information we need to set up the file system for ChurchCRM.
 
 Because ChurchCRM is distributed in a zip file, the permissions of the files/directories are not retained when you decompress it on your web server. Typically, the files will inherit the permissions of the user who uncompressed the zip file. Usually this is **not** what you need to run ChurchCRM.
