@@ -94,6 +94,7 @@ find . -exec chown user:group "{}" \;
 find . -type f -exec chmod 664 "{}" \;
 find . -type d -exec chmod 775 "{}" \;
 ```
+
 Where:
-`user` = the user the web server process runs as (*see 1.1 above*)
-`group` = an appropriate group the `user` is a member of (*see 1.2 above*)
+1. `user` = the user the web server process runs as (*see 1.1 above*)
+2. `group` = an appropriate group the `user` is a member of (*see 1.2 above*)
