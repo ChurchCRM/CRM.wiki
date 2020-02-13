@@ -9,6 +9,7 @@
   * [FAQs](FAQs)
   * [System Locale](System-locale)
   * [500 Error](500-Error)
+  * [File System Permissions](File-System-Permissions)
 * [3rd Party Software](3rd-Party-Software)
 * [Upgrade](Upgrade)
   * [Rollback](Rollback)
