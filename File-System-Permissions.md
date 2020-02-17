@@ -1,5 +1,5 @@
 # Background
-The development team here at ChurchCRM do our best to make the installation process as simple as possible. However, with so many variations in hosting providers, self-hosting, containers, etc, it's impossible to cover all scenarios in a single document. Having said that, one of the most common problems we receive support requests about stem from file system permissions. If these are not configured appropriately, depending on your WebServer setup, this can lead to any of the following:
+The development team here at ChurchCRM do our best to make the installation process as simple as possible. However, with so many variations in hosting providers, self-hosting, containers, etc, it's impossible to cover all scenarios in a single installer and/or document. Having said that, one of the most common problems we receive support requests about stem from file system permissions. If these are not configured appropriately, depending on your WebServer setup, this can lead to any of the following:
 * Application failure - ie, 500 errors (internal server error)
 * Processes within the application not being able to read/write files to/from disk which generally causes an error to the user.
 * Backups failing to run
