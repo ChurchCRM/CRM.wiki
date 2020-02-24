@@ -71,23 +71,23 @@ Now that we have the user and group assignments we need to set the permissions. 
 
 Our target file permissions are:
 * User = read+write
-* Group = read+write
+* Group = read-only
 * Others = read-only
 
-Or mode 664
+Or mode 644
 
 Our target directory permissions are:
 * User = read+write+execute
-* Group = read+write+execute
+* Group = read+execute
 * Others = read+execute
 
-Or mode 775
+Or mode 755
 
 Executing the following will achieve the required permissions for both files and directories:
 ```
 cd /var/www/html/churchcrm
-find . -type f -exec chmod 664 "{}" \;
-find . -type d -exec chmod 775 "{}" \;
+find . -type f -exec chmod 644 "{}" \;
+find . -type d -exec chmod 755 "{}" \;
 ```
 
 Again, we've wrapped the commands in `find` to pick up the any hidden files or folders. Also, if you see an error like `chmod: changing permissions of '<FILE|DIR>': Operation not permitted`, prefix the `find` commands with `sudo`.
@@ -97,8 +97,8 @@ Only do this if you know what you're doing:
 ```
 cd <directory where you unzipped ChurchCRM>
 find . -exec chown user:group "{}" \;
-find . -type f -exec chmod 664 "{}" \;
-find . -type d -exec chmod 775 "{}" \;
+find . -type f -exec chmod 644 "{}" \;
+find . -type d -exec chmod 755 "{}" \;
 ```
 
 Where:
