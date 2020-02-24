@@ -16,11 +16,15 @@ Additionally, a 500 Internal Server Error error was encountered while trying to 
 
 ## File Permissions
 
-By Default, zip file does not carry the correct file pers.
+By Default, zip file does not carry the correct file permissions. You will see something like this in the Apache `error.log`:
+```
+[Sun Feb 23 22:49:48.185584 2020] [:error] [pid 946920:tid 47367069935360] [client xxx.yyy.zzz.123:0] SoftException in Application.cpp:267: File "/path/to/ChurchCRM/Menu.php" is writeable by group, referer: https://yoursite.domain.example/Menu.php
+```
+(*Note instead of `writeable by group` you might see `execute bit set` etc*)
 
 Please see our [documentation on setting up permissions correctly](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions) for details.
 
-Note: **DO NOT** set everything to mode 755 as some web server admins use a more restrictive security model that causes problems when `php` scripts have their execute bit set. This is *why* we recommend having files set **without** the execute bit.
+Note: **DO NOT** set everything to mode 755 as some web server admins use a more restrictive security model that causes problems when `php` scripts have their execute bit set. This is *why* we recommend having files set **without** the execute bit. In even more restrictive setups, group-writable files/directories can cause 500 errors too (Bluehost customers on shared hosting - this is you...and probably other cPanel users on other hosting providers too).
  
 [cPanel File Manager does not allow for recursive permission update...](https://stackoverflow.com/questions/36170381/change-change-mode-of-all-files-and-folders-in-cpanel-at-once) 
 
