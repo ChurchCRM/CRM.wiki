@@ -23,11 +23,11 @@ $TwoFASecretKey = 'YourSuperSecretRandomStringGoesHere_BetweenTheSingleQuotes';
 ```
 Do NOT use the secret in the config above!! 
 
-Some good sources of random strings (30-60 characters should be plenty):
+Some good sources of random strings (*30-60 characters should be plenty*):
 
-Most password management system have a password generation tool
-https://passwordsgenerator.net
-command line tool pwgen - eg, pwgen -nsB1 30 5 will generate 5 different 30-character secrets to choose from. Pick one that looks appealing.
-/dev/urandom can be used for one-shot string generation too. eg, head /dev/urandom | tr -dc A-Za-z0-9 | head -c 30 ; echo '' will generate a single 30-character string.
+* Most password management systems have a password generation tool (*1Password, LastPass, Dashlane, etc*)
+* https://passwordsgenerator.net
+* command line tool `pwgen` - eg, `pwgen -nsB1 30 5` will generate 5 different 30-character secrets to choose from. Pick one that looks appealing.
+* `/dev/urandom` can be used for one-shot string generation too. eg, `head /dev/urandom | tr -dc A-Za-z0-9 | head -c 30 ; echo ''` will generate a single 30-character string.
 
 Once you update your Config.php with your random string, the error should go away and you can now use 2FA with ChurchCRM.
