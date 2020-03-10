@@ -21,7 +21,7 @@ $sPASSWORD = 'churchcrm';
 $sDATABASE = 'churchcrm';
 $TwoFASecretKey = 'YourSuperSecretRandomStringGoesHere_BetweenTheSingleQuotes';
 ```
-Do NOT use the secret in the config above!! 
+**Do NOT use the secret in the config above!!**
 
 Some good sources of random strings (*30-60 characters should be plenty*):
 
