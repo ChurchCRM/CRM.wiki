@@ -4,6 +4,11 @@ Once an event is created, you can:
 - Take attendance for your event and review attendance metrics
 - Manage child care security by checking children in and out of classrooms
 
+### Document To-Do:
+* Details about calendars and "pinning" events
+* External integrations
+* See [Issue #212](https://github.com/ChurchCRM/CRM/issues/212#issuecomment-597958039)
+
 ## Creating an Event Type
 Event types behave like templates which define the parameters for events you will create in the future. Event types allow you to set details such as the recurrence frequency and the default start time an event can have. 
 
