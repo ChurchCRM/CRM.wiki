@@ -10,6 +10,18 @@ Password: `changeme`
 
 As the default password suggests, **you should change this as immediately after installation**.
 
+## I get a message about "Secret Keys missing from Config.php"
+
+Two factor authentication (2FA) was added in 4.x and requires a manual change to the `Config.php` file to clear this message. The system will still operate normally if you ignore it, but you won't be able to implement 2FA without making the required changes. See the [Secret Keys in Config.php documentation](https://github.com/ChurchCRM/CRM/wiki/Secret-Keys-in-Config.php) for more details.
+
+## How do I set up map features?
+
+ChurchCRM currently supports two different mapping service providers which cannot be used together; you need to choose one or the other. We currently support:
+* Google Maps API
+* Microsoft Bing Maps
+
+Both require configuration external to ChurchCRM before attempting to use the mapping features in our application. Please review the [geographic features documentation](https://github.com/ChurchCRM/CRM/wiki/Geographic) for more information.
+
 ## I get "Too Many Redirects" or errors while making API calls
 
 Please check whether mod_rewrite is working on your server.  In addition, read the comment thread at [#3153](https://github.com/ChurchCRM/CRM/issues/3153) for more steps on how to diagnose mod_rewrite.
