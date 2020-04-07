@@ -33,7 +33,7 @@ This will allow any subdomain and the root domain (`yourdomain.example`) to use 
 * `www.yourdomain.example`
 
 However, this would fail:
-* crm.here.yourdomain.example` <-- THIS WOULD FAIL; note second subdomain!
+* `crm.here.yourdomain.example` <-- THIS WOULD FAIL; note second subdomain!
 
 You would need to add another permission for the API key such as `*.*.yourdomain.example/*`. It's a little tedious, but this is how Google "do".
 
