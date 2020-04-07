@@ -23,6 +23,20 @@ While creating a Google Maps Geocoding API key, please ensure to configure the A
 
 *_Improper API key restriction configuration could result in unexpected charges to your Google Cloud account_*
 
+Be aware, if setting up referrer restrictions Google handles subdomains discretely. For example, if you want to allow requests from `<anything>.yourdomain.example` **and** `yourdomain.example` you would need to define two *separate* restrictions like this:
+1. `*.yourdomain.example/*`
+2. `yourdomain.example/*`
+
+This will allow any subdomain and the root domain (`yourdomain.example`) to use your API keys. So all the following examples could potentially use your API key(s):
+* `yourdomain.example`
+* `crm.yourdomain.example`
+* `www.yourdomain.example`
+
+However, this would fail:
+* crm.here.yourdomain.example` <-- THIS WOULD FAIL; note second subdomain!
+
+You would need to add another permission for the API key such as `*.*.yourdomain.example/*`. It's a little tedious, but this is how Google "do".
+
 ### Bing Maps Geocoding API
 * To be determined* 
 
