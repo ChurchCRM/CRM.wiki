@@ -96,7 +96,7 @@ Again, we've wrapped the commands in `find` to pick up the any hidden files or f
 Only do this if you know what you're doing:
 ```
 cd <directory where you unzipped ChurchCRM>
-find . -exec chown user:group "{}" \;
+find . -exec chown user:group "{}" \;   # Usually not required on shared hosting environments (see above)
 find . -type f -exec chmod 644 "{}" \;
 find . -type d -exec chmod 755 "{}" \;
 ```
