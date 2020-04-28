@@ -24,7 +24,7 @@ By Default, zip file does not carry the correct file permissions. You will see s
 
 Please see our [documentation on setting up permissions correctly](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions) for details.
 
-Note: **DO NOT** set everything to mode 755 as some web server admins use a more restrictive security model that causes problems when `php` scripts have their execute bit set. This is *why* we recommend having files set **without** the execute bit. In even more restrictive setups, group-writable files/directories can cause 500 errors too (Bluehost customers on shared hosting - this is you...and probably other cPanel users on other hosting providers too).
+Note: **DO NOT** set everything to mode 755 as some web server admins use a more restrictive security model (which is also becoming more common in default configs too - Debian 10...looking at you) that causes problems when `php` scripts have their execute bit set. This is *why* we recommend having files set **without** the execute bit. In even more restrictive setups, group-writable files/directories can cause 500 errors too (Bluehost customers on shared hosting - this is you...and probably other cPanel users on other hosting providers too).
  
 [cPanel File Manager does not allow for recursive permission update...](https://stackoverflow.com/questions/36170381/change-change-mode-of-all-files-and-folders-in-cpanel-at-once) 
 
