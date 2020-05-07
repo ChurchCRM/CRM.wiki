@@ -1,10 +1,12 @@
 
 ## Mysql Client direct DB intervention
 
-This section uses SQL statements that need to be executed in a tool such as phpMyAdmin in the same database configured for ChurchCRM. Alternatively, if you have command line access to your database, log into the ChurchCRM database using the `mysql` command line tool, eg `mysql --user=ccrmDBusername --password=ccrmDBpassword ccrmDB`.
+This section uses SQL statements that need to be executed in a tool such as phpMyAdmin in the same database configured for ChurchCRM. Alternatively, if you have command line access to your database, log into the ChurchCRM database using the `mysql` command line tool, e.g.
+
+`mysql --user=ccrmDBusername --password=ccrmDBpassword ccrmDB`.
 
 ### Option 1. Change password for a user and set arbitrary password
-ChurchCRM currently uses SHA256 hash of the plaintext password salted with the ID of the user record. Securing the method of password hashing is discussed in https://github.com/ChurchCRM/CRM/issues/2342
+ChurchCRM currently uses SHA256 hash of the plaintext password salted with the ID of the user record. Securing the method of password hashing is discussed in [issue #2342](https://github.com/ChurchCRM/CRM/issues/2342)
 ```
 UPDATE `user_usr` SET 
     `usr_Password` = SHA2(CONCAT("SECRET_PASSWORD", usr_per_ID),256)
