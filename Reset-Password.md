@@ -12,6 +12,7 @@ UPDATE `user_usr` SET
 WHERE usr_per_ID = 1 
   AND usr_UserName = 'Admin';
 ```
+You can now log into the ChurchCRM web interface with whatever password you used where "`SECRET_PASSWORD`" is displayed above. The `admin` user will **not** be prompted to change their password.
 
 ### Option 2. Reset the `admin` user to installation default
 The following SQL is a simplified version of the task done during installation to set the default password for the `admin` user. As above, it needs to be executed in phpMyAdmin/`mysql` against the ChurchCRM database. This process resets the `admin` user login behaviour to the same as a new installation without changing *anything else* in the database.
@@ -22,4 +23,4 @@ UPDATE `user_usr` SET
 WHERE usr_per_ID = 1
   AND usr_UserName = 'Admin';
 ```
-You can now log into the ChurchCRM web interface as `admin` with the default password and will be prompted to change the password on login.
+You can now log into the ChurchCRM web interface as `admin` with the default password and **will be prompted to change** the password on login.
