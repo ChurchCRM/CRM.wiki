@@ -9,3 +9,15 @@ UPDATE `user_usr` SET
 WHERE usr_per_ID = 1 
   AND usr_UserName = 'Admin';
 ````
+
+This SQL statement needs to be executed in a tool such as phpMyAdmin in the same database configured for ChurchCRM. Alternatively, if you have command line access to your database, log into the ChurchCRM database using the `mysql` command line tool, eg `mysql --user=ccrmDBusername --password=ccrmDBpassword ccrmDB`.
+
+### Reset the `admin` user to installation default
+The following SQL is a simplified version of the task done during installation to set the deafult password for the `admin` user. As above, it needs to be executed in phpMyAdmin/`mysql` against the ChurchCRM database.
+```
+UPDATE user_usr SET
+    usr_Password='4bdf3fba58c956fc3991a1fde84929223f968e2853de596e49ae80a91499609b',
+    usr_NeedPasswordChange=1
+WHERE usr_per_ID=1;
+```
+You can now log into the ChurchCRM web interface as `admin` with the default password and will be prompted to change the password on login.
