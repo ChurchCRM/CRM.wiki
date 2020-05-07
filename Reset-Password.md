@@ -18,6 +18,7 @@ The following SQL is a simplified version of the task done during installation t
 UPDATE user_usr SET
     usr_Password='4bdf3fba58c956fc3991a1fde84929223f968e2853de596e49ae80a91499609b',
     usr_NeedPasswordChange=1
-WHERE usr_per_ID=1;
+WHERE usr_per_ID=1
+  AND usr_UserName = 'Admin';
 ```
 You can now log into the ChurchCRM web interface as `admin` with the default password and will be prompted to change the password on login.
