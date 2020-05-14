@@ -44,7 +44,7 @@ For our purposes, we simply need to know if the Apache web server user is a memb
 $ groups www-data
 www-data : www-data
 ```
-The usage is pretty simple `groups username`. Seeing as we know the username (from 1.1) we can see (above) the `www-data` user is only a member of a single group `www-data`, which is the usual case on most systems.
+The usage is pretty simple `groups username` which will output a line `username : group1 group2 etc...`. Seeing as we know the username (from 1.1) we can see (above) the `www-data` user is only a member of a single group `www-data`, which is the usual case on most systems.
 
 # 2. Setting the Correct Ownership and Group
 
