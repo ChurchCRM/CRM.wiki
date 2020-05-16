@@ -23,7 +23,7 @@ and can run a MySQL database server.  We highly recommend Linux, but the choice 
 As for PHP and MySQL, we do have the following requirements ([in addition to some platform/system-level prerequisites too](ChurchCRM-Application-Platform-Prerequisites)):
   
 ## PHP 
- * PHP Version 7.0 or greater
+ * PHP Version 7.2 or greater (*for ChurchCRM 4.0+*)
  * Certain PHP modules (sometimes referred to as extensions) must be enabled:
    * php-curl
    * php-cli 
