@@ -6,6 +6,18 @@ The development team here at ChurchCRM do our best to make the installation proc
 * Some web servers simply refusing to even read your files
 * Other randomness depending on your configuration.
 
+***
+
+### [Just show me the solution](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions#the-tldr-version)
+
+**You:** *Yeh, yeh, yeh...just show me the magic sauce!*
+
+**Us:**  It’s actually very useful to understand why...
+
+**You:** *2 words...Magic. Sauce.*
+
+**Us:**  \**sigh*\*...scroll to the bottom of the page, there’s a **TL;DR**
+
 # Purpose
 This document endeavours to outline the process of:
 1. Determining the user and group your web server is running as
