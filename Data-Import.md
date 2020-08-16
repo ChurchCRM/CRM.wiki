@@ -1,6 +1,6 @@
 You can import data from a comma-separated value (.csv) file. Every line in this file must contain information about one [person](Person).
 
-The _"CSV Import"_ feature is in the Admin ⚙ menu Once a file is chosen and uploaded, there will be a page which allows you to tell ChurchCRM which field of your file corresponds to specific fields in ChurchCRM. The list of possible fields that ChurchCRM will import is shown below. You do not need to import data into every field.
+The _"CSV Import"_ feature is in the "Admin -> CSV Import" menu. Once a file is chosen and uploaded, there will be a page which allows you to tell ChurchCRM which field of your file corresponds to specific fields in ChurchCRM. The list of possible fields that ChurchCRM will import is shown below. You do not need to import data into every field.
 
 - Title
 - First Name
@@ -28,7 +28,7 @@ The _"CSV Import"_ feature is in the Admin ⚙ menu Once a file is chosen and up
 
 Dates can be formatted as `YYYY-MM-DD`, `MM-DD-YYYY`, or `DD-MM-YYYY`. The date separator (dash, slash, etc.) or lack thereof does not matter.
 
-It is best to import the data first, before you invest time into tweaking the database. This way you can use the feature of the import screen which deletes all of the Person and Family records (see image below) so you can try importing again. It is usually easier to do most of the necessary clean-up in your data file rather than navigating the ChurchCRM interface to make corrections.
+It is best to import the data first  before you invest time into tweaking the database. This way you can use the feature of the import screen which deletes all of the Person and Family records (see image below) so you can try importing again. It is usually easier to do most of the necessary clean-up in your data file rather than navigating the ChurchCRM interface to make corrections.
 
 ![Import clear data](images/import_clear.png)
 
