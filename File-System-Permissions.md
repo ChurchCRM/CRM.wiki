@@ -74,7 +74,7 @@ cd /var/www/html/churchcrm
 find . -exec chown www-data:www-data "{}" \;
 ```
 
-The above `chown` uses a shorthand to set the file/directory owner and group at once with `chown -R owner:group`. Secondly, we've wrapped the `chown` in the `find` command as the `find` command will also pick up the "*hidden*" files (especially `.htaccess`) that simple shell globbing won't. Also, it's portable across most shells.
+The above `chown` uses a shorthand to set the file/directory owner **and** group at once with `chown owner:group`. Secondly, we've wrapped the `chown` in the `find` command as the `find` command will also pick up the "*hidden*" files (especially `.htaccess`) that simple shell globbing won't. Also, it's portable across most shells.
 
 If the `find` command throws an error like `chown: changing ownership of '<FILE>': Operation not permitted` re-run the command with `sudo` (ie, `sudo find . -exec ..etc..`). I'll leave it up to the reader to get a grip on `sudo` as there are many online resources available explaining it's use specific to YOUR operating system, or Linux distribution.
 
