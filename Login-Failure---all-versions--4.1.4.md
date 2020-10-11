@@ -43,7 +43,7 @@ You will need to change one line in the `Bootstrapper.php` file. Once this file 
 
 1. Find the `ChurchCRM/Bootstrapper.php` in your existing Church CRM deployment. For example, if your Church CRM is deployed on your webserver at `/var/www/churchcrm` then the file will be in `/var/www/churchcrm/ChurchCRM/Bootstrapper.php`.
 2. At or around line 217 there will be the following block of code:
-```
+```php
 public static function initSession()
 {
     // Initialize the session
@@ -55,11 +55,11 @@ public static function initSession()
 }
 ```
 3. Modify the line `$sessionName = 'CRM@'.SystemURLs::getRootPath();` to read exactly as follows:
-```
+```php
 $sessionName = 'CRM-'.hash("md5",SystemURLs::getDocumentRoot());
 ```
 4. The corrected code block should now look like this:
-```
+```php
 public static function initSession()
 {
     // Initialize the session
