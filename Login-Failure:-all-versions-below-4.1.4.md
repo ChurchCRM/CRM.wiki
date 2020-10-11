@@ -25,24 +25,35 @@ mysqldump --user=youCCRMDBuser \
 ```
 Note: the database connection information will be in the `/var/www/churchcrm/Include/Config.php` file.
 
-The steps involved in a manual upgrade are:
-1. Download the 4.1.4 zip file from https://github.com/ChurchCRM/CRM/releases/tag/4.1.4
-2. Move the zip file in the same level as the /churchcrm - ie, if your *existing* installation is `/var/www/churchcrm` then copy the zip file to `/var/www/churchcrm`, eg:
+The steps involved in a manual upgrade are (replace `/var/www/churchcrm` with your directory where Church CRM is deployed):
+1. Download the 4.1.4 zip file from https://github.com/ChurchCRM/CRM/releases/tag/4.1.4 into your "home" directory on your webhost:
 ```
-> wget https://github.com/ChurchCRM/CRM/releases/download/4.1.4/ChurchCRM-4.1.4.zip
-> cp ChurchCRM-4.1.4.zip /var/www/churchcrm
+cd $HOME
+wget https://github.com/ChurchCRM/CRM/releases/download/4.1.4/ChurchCRM-4.1.4.zip
 ```
-3. Unzip the files over the existing files - for example `cp /var/www/churchcrm ; unzip ChurchCRM-4.1.4.zip`
+2. Unzip the release file:
+```
+unzip ChurchCRM-4.1.4.zip
+```
+This will create a `churchcrm` directory in your home directory.
+3. Update the files in the existing Church CRM directory using `rsync` if available, or `cp` if not:
+```
+rsync -a $HOME/churchcrm/* /var/www/churchcrm/
+```
+or
+```
+cp -r $HOME/churchcrm/* /var/www/churchcrm/
+```
 4. Update file permissions, as [per our documentation](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions).
 5. Go back to the main page, click the upgrade database button.
-6. Login to your upgraded system.
+6. Log into your upgraded system.
 
 ## Option \#2 - Manual patch your existing code
 
 You will need to change one line in the `Bootstrapper.php` file. Once this file is saved, logins should start working again.
 
 1. Find the `ChurchCRM/Bootstrapper.php` in your existing Church CRM deployment. For example, if your Church CRM is deployed on your webserver at `/var/www/churchcrm` then the file will be in `/var/www/churchcrm/ChurchCRM/Bootstrapper.php`.
-2. At or around line 217 there will be the following block of code:
+2. Open the `Bootstrapper.php` in a text editor. At or around line 217 there will be the following block of code:
 ```php
 public static function initSession()
 {
