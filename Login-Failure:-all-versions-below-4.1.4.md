@@ -36,6 +36,7 @@ wget https://github.com/ChurchCRM/CRM/releases/download/4.1.4/ChurchCRM-4.1.4.zi
 unzip ChurchCRM-4.1.4.zip
 ```
 This will create a `churchcrm` directory in your home directory.
+
 3. Update the files in the existing Church CRM directory using `rsync` if available, or `cp` if not:
 ```
 rsync -a $HOME/churchcrm/* /var/www/churchcrm/
