@@ -4,7 +4,7 @@
 
 The Church CRM development team became aware of a problem affecting some users being unable to login (#5357, #5364, #5362). After investigation it became evident the problem was a combination of our code, and a [a recent update to PHP](https://bugs.php.net/bug.php?id=79699). Long story short, our login session uses a character that this new PHP patch rejected which meant all logins were succeeding, but the session establishment failed.
 
-# What now
+# What now??
 
 ## If your Church CRM is refusing to let you log in, there are two options:
 
