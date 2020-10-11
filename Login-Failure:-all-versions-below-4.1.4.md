@@ -83,4 +83,4 @@ public static function initSession()
 }
 ```
 5. Save the file and log in.
-6. Once background tasks have been completed, you should see an automatic update task in the top left.
+6. Once background tasks have been completed, you should see an automatic update task in the top right.
