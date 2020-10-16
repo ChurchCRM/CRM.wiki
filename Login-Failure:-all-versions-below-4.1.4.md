@@ -1,6 +1,6 @@
 # Background
 
-(*Some technical information follows - skip to "What now" if you're not interested in this stuff*)
+(*Some technical information follows - skip to "**What now??**" if you're not interested in this stuff*)
 
 The Church CRM development team became aware of a problem affecting some users being unable to login (#5357, #5364, #5362). After investigation it became evident the problem was a combination of our code, and a [a recent update to PHP](https://bugs.php.net/bug.php?id=79699), which has been [applied to all currently supported PHP releases](https://www.php.net/ChangeLog-7.php). Long story short, our login session uses a character that this new PHP patch rejected which meant all logins were succeeding, but the session establishment failed.
 
@@ -49,7 +49,7 @@ cp -r $HOME/churchcrm/* /var/www/churchcrm/
 5. Go back to the main page, click the upgrade database button.
 6. Log into your upgraded system.
 
-## Option \#2 - Manual patch your existing code
+## Option \#2 - Manually patch your existing code
 
 You will need to change one line in the `Bootstrapper.php` file. Once this file is saved, logins should start working again.
 
