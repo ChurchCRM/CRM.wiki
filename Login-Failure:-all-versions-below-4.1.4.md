@@ -13,7 +13,7 @@ The Church CRM development team became aware of a problem affecting some users b
 
 ## Option \#1 - Manual Upgrade
 
-Manual upgrades assume a certain level of comfort on the command line and/or FTP. If this is *NOT* you, consider option \#2. Always make sure you have a backup of your existing setup **before** attempting an upgrade. A simple backup for a once-off upgrade like this might be (replace `/var/www/churchcrm` with your Church CRM installation path):
+Manual upgrades assume a certain level of comfort on the command line and/or FTP. **If this is *NOT* you, consider option \#2**. Always make sure you have a backup of your existing setup **before** attempting an upgrade. A simple backup for a once-off upgrade like this might be (replace `/var/www/churchcrm` with your Church CRM installation path):
 ```
 cp -a /var/www/churchcrm /var/www/churchcrm-old
 mysqldump --user=youCCRMDBuser \
