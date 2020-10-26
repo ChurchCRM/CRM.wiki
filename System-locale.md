@@ -2,7 +2,7 @@
 1. Ensure System has correct locals ```sudo locale-gen es_ES```
 
     The hosting system must have the correct locale as gettext depends on system libs for localization
-     - see [HowTo : Change Locale (Language and Character Set) in Linux](http://www.shellhacks.com/en/HowTo-Change-Locale-Language-and-Character-Set-in-Linux)
+     - see [HowTo : Change Locale (Language and Character Set) in Linux](https://www.shellhacks.com/linux-define-locale-language-settings/)
 
 2. Click the "Admin" left-nav menu, and choose "Edit General Settings"
 3. Select Settings tab
