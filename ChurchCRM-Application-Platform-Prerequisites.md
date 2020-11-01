@@ -6,10 +6,10 @@ Validation occurs in https://github.com/ChurchCRM/CRM/blob/master/src/ChurchCRM/
 
 ## Prerequisites
 
-### PHP 7.0+
+### PHP 7.3+
 **Synopsis**
 
-ChurchCRM makes use of many features added with PHP 7.0.  Lower versions will not work.
+ChurchCRM makes use of many features added with PHP 7.3.  Lower versions will not work.
 
 **Symptoms of failure**
 * Errors and warnings about missing functions (especially `random_bytes()`)
