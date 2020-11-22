@@ -8,7 +8,7 @@ The Church CRM development team became aware of a problem affecting some users b
 
 ## If your Church CRM is refusing to let you log in, there are two options:
 
-1. Manual upgrade to [Church CRM 4.1.4](https://github.com/ChurchCRM/CRM/releases/tag/4.1.4)
+1. Manual upgrade to [Church CRM 4.1.4](https://github.com/ChurchCRM/CRM/releases/tag/4.1.4) *(or later version)*
 2. Manually apply a code change to restore logins, then use the in-app upgrade wizard.
 
 ## Option \#1 - Manual Upgrade
