@@ -8,10 +8,46 @@ The Church CRM development team became aware of a problem affecting some users b
 
 ## If your Church CRM is refusing to let you log in, there are two options:
 
-1. Manual upgrade to [Church CRM 4.1.4](https://github.com/ChurchCRM/CRM/releases/tag/4.1.4) *(or later version)*
-2. Manually apply a code change to restore logins, then use the in-app upgrade wizard.
+1. Manually apply a code change to restore logins, then use the in-app upgrade wizard.
+2. Manual upgrade to [Church CRM 4.1.4](https://github.com/ChurchCRM/CRM/releases/tag/4.1.4) *(or later version)*
 
-## Option \#1 - Manual Upgrade
+## Option \#1 - Manually patch your existing code
+
+You will need to change one line in the `Bootstrapper.php` file. Once this file is saved, logins should start working again.
+
+1. Find the `ChurchCRM/Bootstrapper.php` in your existing Church CRM deployment. For example, if your Church CRM is deployed on your webserver at `/var/www/churchcrm` then the file will be in `/var/www/churchcrm/ChurchCRM/Bootstrapper.php`.
+2. Open the `Bootstrapper.php` in a text editor. At or around line 217 there will be the following block of code:
+```php
+public static function initSession()
+{
+    // Initialize the session
+    $sessionName = 'CRM@'.SystemURLs::getRootPath();
+    session_cache_limiter('private_no_expire:');
+    session_name($sessionName);
+    session_start();
+    self::$bootStrapLogger->debug("Session initialized: " . $sessionName);
+}
+```
+3. Modify the line `$sessionName = 'CRM@'.SystemURLs::getRootPath();` to read exactly as follows:
+```php
+$sessionName = 'CRM-'.hash("md5",SystemURLs::getDocumentRoot());
+```
+4. The corrected code block should now look like this:
+```php
+public static function initSession()
+{
+    // Initialize the session
+    $sessionName = 'CRM-'.hash("md5",SystemURLs::getDocumentRoot());   // <--- ONLY this line was changed
+    session_cache_limiter('private_no_expire:');
+    session_name($sessionName);
+    session_start();
+    self::$bootStrapLogger->debug("Session initialized: " . $sessionName);
+}
+```
+5. Save the file and log in.
+6. Once background tasks have been completed, you should see an automatic update task in the top right.
+
+## Option \#2 - Manual Upgrade
 
 Manual upgrades assume a certain level of comfort on the command line and/or FTP. **If this is *NOT* you, consider option \#2**. Always make sure you have a backup of your existing setup **before** attempting an upgrade. A simple backup for a once-off upgrade like this might be (replace `/var/www/churchcrm` with your Church CRM installation path):
 ```
@@ -48,39 +84,3 @@ cp -r $HOME/churchcrm/* /var/www/churchcrm/
 4. Update file permissions, as [per our documentation](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions).
 5. Go back to the main page, click the upgrade database button.
 6. Log into your upgraded system.
-
-## Option \#2 - Manually patch your existing code
-
-You will need to change one line in the `Bootstrapper.php` file. Once this file is saved, logins should start working again.
-
-1. Find the `ChurchCRM/Bootstrapper.php` in your existing Church CRM deployment. For example, if your Church CRM is deployed on your webserver at `/var/www/churchcrm` then the file will be in `/var/www/churchcrm/ChurchCRM/Bootstrapper.php`.
-2. Open the `Bootstrapper.php` in a text editor. At or around line 217 there will be the following block of code:
-```php
-public static function initSession()
-{
-    // Initialize the session
-    $sessionName = 'CRM@'.SystemURLs::getRootPath();
-    session_cache_limiter('private_no_expire:');
-    session_name($sessionName);
-    session_start();
-    self::$bootStrapLogger->debug("Session initialized: " . $sessionName);
-}
-```
-3. Modify the line `$sessionName = 'CRM@'.SystemURLs::getRootPath();` to read exactly as follows:
-```php
-$sessionName = 'CRM-'.hash("md5",SystemURLs::getDocumentRoot());
-```
-4. The corrected code block should now look like this:
-```php
-public static function initSession()
-{
-    // Initialize the session
-    $sessionName = 'CRM-'.hash("md5",SystemURLs::getDocumentRoot());   // <--- ONLY this line was changed
-    session_cache_limiter('private_no_expire:');
-    session_name($sessionName);
-    session_start();
-    self::$bootStrapLogger->debug("Session initialized: " . $sessionName);
-}
-```
-5. Save the file and log in.
-6. Once background tasks have been completed, you should see an automatic update task in the top right.
