@@ -62,7 +62,7 @@ mysqldump --user=youCCRMDBuser \
 Note: the database connection information will be in the `/var/www/churchcrm/Include/Config.php` file.
 
 The steps involved in a manual upgrade are (replace `/var/www/churchcrm` with your directory where Church CRM is deployed):
-1. Download the 4.1.4 zip file from https://github.com/ChurchCRM/CRM/releases/tag/4.1.4 into your "home" directory on your webhost:
+1. Download the **Latest** zip file (*or at least 4.1.4+*) from https://github.com/ChurchCRM/CRM/releases/latest into your "home" directory on your webhost:
 ```
 cd $HOME
 wget https://github.com/ChurchCRM/CRM/releases/download/4.1.4/ChurchCRM-4.1.4.zip
