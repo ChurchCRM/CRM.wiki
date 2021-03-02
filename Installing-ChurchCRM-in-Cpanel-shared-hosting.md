@@ -14,7 +14,7 @@ Installing ChurchCRM in Cpanel/shared hosting
 12. change all ChurchCRM files and directory permissions to 0755
 13. **Using Cpanel's Filemanager**
 14. In Cpanel's Filemanager, upload and extract all the files in the ChurchCRM zip file you downloaded in step 8 to your preferred installation directory (steps 2,3,& 4 above) (be aware that the zip file contains a single directory "churchcrm" you need to get all the files in that directory to your prefered directory)
-15. This is the tedious part (and why you should use FTP or SSH) change permissions on all files and directories to 755
+15. This is the tedious part (and why you should use FTP or SSH) change permissions on all files to mode 644 (rw-r--r--) and directories to mode 755 (rwxr-xr-x). See "[File System Permissions](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions)" for more detail.
 16. You should be able to access ChurchCRM at "`http//mywebsite.org/churchcrm` (for a subdirectory and subdomain install) or "`http//churchcrm.mywebsite.org`" (for a subdomain install), or  `http//mywebsite.org` (for web root install) 
 17. The setup page will help you configure the app for first-time use.  
 
