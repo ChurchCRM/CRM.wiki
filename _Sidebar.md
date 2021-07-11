@@ -10,6 +10,7 @@
   * [System Locale](System-locale)
   * [500 Error](500-Error)
   * [File System Permissions](File-System-Permissions)
+  * [Logging and Diagnostics](https://github.com/ChurchCRM/CRM/wiki/_new#31-churchcrm-logs)
 * [3rd Party Software](3rd-Party-Software)
 * [Upgrade](Upgrade)
   * [Rollback](Rollback)
