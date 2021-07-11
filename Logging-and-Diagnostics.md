@@ -133,4 +133,4 @@ In `Include\Config.php`, set `$debugBootstrapper = true;`.   If the variable is 
 
 This will cause the bootstrapper to write verbose logs as it sets up the environment.
 
-The resulting debug log entries will be written to the log file for the current date (ending in `-app.log` see [section 3.1](https://github.com/ChurchCRM/CRM/wiki/_new#31-churchcrm-logs)).
+The resulting debug log entries will be written to the log file for the current date (ending in `-app.log` see [section 3.1](https://github.com/ChurchCRM/CRM/wiki/Logging-and-Diagnostics#31-churchcrm-logs)).
