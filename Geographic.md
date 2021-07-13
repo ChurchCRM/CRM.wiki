@@ -11,7 +11,7 @@ ChurchCRM stores the latitude and longitude with each family in order to render 
 Converting a given street address into coordinates requires ChurchCRM to be configured with a Geo coding services.  We curretly support the Google Maps Geocoding API, and Bing Maps Geocoding API.
 
 ### Google Maps Geocoding API
-In order to use the Google Maps Geocoding API, you _must_ configure an API key in the Google Cloud Admin panel.  At the time of this writing (March 2020), creating and using Maps API keys for Geocoding is free below a threshold.  
+In order to use the Google Maps Geocoding API, you _must_ configure an API key in the Google Cloud Admin panel.  At the time of this writing (July 2021), creating and using Maps API keys for Geocoding is free below a threshold **but** still requires billing enabled on the Google Cloud Compute project.  
 
 Documentation for creating the API keys is available here: https://cloud.google.com/docs/authentication?hl=en
 
@@ -23,19 +23,13 @@ While creating a Google Maps Geocoding API key, please ensure to configure the A
 
 *_Improper API key restriction configuration could result in unexpected charges to your Google Cloud account_*
 
-Be aware, if setting up referrer restrictions Google handles subdomains discretely. For example, if you want to allow requests from `<anything>.yourdomain.example` **and** `yourdomain.example` you would need to define two *separate* restrictions like this:
-1. `*.yourdomain.example/*`
-2. `yourdomain.example/*`
-
-This will allow any subdomain and the root domain (`yourdomain.example`) to use your API keys. So all the following examples could potentially use your API key(s):
-* `yourdomain.example`
-* `crm.yourdomain.example`
-* `www.yourdomain.example`
-
-However, this would fail:
-* `crm.here.yourdomain.example` <-- THIS WOULD FAIL; note second subdomain!
-
-You would need to add another permission for the API key such as `*.*.yourdomain.example/*`. It's a little tedious, but this is how Google "do".
+Google has specifically stopped supporting referrer-based restrictions (link?) and if you have enabled them in hte past, you will start to see errors like this in the ChurchCRM application log:
+```
+[2021-07-13T10:52:57.986155+10:00] defaultLogger.WARNING: issue creating geoCoder API access denied.
+    Request: https://maps.googleapis.com/maps/api/geocode/json?address=URL-encoded-street-address&language=en&key=YOUR_API_KEY -
+    Message: API keys with referer restrictions cannot be used with this API. [] {
+        "url":"/FamilyEditor.php?FamilyID=xx","remote_ip":"111.222.333.444","correlation_id":"60ece3e9f0c36" }
+```
 
 ### Bing Maps Geocoding API
 * To be determined* 
