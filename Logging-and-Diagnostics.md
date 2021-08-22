@@ -40,7 +40,7 @@ Thankfully, ChurchCRM has a number of logs we can use to help which are in the `
 
 ## 3.2 Apache Logs
 
-Apache logs its own messages and most often, developers will sometimes ask for the Apache *error log*. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.
+Apache logs its own messages and developers will sometimes ask for the **Apache error log**. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.
 
 XAMPP/MAMP will have their own logging setup too, so please review the setup for your hosting to find this log.
 
@@ -84,9 +84,10 @@ Logs can contain sensitive information or information you want to hide (IP addre
 
 **DO**
 * If you redact your logs, please be consistent with what you replace. Replacing different details with same "redacted" comment renders your logs useless.
-* Wrap logs in triple back-ticks, in both GitHub Issues and Gitter chats, eg:
+* Wrap logs in triple back-ticks *(on their own line)*, in both GitHub Issues and Gitter chats, eg:
   ````
   ```
+  Those triple back-ticks need to be on a line by themselves.
   This is my log
   ```
   ````
