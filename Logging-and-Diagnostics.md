@@ -100,7 +100,7 @@ Logs can contain sensitive information or information you want to hide (IP addre
 
 # 5. Log All The Things!!
 
-The default logging is usually sufficient to identify most problems we are asked about. However, you be be asked to do one or more of the following...
+The default logging is usually sufficient to identify most problems we are asked about. However, you may be be asked to do one or more of the following...
 
 ## 5.1 Coaxing SLIM to display the real error:
 Described [here](https://www.slimframework.com/docs/v3/handlers/error.html), remove the keys from the slim `$app`:
@@ -110,8 +110,10 @@ unset($app->getContainer()['phpErrorHandler']);
 ```
 
 ## 5.2 Configure the Bootstrapper debug mode
-In `Include\Config.php`, set `$debugBootstrapper = true;`.   If the variable is not already present in `Config.php`, you should add it.
+In `Include/Config.php`, set `$debugBootstrapper = true;`.   If the variable is not already present in `Config.php`, you should add it.
 
 This will cause the bootstrapper to write verbose logs as it sets up the environment.
 
 The resulting debug log entries will be written to the log file for the current date (ending in `-app.log` see [section 3.1](https://github.com/ChurchCRM/CRM/wiki/Logging-and-Diagnostics#31-churchcrm-logs)).
+
+To revert this debug behaviour, set `$debugBootstrapper = false;`
