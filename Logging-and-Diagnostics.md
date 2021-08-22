@@ -34,13 +34,13 @@ Logs are your friend, and consequently, OUR friend too! We really need to see wh
 ## 3.1 ChurchCRM Logs
 Thankfully, ChurchCRM has a number of logs we can use to help which are in the `logs` directory where you deployed it. For example, if you deployed ChurchCRM at `/var/www/vhosts/churchcrm` then the `logs` directory will be `/var/www/vhosts/churchcrm/logs`. In that directory, ChurchCRM will write three different logs grouped by days:
 
-1. `yyyy-mm-dd-auth.log` - authentication log tracking log ins and failed log in attempts etc.
-2. `yyyy-mm-dd-app.log` - application log with internal events and basic debugging information.
-3. `yyyy-mm-dd-orm.log` - ORM logs. Usually not stuff we would ask for, but if we do, we will ask for the "ORM logs".
+1. `yyyy-mm-dd-auth.log` - authentication log: tracking user access and failed access attempts etc.
+2. `yyyy-mm-dd-app.log` - application log: with internal events and basic debugging information (this is the log we usually need to see).
+3. `yyyy-mm-dd-orm.log` - ORM logs: not usually stuff we would ask for, but if we do, we will ask for the "ORM logs".
 
 ## 3.2 Apache Logs
 
-Apache logs its own messages and most often, the log developers will ask for is the Apache error log. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.
+Apache logs its own messages and most often, developers will sometimes ask for the Apache *error log*. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.
 
 XAMPP/MAMP will have their own logging setup too, so please review the setup for your hosting to find this log.
 
@@ -62,16 +62,6 @@ Logs can contain sensitive information or information you want to hide (IP addre
             "ContextMethod":"Authenticate"
          }
     }
-[2021-07-09T21:29:45.066806+10:00] authLogger.INFO: User succefully logged in with 2FA:
-    jbloggs [] {
-        "url":"/session/two-factor",
-        "remote_ip":"111.222.333.444",
-        "correlation_id":"60e8332910501",
-        "context":{
-            "ContextClass":"ChurchCRM\\Authentication\\AuthenticationManager",
-            "ContextMethod":"Authenticate"
-        }
-     }
 ```
 
 ### Redacted Log:
@@ -86,16 +76,6 @@ Logs can contain sensitive information or information you want to hide (IP addre
             "ContextMethod":"Authenticate"
          }
     }
-[2021-07-09T21:29:45.066806+10:00] authLogger.INFO: User succefully logged in with 2FA:
-    username [] {
-        "url":"/session/two-factor",
-        "remote_ip":"Remote.IP.Redacted",
-        "correlation_id":"60e8332910501",
-        "context":{
-            "ContextClass":"ChurchCRM\\Authentication\\AuthenticationManager",
-            "ContextMethod":"Authenticate"
-        }
-     }
 ```
 
 **Notice** the user name consistently replaced `jbloggs` with `username` and the remote IP address consistently replaced `111.222.333.444` with `Remote.IP.Redacted`.
