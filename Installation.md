@@ -10,7 +10,7 @@
 - [WAMP](WAMP)
 - [XAMPP](Installing-xampp-for-ChurchCRM)
 - [Installing on CentOS 7](Installing-on-CentOS-7)
-- [Installing on Ubuntu 18.04 / 16.04](https://websiteforstudents.com/install-churchcrm-on-ubuntu-18-04-16-04-with-apache2/) - some package names might differ slightly, but this should also work on other Ubuntu versions and Debian-based distributions.
+- [Installing on Ubuntu 18.04 / 16.04](https://websiteforstudents.com/install-churchcrm-on-ubuntu-18-04-16-04-with-apache2/) - this should also work on other Ubuntu versions and Debian-based distributions with some package names that might differ slightly. **Also, please note PHP 7.3+ is required** *(article describes installation with PHP 7.2)*
 
 ## Video 
 
