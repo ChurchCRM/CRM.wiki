@@ -7,7 +7,7 @@ This section uses SQL statements that need to be executed in a tool such as phpM
 
 ### Option 1. Change password for a user and set arbitrary password
 ChurchCRM currently uses SHA256 hash of the plaintext password salted with the ID of the user record. Securing the method of password hashing is discussed in [issue #2342](https://github.com/ChurchCRM/CRM/issues/2342)
-```
+```SQL
 UPDATE `user_usr` SET 
     `usr_Password` = SHA2(CONCAT("SECRET_PASSWORD", usr_per_ID),256)
   , `usr_NeedPasswordChange` = 0 
@@ -18,10 +18,11 @@ You can now log into the ChurchCRM web interface with whatever password you used
 
 ### Option 2. Reset the `admin` user to installation default
 The following SQL is a simplified version of the task done during installation to set the [default password](https://github.com/ChurchCRM/CRM/wiki/FAQs#how-do-i-log-into-a-fresh-install) for the `admin` user. As above, it needs to be executed in phpMyAdmin/`mysql` against the ChurchCRM database. This process resets the `admin` user login behaviour to the same as a new installation without changing *anything else* in the database.
-```
+```SQL
 UPDATE `user_usr` SET
     `usr_Password` = '4bdf3fba58c956fc3991a1fde84929223f968e2853de596e49ae80a91499609b',
     `usr_NeedPasswordChange` = 1
+    `usr_FailedLogins` = 0
 WHERE usr_per_ID = 1
   AND usr_UserName = 'Admin';
 ```
