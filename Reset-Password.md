@@ -9,8 +9,9 @@ This section uses SQL statements that need to be executed in a tool such as phpM
 ChurchCRM currently uses SHA256 hash of the plaintext password salted with the ID of the user record. Securing the method of password hashing is discussed in [issue #2342](https://github.com/ChurchCRM/CRM/issues/2342)
 ```SQL
 UPDATE `user_usr` SET 
-    `usr_Password` = SHA2(CONCAT("SECRET_PASSWORD", usr_per_ID),256)
-  , `usr_NeedPasswordChange` = 0 
+    `usr_Password` = SHA2(CONCAT("SECRET_PASSWORD", usr_per_ID),256),
+    `usr_NeedPasswordChange` = 0,
+    `usr_FailedLogins` = 0
 WHERE usr_per_ID = 1 
   AND usr_UserName = 'Admin';
 ```
@@ -21,7 +22,7 @@ The following SQL is a simplified version of the task done during installation t
 ```SQL
 UPDATE `user_usr` SET
     `usr_Password` = '4bdf3fba58c956fc3991a1fde84929223f968e2853de596e49ae80a91499609b',
-    `usr_NeedPasswordChange` = 1
+    `usr_NeedPasswordChange` = 1,
     `usr_FailedLogins` = 0
 WHERE usr_per_ID = 1
   AND usr_UserName = 'Admin';
