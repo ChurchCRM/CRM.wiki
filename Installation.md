@@ -29,7 +29,8 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
    * php-curl
    * php-cli 
    * php-dev 
-   * php-gd 
+   * php-gd
+   * php-gettext 
    * php-intl 
    * php-json 
    * php-mysql 
@@ -49,6 +50,7 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
 
 ## WebServer
   We are tested on apache2 with the following settings.
+  * `mod_rewrite` must be enabled
     
 ```
 <VirtualHost *:8080>
