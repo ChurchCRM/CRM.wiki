@@ -30,7 +30,6 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
    * php-cli 
    * php-dev 
    * php-gd
-   * php-gettext 
    * php-intl 
    * php-json 
    * php-mysql 
