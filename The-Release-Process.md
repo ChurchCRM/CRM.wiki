@@ -1,3 +1,9 @@
+
+Old Process https://github.com/ChurchCRM/CRM/wiki/Release-Procedure
+
+***
+
+
 1. Ensure the `Master` branch has a [clean build](https://github.com/ChurchCRM/CRM/actions/workflows/build-test-package.yml?query=branch%3Amaster)
 2. Download the Artifact from the last clean build 
 
