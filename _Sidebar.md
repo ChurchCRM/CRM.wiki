@@ -19,7 +19,6 @@
 * [Development](Development)
   * [Database Structure](default.schema)
   * [Style Guide](https://github.com/ChurchCRM/CRM/wiki/Code-Conventions---Style-Guide)
-  * [Vagrant](Vagrant)
   * [MAMP Pro](MAMP-Pro)
   * [Localization Testing](Localization-Testing)
   * [Installing xampp for ChurchCRM](https://github.com/ChurchCRM/CRM/wiki/Installing-xampp-for-ChurchCRM)
