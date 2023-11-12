@@ -12,9 +12,8 @@ The project welcomes, and depends on, contributions from developers and users in
 # First Steps
 1. Read this whole page "top to bottom."
 2. Make sure you have a [GitHub account](https://github.com/signup/free)
-3. If you plan on developing the applicaion, install [vagrant](http://docs.churchcrm.io/en/develop/Development/Vagrant/) or sign up for [Cloud9](https://github.com/ChurchCRM/CRM/wiki/Cloud9) so you can test your changes in a *safe* environment.
-4. Introduce yourself in the developer chat at [https://gitter.im/ChurchCRM/CRM](https://gitter.im/ChurchCRM/CRM)
-5. Take a look at the [Open Issues](https://github.com/ChurchCRM/CRM/issues) page.
+3. Introduce yourself in the developer chat at [https://gitter.im/ChurchCRM/CRM](https://gitter.im/ChurchCRM/CRM)
+4. Take a look at the [Open Issues](https://github.com/ChurchCRM/CRM/issues) page.
   We've made it easy for beginners with the [Good First Bug](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+first+bug%22) Label - these are issues that should be relatively easy to fix.
 6. Have fun!
 
