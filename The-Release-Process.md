@@ -24,3 +24,5 @@ Old Process https://github.com/ChurchCRM/CRM/wiki/Release-Procedure
 7. Upload the .zip file 
 
 8. Release 
+
+9. close the old milestone https://github.com/ChurchCRM/CRM/milestones
