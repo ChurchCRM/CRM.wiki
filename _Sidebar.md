@@ -17,6 +17,8 @@
 * [Features](Features)
 * [Help](Help)
 * [Development](Development)
+  * [The Release Process] (https://github.com/ChurchCRM/CRM/wiki/The-Release-Process)
+  * [New Version Process] (https://github.com/ChurchCRM/CRM/wiki/Starting-a-new-version)
   * [Database Structure](default.schema)
   * [Style Guide](https://github.com/ChurchCRM/CRM/wiki/Code-Conventions---Style-Guide)
   * [MAMP Pro](MAMP-Pro)
