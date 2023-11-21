@@ -13,11 +13,11 @@ ChurchCRM makes use of many features added with PHP 8.1.  Lower versions will no
 
 **Symptoms of failure**
 * Errors and warnings about missing functions (especially `random_bytes()`)
-* As of ChurchCRM 3.3.0, the setup process will display a message indicating installation with anything below PHP 7.0 is not possible and will halt the installation.
+* As of ChurchCRM 5.3.0, the setup process will display a message indicating installation with anything below PHP 8.1 is not possible and will halt the installation.
 
 **Steps for Resolution**
 * Shared Hosting (CPanel)
-  *  Ensure that you have PHP 7.0 or higher selected for this site.
+  *  Ensure that you have PHP 8.1 or higher selected for this site.
 * Self-Hosted Linux:
   *  Follow the steps at https://github.com/ChurchCRM/CRM/wiki/Install---Self-Hosted-Linux
 
