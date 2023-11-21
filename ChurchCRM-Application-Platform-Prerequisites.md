@@ -6,7 +6,7 @@ Validation occurs in https://github.com/ChurchCRM/CRM/blob/master/src/ChurchCRM/
 
 ## Prerequisites
 
-### PHP 7.3+
+### PHP 8.1+
 **Synopsis**
 
 ChurchCRM makes use of many features added with PHP 7.3.  Lower versions will not work.
