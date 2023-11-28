@@ -1,6 +1,5 @@
-
-
 # How to contribute
+
 We love to hear ideas from other ChurchInfo and ChurchCRM users!  It's what makes this platform so great and versatile.  If you have an idea to contribute, please take a few moments to share it with us!
 
 The project welcomes, and depends on, contributions from developers and users in the open source community. Contributions can be made in a number of ways. A few examples are:
@@ -9,21 +8,22 @@ The project welcomes, and depends on, contributions from developers and users in
 - Documentation improvements
 - Bug reports and patch reviews
 
-# First Steps
+## First Steps
+
 1. Read this whole page "top to bottom."
 2. Make sure you have a [GitHub account](https://github.com/signup/free)
 3. Introduce yourself in the developer chat at [https://gitter.im/ChurchCRM/CRM](https://gitter.im/ChurchCRM/CRM)
 4. Take a look at the [Open Issues](https://github.com/ChurchCRM/CRM/issues) page.
-  We've made it easy for beginners with the [Good First Bug](https://github.com/ChurchCRM/CRM/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+first+bug%22) Label - these are issues that should be relatively easy to fix.
-6. Have fun!
+    * We've made it easy for beginners with the [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) Label - these are issues that should be relatively easy to fix. https://github.com/ChurchCRM/CRM/labels/good%20first%20issue
+5. Have fun!
 
-# Documentation
+## Documentation
 
 Please familiarize yourself with the [wiki](https://github.com/ChurchCRM/CRM/wiki/Automated-Testing) for the part(s) of code that you're changing.
 
 If you are changing something that affects the user interface, please update the appropriate documentation and help files to ensure continued user friendliness of the application.
 
-# Development Workflow - Getting Things Done
+## Development Workflow - Getting Things Done
 
 When contributing to ChurchCRM, please follow these steps in order:
 1. Document the Issue
@@ -31,7 +31,7 @@ When contributing to ChurchCRM, please follow these steps in order:
 3. Submit Changes for review
 4. Wait for approval / comments / merge
 
-## 1.  Document the Issue
+### 1.  Document the Issue
 Before working on any code, first check to see if the issue you're addressing has already been reported.  If a similar issue has already been reported, please review the comments, and add any notes you may wish to contribute.
 
 All pull requests *must* pertain to an open issue, and the issue number must be included in the pull request.  **Pull requests that are not linked to an issue will be rejected.**
@@ -40,7 +40,7 @@ If the issue you want to address has not already been reported, first create a n
 
 Issues should be *very* specific so that code changes remain small and scoped to a particular issue.   Large changes, while sometimes necessary, are generally discouraged.
 
-### Issue Workflow
+#### Issue Workflow
 
 Newly reported issues will not be part of a milestone.  
 
@@ -51,7 +51,7 @@ The team will try to review [issues without a milestone](https://github.com/Chur
 
 When an issue has been resolved, it will be moved to the milestone release which contains the fix.
 
-## 2.  Making Changes
+### 2.  Making Changes
 
 Create a topic branch from where you want to base your work.  This makes it easier to see exactly what you're changing, and allows us to ask questions if necessary.
 
@@ -65,13 +65,13 @@ Check for unnecessary whitespace with `git diff --check` before committing.
 
 Changes to ChurchCRM will trigger version number changes in accordance with [Semantic Versioning 2.0.0](http://semver.org/)
 
-### Testing
+#### Testing
 
   All PRs require appropriate tests of each piece of code that is modified.  PRs lacking proper tests will not be merged.  Please see our [testing documentation](https://github.com/ChurchCRM/CRM/wiki/Automated-Testing)  
   
   *We are happy to help you write tests, but tests are required.* 
 
-## 3. Submitting changes
+### 3. Submitting changes
 
 When you're confident that the changes you've made are ready to be incorporated into the project, you should open a [Pull Request](https://help.github.com/articles/about-pull-requests/).  Be sure that your Pull Request targets the ChurchCRM/CRM project.   Pull requests made to other repositories will not be seen by ChurchCRM project maintiainers.
 
@@ -83,12 +83,12 @@ After feedback has been given we expect responses within two weeks. After two  w
 
 Pull requests are the ___only way___ that code changes may be incorporated into the project.  Any code changes submitted via snippets, zip archives, or other means will be rejected.
 
-### Personal Branches
+#### Personal Branches
 All unreleased code within organizational repositories should not be used in production. All branches in the ChurchCRM organization are subject to modification by organization members.  
 
 If you require a personal branch that is not to be modified by ChurchCRM maintainers, please [Create a Fork](https://help.github.com/articles/fork-a-repo/) of the project in your own GitHub account. You can still create pull requests to the core project from your fork. 
 
-### Personal Forks
+#### Personal Forks
 If you have already cloned the ChurchCRM/CRM repository and now wish to contribute to development efforts, you may need to take additional steps:
 
 1) Obtain a list of ["Git remotes"](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) from your current repository:
@@ -136,7 +136,7 @@ Branch 'master' set up to track remote branch 'master' from 'origin'.
 **We cannot guarantee compatibility with future release from personal forks.**
 In other words, if you modify a file that is also modified in a future release, your changes will be lost.
 
-## 4.  Merging Changes 
+### 4.  Merging Changes 
 
 * "Master" branch is evergreen - only peer reviewed, working code should be merged into master with approval from one or more ChurchCRM Project Maintainers.  After code is merged to master, a release should occur within 7 days.
 
