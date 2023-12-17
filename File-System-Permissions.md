@@ -1,8 +1,8 @@
 # Background
 The development team here at ChurchCRM do our best to make the installation process as simple as possible. However, with so many variations in hosting providers, self-hosting, containers, etc, it's impossible to cover all scenarios in a single installer and/or document. Having said that, one of the most common problems we receive support requests about stem from file system permissions. If these are not configured appropriately, depending on your web server setup, this can lead to any of the following:
 * Application failure - ie, 500 errors (internal server error)
-* Processes within the application not being able to read/write files to/from disk which generally causes an error to the user.
-* Backups failing to run
+* Processes within the application not being able to read/write files to/from disk which generally causes an error to the user (often a "403" forbidden or access denied error).
+* Backups failing to run, again with 403 errors.
 * Some web servers simply refusing to even read your files
 * Other randomness depending on your configuration.
 
