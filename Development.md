@@ -26,20 +26,49 @@ ChurchCRM is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork f
 
 # Development Methods
 
-1. [Vagrant](Vagrant)
-2. [Cloud9](Cloud9) 
+## macOS 
+
+Mac Fresh Install - This was completed/tested on macOS Ventura.
+
+### Do the following in any order, as this will setup the development env
+
+- Open the Mac App Store and download/install Xcode: https://apps.apple.com/us/app/xcode/id497799835?mt=12
+    - This takes a long time to download; start it first 
+    - Open Xcode accept agreement
+    - Click Install
+    - Close Xcode 
 
 
-## Directly on box
- * Node may be named incorrectly if installed from apt https://github.com/nodejs/node-v0.x-archive/issues/3911
+- GitHub Desktop: https://desktop.github.com/
+    - Login with a GitHub account
+    - Clone ChurhCRM/CRM to a local dir
 
-# eMail Testing
+- Docker Desktop:  https://www.docker.com/products/docker-desktop/
+    - No Need to create an account
 
-## mailcatcher 
 
-needs to installed on your system 
+### Get Dev Tools Ready
 
-## mailtrap.io
+1. Install Homebrew https://brew.sh/
+2. Install Node/NPM:  ‘brew install node’ 
+3. Install Composer: ‘brew install composer’
 
-SaaS offering. 
+
+Build ChurchCRM from source; in the CRM source dir run. 
+
+1. npm install’
+2. npm run package 
+
+Start the application and test it locally 
+1. npm run docker-test-start
+2. Open the browser and visit ‘http://localhost'/ and log in with admin/changeme
+
+
+### Make Code Change 
+
+
+- Download an IDE 
+    - PHP Storm is a great but paid - https://www.jetbrains.com/phpstorm/
+    - VS Code is a free IDE: https://code.visualstudio.com/
+
 
