@@ -24,7 +24,7 @@
   * [Localization Testing](Localization-Testing)
   * [Database Structure](default.schema)
   * IDEs
-      * [PHP Storm] (https://www.jetbrains.com/phpstorm/)
-      * [VS Code] (https://code.visualstudio.com/)
+      * [PHP Storm](https://www.jetbrains.com/phpstorm/)
+      * [VS Code](https://code.visualstudio.com/)
       * [NetBeans](https://github.com/ChurchCRM/CRM/wiki/IDE---NetBeans)
 * [User Docs](User-Docs)
