@@ -1,3 +1,9 @@
+# _⚠️ NOTE_: this process is now deprecated
+
+please refer to https://github.com/ChurchCRM/CRM/wiki/The-Release-Process for the new release process
+
+***
+
 # Release Rules
 
 1. ChurchCRM Major (0.x.x) and Minor (x.0.x) releases will only occur on Monday, Tuesday, or Wednesday nights.
