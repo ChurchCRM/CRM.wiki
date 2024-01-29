@@ -56,8 +56,20 @@ Mac Fresh Install - This was completed/tested on macOS Ventura.
 
 Build ChurchCRM from source; in the CRM source dir run. 
 
-1. npm install’
-2. npm run package 
+1. `npm install`
+
+   **Note:** if you are running Apple Silicon (*M1/M2 processor*) you will get errors with `node-sass`. For example:
+   ```
+   npm ERR! Binary has a problem: Error: dlopen(/path/to/ChurchCRM/node_modules/node-sass/vendor/darwin-arm64-120/binding.node, 0x0001):
+            tried:
+            '/path/to/ChurchCRM/node_modules/node-sass/vendor/darwin-arm64-120/binding.node' (not a mach-o file),
+            '/System/Volumes/Preboot/Cryptexes/OS/path/to/ChurchCRM/node_modules/node-sass/vendor/darwin-arm64-120/binding.node' (no such file),
+            '/path/to/ChurchCRM/node_modules/node-sass/vendor/darwin-arm64-120/binding.node' (not a mach-o file)'
+    ```
+    If this happens, simply execute the following (*fix courtesy of ["m_kos" at Stack Overflow](https://stackoverflow.com/questions/68095626/node-sass-with-apple-m1-big-sur-and-arm64)*):
+
+    `npm install node-sass@npm:sass` (*requires npm >6.9*)
+2. `npm run package` 
 
 Start the application and test it locally 
 1. npm run docker-test-start
