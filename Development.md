@@ -50,8 +50,8 @@ Mac Fresh Install - This was completed/tested on macOS Ventura.
 ### Get Dev Tools Ready
 
 1. Install Homebrew https://brew.sh/
-2. Install Node/NPM:  ‘brew install node’ 
-3. Install Composer: ‘brew install composer’
+2. Install Node/NPM:  `brew install node` 
+3. Install Composer: `brew install composer`
 
 
 Build ChurchCRM from source; in the CRM source dir run. 
@@ -72,8 +72,8 @@ Build ChurchCRM from source; in the CRM source dir run.
 2. `npm run package` 
 
 Start the application and test it locally 
-1. npm run docker-test-start
-2. Open the browser and visit ‘http://localhost'/ and log in with admin/changeme
+1. `npm run docker-test-start`
+2. Open the browser and visit `http://localhost/` and log in with admin/changeme
 
 
 ### Make Code Change 
