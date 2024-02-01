@@ -20,5 +20,6 @@ Installing ChurchCRM in Cpanel/shared hosting
 
 The database script would have set up an initial user called "**Admin**" with a password of "**changeme**". You will be prompted to change this password upon login.  Once you have created other user accounts, you may delete or rename this default account.  Just make sure that you always have a user with administrative privileges.
 
-**NOTE**
+***NOTE***
+
 If the setup process fails, please feel free to reach out for help and review our documentation on how to gather logs and other diagnostic information [here](https://github.com/ChurchCRM/CRM/wiki/Logging-and-Diagnostics)
