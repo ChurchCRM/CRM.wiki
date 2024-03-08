@@ -19,10 +19,7 @@ Current DB version:  5.2.1
 5. Update locale files
 - start docker to ensure we have the DB running
 - run `npm run locale-gen`
-- upload `churchcrm/CRM/locale/messages.po` to poeditor with new tag 
-
-![image](https://github.com/ChurchCRM/CRM/assets/554959/cf66ed27-d812-46a8-b882-a2bfd5b3c624)
-
+- upload `churchcrm/CRM/locale/messages.po` to poeditor
 - run `npm run locale-download`
 
 
