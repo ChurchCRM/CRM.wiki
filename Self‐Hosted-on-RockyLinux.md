@@ -50,4 +50,4 @@ It may be possible to run with the stock RockyLinux php packages, but it seems t
 * Run the following commands:
     * `sudo mkdir /var/www/html/churchcrm`
     * `sudo unzip -d /var/www/html/churchcrm  ChurchCRM-5.6.0.zip`
-    * sudo chown -R apache:apache /var/www/html/churchcrm
+    * `sudo chown -R apache:apache /var/www/html/churchcrm`
