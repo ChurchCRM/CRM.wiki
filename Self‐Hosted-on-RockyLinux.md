@@ -34,7 +34,7 @@ It may be possible to run with the stock RockyLinux php packages, but it seems t
 
 # Different Run-time Options
 ## Running from source (i.e. development, running from a git repository)
-
+* Note these steps are *not* necessary if running from a released zip file, as the results of this steps are already included in the zip.
 * Once OS pkgs are installed, the following steps are used from a clean 'git pull' on master
 
    * `composer install`  (from src dir)
@@ -51,3 +51,10 @@ It may be possible to run with the stock RockyLinux php packages, but it seems t
     * `sudo mkdir /var/www/html/churchcrm`
     * `sudo unzip -d /var/www/html/churchcrm  ChurchCRM-5.6.0.zip`
     * `sudo chown -R apache:apache /var/www/html/churchcrm`
+
+# Initial Setup
+Once the above steps have been completed, and you have:
+1. A running database with a churchcrm account, and a known password
+1. A working apache webserver with mod_rewrite enabled
+
+You should then be able to go to:  https://YourSiteName/churchcrm  and you should be directed to a setup page that lets you begin configuration of the application.
