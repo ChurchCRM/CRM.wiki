@@ -1,5 +1,3 @@
-# Adding Extra Rocky Repositories
-
 In order to add the Remi repository for Rocky, which contains useful php related packages, we enable a couple of other repositories, to bootstrap our way up to the Remi repository.
 
 1. First ensure the standard 'extras' repository is enabled:
