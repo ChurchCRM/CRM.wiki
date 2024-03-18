@@ -5,12 +5,10 @@
 - [Recommended Shared Hosting Providers](Shared-Hosting-Providers)
 - [Installing ChurchCRM In-Cpanel/shared hosting](Installing-ChurchCRM-in-Cpanel-shared-hosting)
 - [Softaculous](http://www.softaculous.com/softaculous/apps/erp/ChurchCRM)
-- [Self Hosted Linux](Install---Self-Hosted-Linux)
+- [Self Hosting on Linux](Self-Hosting-on-Linux)
 - [Installing On Azure](Installing-LAMP-and-ChurchCRM-on-Azure)
 - [WAMP](WAMP)
 - [XAMPP](Installing-xampp-for-ChurchCRM)
-- [Installing on CentOS 7](Installing-on-CentOS-7)
-- [Installing on Ubuntu 18.04 / 16.04](https://websiteforstudents.com/install-churchcrm-on-ubuntu-18-04-16-04-with-apache2/) - this should also work on other Ubuntu versions and Debian-based distributions with some package names that might differ slightly. **Also, please note PHP 7.3+ is required** *(article describes installation with PHP 7.2)*
 
 ## Video 
 
