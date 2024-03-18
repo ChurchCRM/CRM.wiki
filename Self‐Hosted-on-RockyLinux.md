@@ -21,16 +21,34 @@ It may be possible to run with the stock RockyLinux php packages, but it seems t
 * `sudo dnf install composer`
 
 ## Configure MariaDB
-* Mariadb
-  * Edit /etc/my.cnf.d/mariadb-server.cnf if desired to change db file location
-  * Start mariadb:  `sudo systemctl start mariadb`
-  * Secure the setup, and set a root password:  `sudo mysql_secure_installation`
-  * Create the churchcrm database: `mysqladmin -u root -p create churchcrm`
-  * Then create the churchcrm user and set a password for that user:
-      * `mysql -u root -p`
-      * `CREATE USER 'churchcrm'@'localhost' IDENTIFIED BY 'YourDBPasswordHere';`
-      * `GRANT ALL PRIVILEGES ON churchcrm.* TO 'churchcrm'@'localhost';`
-      * `FLUSH PRIVILEGES;`
+* Edit /etc/my.cnf.d/mariadb-server.cnf if desired to change db file location
+* Start mariadb:  `sudo systemctl start mariadb`
+* Secure the setup, and set a root password:  `sudo mysql_secure_installation`
+* Create the churchcrm database: `mysqladmin -u root -p create churchcrm`
+* Then create the churchcrm user and set a password for that user:
+    * `mysql -u root -p`
+    * `CREATE USER 'churchcrm'@'localhost' IDENTIFIED BY 'YourDBPasswordHere';`
+    * `GRANT ALL PRIVILEGES ON churchcrm.* TO 'churchcrm'@'localhost';`
+    * `FLUSH PRIVILEGES;`
+
+## Configure Apache httpd
+* Assuming that churchcrm may not be the only service on the webserver, you should make a custom VirtualHost for churchcrm.
+* An example is given here, which should be placed in `/etc/httpd/conf.d` directory, named `churchcrm.conf` :
+```
+<VirtualHost *:8081>
+  DocumentRoot /var/www/html
+  <LocationMatch "/fpm-status">
+      ProxyPass unix:/run/php-fpm/www.sock|fcgi://localhost
+  </LocationMatch>
+  <Directory /var/www/html>
+      AllowOverride All
+  </Directory>
+</VirtualHost>
+```
+* The AllowOverride All is needed to ensure `.htaccess` rewrite requests are honored
+* You need to make sure that the httpd and php-fpm are enabled and running:
+   * `sudo systemctl enable --now php-fpm`
+   * `sudo systmctl enable --now httpd`
 
 # Different Run-time Options
 ## Running from source (i.e. development, running from a git repository)
