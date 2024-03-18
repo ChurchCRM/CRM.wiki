@@ -63,11 +63,11 @@ It may be possible to run with the stock RockyLinux php packages, but it seems t
 ## Running from a Downloaded Release Artifact
 (e.g. a zip file such as: https://github.com/ChurchCRM/CRM/releases/download/5.6.0/ChurchCRM-5.6.0.zip)
 
-* This zip file will need to be unzipped in an appropriate area within your webserver's Document root.
-* For this example we will put it in a churchcrm subdirectory under `/var/www/html` and expect to access this at: https://YourSiteName/churchcrm
+* This zip file contains a churchcrm top-level dir and will need to be unzipped in an appropriate area within your webserver's Document root.
+* For this example we will put it in `/var/www/html` and expect to access that churchcrm subdir at: https://YourSiteName/churchcrm
 * Run the following commands:
     * `sudo mkdir /var/www/html/churchcrm`
-    * `sudo unzip -d /var/www/html/churchcrm  ChurchCRM-5.6.0.zip`
+    * `sudo unzip -d /var/www/html  ChurchCRM-5.6.0.zip`
     * `sudo chown -R apache:apache /var/www/html/churchcrm`
 
 # Initial Setup
