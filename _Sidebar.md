@@ -10,6 +10,7 @@
   * [500 Error](500-Error)
   * [File System Permissions](File-System-Permissions)
   * [Logging and Diagnostics](Logging-and-Diagnostics)
+  * [Self Hosting on Linux](Self-Hosting-on-Linux)
   * [Installing xampp for ChurchCRM](https://github.com/ChurchCRM/CRM/wiki/Installing-xampp-for-ChurchCRM)
 * [3rd Party Software](3rd-Party-Software)
 * [Upgrade](Upgrade)
