@@ -110,7 +110,7 @@ unset($app->getContainer()['phpErrorHandler']);
 ```
 
 ## 5.2 Configure the Bootstrapper debug mode
-In `Include/Config.php`, set `$debugBootstrapper = true;`.   If the variable is not already present in `Config.php`, you should add it.
+In `Include/Config.php`, set `$debugBootstrapper = true;`. If the variable is not already present in `Config.php`, you should add it.
 
 This will cause the bootstrapper to write verbose logs as it sets up the environment.
 

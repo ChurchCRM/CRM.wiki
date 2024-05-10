@@ -2,9 +2,9 @@
 
 * Congregation Management
     * [Families](Families)
-    * [Persons](Persons) 
+    * [Persons](Persons)
     * Self Registration
-    * Online Verification 
+    * Online Verification
     * [Notes](Notes)
     * [Properties](Properties)
 * [Finances](Finances)
@@ -18,14 +18,14 @@
 * [Fundraiser](Fundraiser)
 * [Reports and Queries](Reports-and-Queries)
 * [Volunteers](Volunteers)
-* [Data Import / Export](Data-Import) 
-* [Backup / Restore](Backup-Restore) 
+* [Data Import / Export](Data-Import)
+* [Backup / Restore](Backup-Restore)
 * [Canvass](Canvass)
-* [Localization](Localization) 
+* [Localization](Localization)
 * [User Management](Users)
 
 # External Integration
 
 * [Email](Email)
-  * [Mailchimp](http://mailchimp.com) 
+  * [Mailchimp](http://mailchimp.com)
 * [Gravatar](http://gravatar.com)

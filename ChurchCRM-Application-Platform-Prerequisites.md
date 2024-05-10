@@ -1,25 +1,30 @@
-ChurchCRM has a few platform prerequisites, and a built-in mechanism to ensure that all prerequisites are met.  If there are any unmet prerequisites, a message will be displayed during setup and a notification will be displayed during run time.  
+# ChurchCRM Application Platform Prerequisites
+
+ChurchCRM has a few platform prerequisites, and a built-in mechanism to ensure that all prerequisites are met. If there are any unmet prerequisites, a message will be displayed during setup and a notification will be displayed during run time.
 
 Prerequisites are validated at every page load, so if the hosting environment is changed to an incomplete / unsupported model, a notification will appear
 
-Validation occurs in https://github.com/ChurchCRM/CRM/blob/master/src/ChurchCRM/Service/AppIntegrityService.php in the `getApplicationPrerequisites()` function.
+Validation occurs in the [`getApplicationPrerequisites()` function](https://github.com/ChurchCRM/CRM/blob/3872c9a5aee37741a58e3c6f766328ecc91d8434/src/ChurchCRM/Service/AppIntegrityService.php#L153).
 
 ## Prerequisites
 
 ### PHP 8.1+
-**Synopsis**
 
-ChurchCRM makes use of many features added with PHP 8.1.  Lower versions will not work.
+#### Synopsis
 
-**Symptoms of failure**
+ChurchCRM makes use of many features added with PHP 8.1. Lower versions will not work.
+
+#### Symptoms of failure
+
 * Errors and warnings about missing functions (especially `random_bytes()`)
 * As of ChurchCRM 5.3.0, the setup process will display a message indicating installation with anything below PHP 8.1 is not possible and will halt the installation.
 
-**Steps for Resolution**
+#### Steps for Resolution
+
 * Shared Hosting (CPanel)
-  *  Ensure that you have PHP 8.1 or higher selected for this site.
+  * Ensure that you have PHP 8.1 or higher selected for this site.
 * Self-Hosted Linux:
-  *  Follow the steps at https://github.com/ChurchCRM/CRM/wiki/Install---Self-Hosted-Linux
+  * Follow the steps at [Install Self Hosted Linux](Install---Self-Hosted-Linux)
 
 ### PCRE and UTF-8 Support
 

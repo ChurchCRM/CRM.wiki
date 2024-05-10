@@ -92,7 +92,7 @@ Please see the [Postman collections and Dev Env settings](https://github.com/Chu
   * Returns all payments
 
 * [POST] /
-  * Posts a new payment.  Validates the input
+  * Posts a new payment. Validates the input
 
 * [GET] /:id
   * Gets the specified payment by ID

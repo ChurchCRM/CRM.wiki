@@ -19,7 +19,7 @@ ChurchCRM contains many roles to control access to your church's sensitive data:
 
 ### Manage Groups and Roles
 
-### Manage Donations and Finance 
+### Manage Donations and Finance
 
 ### View, Add, and Edit Notes
 
@@ -45,7 +45,7 @@ In addition to the above roles, the following actions are controlled granularly 
 ###bAddEvent
 
 ## Developer Notes
-Security is currently handled by $_SESSION variables.  If a user has been assigned a given role, the name of that role will be present as a key in the $_SESSION array.
+Security is currently handled by $_SESSION variables. If a user has been assigned a given role, the name of that role will be present as a key in the $_SESSION array.
 
 ```
 if($_SESSION['bAdmin'])

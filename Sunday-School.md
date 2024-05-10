@@ -17,7 +17,7 @@ Sunday school classes are nothing more than [groups](Groups), with the "Type" se
 
 ## How do I use ChurchCRM to track attendance?
 
-Sunday School Attendance cannot be tracked directly, but rather by creating an [Event](Events).  Please see the [events section](Events) of the documentation
+Sunday School Attendance cannot be tracked directly, but rather by creating an [Event](Events). Please see the [events section](Events) of the documentation
 
 ## How can I use ChurchCRM to notify parents if their child requires attention?
 

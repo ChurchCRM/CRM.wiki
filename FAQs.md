@@ -24,7 +24,7 @@ Both require configuration external to ChurchCRM before attempting to use the ma
 
 ## I get "Too Many Redirects" or errors while making API calls
 
-Please check whether mod_rewrite is working on your server.  In addition, read the comment thread at [#3153](https://github.com/ChurchCRM/CRM/issues/3153) for more steps on how to diagnose mod_rewrite.
+Please check whether mod_rewrite is working on your server. In addition, read the comment thread at [#3153](https://github.com/ChurchCRM/CRM/issues/3153) for more steps on how to diagnose mod_rewrite.
 
 ## Apache2 VirtualHost Config
 
@@ -40,24 +40,24 @@ We have an [entire page dedicated to resolving 500 errors](https://github.com/Ch
 
 ## Error reporting in PHP
 
-Update the copy of [Include\Config.php](https://github.com/ChurchCRM/CRM/blob/master/src/Include/Config.php.example) file change line 56 
+Update the copy of [Include\Config.php](https://github.com/ChurchCRM/CRM/blob/master/src/Include/Config.php.example) file change line 56
 
 `error_reporting(E_ERROR);` to `error_reporting(E_ALL);`
 
 also, see a listing of all [PHP error reporting]( http://php.net/manual/en/errorfunc.constants.php) that can be used
 
-## Debug 
+## Debug
 
 Explore various methods for debugging the ChurchCRM application, including turning on error reporting and enabling app logs.
 
-Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up to the admin to clean files. 
+Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up to the admin to clean files.
 
 
 
 ## What if my host doesn't have register_globals turned OFF?
 
 There is a simple workaround if your server does not have register_globals
-turned off. Create a file called ".htaccess" with a simple text editor and 
+turned off. Create a file called ".htaccess" with a simple text editor and
 insert the following line into that new file:
 	php_flag register_globals off
 Save this file and upload this file into the main ChurchCRM directory.

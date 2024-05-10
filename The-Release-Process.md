@@ -12,13 +12,13 @@
 
 5. Ensure to select the same commit ID for the release as the one from the downloaded build above.
 
-6. Automatically generate release notes using the provided `Generate release notes` functionality. 
+6. Automatically generate release notes using the provided `Generate release notes` functionality.
 
 ![image](https://github.com/ChurchCRM/CRM/assets/554959/3bd961c6-16c6-46f4-9ae9-0ccdd01f4c16)
 
 7. Upload the `.zip` file to the release.
 
-8. Complete the release process on GitHub. 
+8. Complete the release process on GitHub.
 
 9. Close the previous milestone by visiting https://github.com/ChurchCRM/CRM/milestones.
 

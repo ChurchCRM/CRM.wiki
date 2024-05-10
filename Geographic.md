@@ -8,10 +8,10 @@ ChurchCRM provides various geographic capabilities including:
 
 ChurchCRM stores the latitude and longitude with each family in order to render push-pins on maps and to caluclate proximity between families.
 
-Converting a given street address into coordinates requires ChurchCRM to be configured with a Geo coding services.  We curretly support the Google Maps Geocoding API, and Bing Maps Geocoding API.
+Converting a given street address into coordinates requires ChurchCRM to be configured with a Geo coding services. We curretly support the Google Maps Geocoding API, and Bing Maps Geocoding API.
 
 ### Google Maps Geocoding API
-In order to use the Google Maps Geocoding API, you _must_ configure an API key in the Google Cloud Admin panel.  At the time of this writing (July 2021), creating and using Maps API keys for Geocoding is free below a threshold **but** still requires billing enabled on the Google Cloud Compute project.  
+In order to use the Google Maps Geocoding API, you _must_ configure an API key in the Google Cloud Admin panel. At the time of this writing (July 2021), creating and using Maps API keys for Geocoding is free below a threshold **but** still requires billing enabled on the Google Cloud Compute project.
 
 Documentation for creating the API keys is available here: https://cloud.google.com/docs/authentication?hl=en
 
@@ -32,16 +32,16 @@ Google has specifically stopped supporting referrer-based restrictions (link?) a
 ```
 
 ### Bing Maps Geocoding API
-* To be determined* 
+* To be determined*
 
 ## In-App Maps
 From the People Dashboard, a "Family Map" button is available.
 
 This allows you to visualize the locations of all families by classification.
 
-In order for this map to appear, you must have a correctly configured Google Maps API key: 
+In order for this map to appear, you must have a correctly configured Google Maps API key:
 *  Application Restrictions
-   *  HTTP Referrers - supply the fully qualified domain name portion of the URL from which your ChurchCRM users will access the application. 
+   *  HTTP Referrers - supply the fully qualified domain name portion of the URL from which your ChurchCRM users will access the application.
 
 *  API Restrictions
    * Maps Javascript API

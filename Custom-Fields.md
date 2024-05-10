@@ -4,20 +4,20 @@ Custom Fields allow you to expand the functionality of ChurchCRM beyond the base
 
 ## How do I assign Custom Fields?
 
-#### For people and families:
+### For people and families
 
 1. Click the _"People"_ menu on the left side panel
 2. Then click _"Admin"_
-  - For people click on _"Person Custom Fields"_
-  - For families click on _"Family Custom Fields"_
-  ![People Admin](images/Features/Custom_Fields/Custom_Fields_Admin_Side_Menu.png)
+   - For people click on _"Person Custom Fields"_
+   - For families click on _"Family Custom Fields"_
+   ![People Admin](images/Features/Custom_Fields/Custom_Fields_Admin_Side_Menu.png)
 3. To add a new field, select the type, a name and the side on which it should appear along with any security options this new field requires.
-  ![Person Custom Field](images/Features/Custom_Fields/Custom_Fields_Person_Add.png)
+   ![Person Custom Field](images/Features/Custom_Fields/Custom_Fields_Person_Add.png)
 4. The name will appear in the shaded box on Person View and the side determines which column it shows up in when viewing the Person View.
 
-#### For groups:
+### For groups
 
-1. Click on the group you wish to add a custom field to, and ensure Group Specific Properties has been enabled. When prompted, answer 
+1. Click on the group you wish to add a custom field to, and ensure Group Specific Properties has been enabled. When prompted, answer
    ![Enable Group Specific Properties](images/Features/Custom_Fields/Custom_Fields_Group_Spec_Toggle.png)
    Then confirm...
    ![Confirm Enable of Group Specific Properties](images/Features/Custom_Fields/Custom_Fields_Group_Spec_Confirm.png)
@@ -35,6 +35,6 @@ See the [Custom Fields Types](Custom-Fields-Types) help topic.
 
 > **Note:** When changes are made to the categories in either form, you must click _"Save Changes"_ before anything else or all changes will be lost.
 
-- **For people and families** you can change the name, special option, and Person-View side.  If the type needs to be changed, it can only be done by creating a new field and deleting the undesired field. If you wish to change the order in which the fields are displayed, use the up and down arrows to the left to move its location.  To delete a field, click the _"X"_ on the left side.
+- **For people and families** you can change the name, special option, and Person-View side. If the type needs to be changed, it can only be done by creating a new field and deleting the undesired field. If you wish to change the order in which the fields are displayed, use the up and down arrows to the left to move its location. To delete a field, click the _"X"_ on the left side.
 
 - **For groups**, you can change the name, description, and person view. Enabling the person view allows this property to be shown when viewing an individual in Person View. If the type needs to be changed, it can only be done by creating a new field and deleting the undesired field. If you wish to change the order in which the fields are displayed, use the up and down arrows to the left to move its location. To delete a field, click the _"X"_ on the left side.

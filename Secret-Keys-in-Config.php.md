@@ -1,10 +1,10 @@
 Beginning with the 4.x releases, ChurchCRM supports 2 Factor Authentication (2FA) using Timed One-Time Passwords (TOTP).
 
-These TOTP codes are generated using an app like Google Authenticator / Microsoft Authenticator, or similar. 
+These TOTP codes are generated using an app like Google Authenticator / Microsoft Authenticator, or similar.
 
-In order for an authenticator app to generate valid codes for use with ChurchCRM, the app must be enrolled in your specific instance of ChurchCRM (using a QC code) to obtain a "secret value" used for generating the TOTP codes. 
+In order for an authenticator app to generate valid codes for use with ChurchCRM, the app must be enrolled in your specific instance of ChurchCRM (using a QC code) to obtain a "secret value" used for generating the TOTP codes.
 
-The secret value used for TOTP code generation is randomly generated and is unique for each user in your database, and it is stored in an encrypted form within your ChurchCRM database.  This value must be retrieved by the application every time a user wishes to validate a TOTP code, so the secret cannot be stored in a hashed form.
+The secret value used for TOTP code generation is randomly generated and is unique for each user in your database, and it is stored in an encrypted form within your ChurchCRM database. This value must be retrieved by the application every time a user wishes to validate a TOTP code, so the secret cannot be stored in a hashed form.
 
 The encryption key used to store this this random, per-user TOTP generation secret is generated using the value you supply here for `$TwoFASecretKey` in your installation's `/path/to/ChurchCRM/Include/Config.php.`
 

@@ -5,10 +5,10 @@ subgraph apache
     HTTPRequest --> CRMRootDirectory{Does Requested Path Exist}
 
     CRMRootDirectory --yes--> PageExists{LoadPage}
-    CRMRootDirectory --no--> index{.htaccess forces index.php to Look for<br/> prettyurl or redirect to Menu} 
+    CRMRootDirectory --no--> index{.htaccess forces index.php to Look for<br/> prettyurl or redirect to Menu}
     index --> PageExists{Is Page root dir, v2, or API?}
-    
-    
+ 
+ 
   end
 
 subgraph AuthenticationManager
@@ -20,7 +20,7 @@ subgraph AuthenticationManager
     endAuthenticationManager
   end
 
-subgraph initPage 
+subgraph initPage
     PageExists --root--> PageExistsRoot
     PageExists --v2--> v2index(v2/index.php)
     v2index --> config1
@@ -30,7 +30,7 @@ subgraph initPage
     subgraph Functionsphp
         peroot2AuthenticationManager(Ensure Session<br/> See AuthenticationManager) --> beginAuthenticationManager
         endAuthenticationManager --> LoadGlobals(LoadGlobalFunctions)
-      end 
+      end
   end
 
 subgraph initApi

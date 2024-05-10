@@ -1,3 +1,5 @@
+# Default Schema
+
 ![default schema](https://cloud.githubusercontent.com/assets/11679900/26281123/8c2b296a-3dbb-11e7-9e2f-e9db2cbbffbc.png)
 
 [Database Structure Diagram](https://github.com/ChurchCRM/CRM/wiki/Database-Structure)
@@ -359,7 +361,7 @@ This contains the name and description for each group, as well as foreign keys t
 |Column Name|PHP Name|PK/FK|Format|Length|Description|
 |---|---|---|---|---|---|
 |grp_ID|Id| [PK]|SMALLINT|8||
-|grp_Type|Type|[FK] [list_lst](#list-lst)|TINYINT||The group type.  This is defined in list_lst.OptionId where lst_ID=3|
+|grp_Type|Type|[FK] [list_lst](#list-lst)|TINYINT||The group type. This is defined in list_lst.OptionId where lst_ID=3|
 |grp_RoleListID|RoleListId|[FK] [list_lst](#list-lst)|SMALLINT|8|The lst_ID containing the names of the roles for this group|
 |grp_DefaultRole|DefaultRole||SMALLINT|9|The ID of the default role in this group's RoleList|
 |grp_Name|Name||VARCHAR|50||
@@ -394,7 +396,7 @@ This contains definitions for the group-specific fields
 |kasm_ID|Id| [PK]|INTEGER|9||
 |kasm_kdevId|KioskId|[FK] [kioskdevice_kdev](#kioskdevice-kdev)|INTEGER|9||
 |kasm_AssignmentType|AssignmentType||INTEGER|9|The kiosk's current role.|
-|kasm_EventId|EventId|[FK] [events_event](#events-event)|INTEGER|9|Optional.  If the current role is for event check-in, populate this value|
+|kasm_EventId|EventId|[FK] [events_event](#events-event)|INTEGER|9|Optional. If the current role is for event check-in, populate this value|
 <a name="kioskdevice-kdev"></a>
 ## Table: kioskdevice_kdev
 [Table of Contents](#TOC)
@@ -420,8 +422,8 @@ This table stores the options for most of the drop down lists in churchCRM, incl
 ### Columns:
 |Column Name|PHP Name|PK/FK|Format|Length|Description|
 |---|---|---|---|---|---|
-|lst_ID|Id| [PK]|SMALLINT|8|The ID of the list.  Since this is a composite primary key, there may be multiple List IDs|
-|lst_OptionID|OptionId| [PK]|SMALLINT|8|The ID of the option in this list.  ***List ID + List Option ID must be unique***|
+|lst_ID|Id| [PK]|SMALLINT|8|The ID of the list. Since this is a composite primary key, there may be multiple List IDs|
+|lst_OptionID|OptionId| [PK]|SMALLINT|8|The ID of the option in this list. ***List ID + List Option ID must be unique***|
 |lst_OptionSequence|OptionSequence||TINYINT|3|The order in which to display items in this list|
 |lst_OptionName|OptionName||VARCHAR|50|The actual value for this list option|
 <a name="menuconfig-mcf"></a>

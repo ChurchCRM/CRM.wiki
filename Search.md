@@ -4,7 +4,7 @@
 ChurchCRM offers a powerful search capability to quickly locate data within your application.
 
 ## Using Search
-The top-left corner of the application provides a search bar capable of locating items from the following categories.  There is also a keyboard shortcut `?` to open the search box.
+The top-left corner of the application provides a search bar capable of locating items from the following categories. There is also a keyboard shortcut `?` to open the search box.
 
   *  People
      *  searches by partial name

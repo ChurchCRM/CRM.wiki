@@ -1,12 +1,12 @@
 # Welcome to the ChurchCRM
 
 ## What Is ChurchCRM?
-ChurchCRM is a web based mobile enabled Church Management Software.  It is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork from [InfoCentral](https://sourceforge.net/projects/infocentral/).  Refer to the ChurchInfo and InfoCentral project sites for additional credits and history.
+ChurchCRM is a web based mobile enabled Church Management Software. It is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork from [InfoCentral](https://sourceforge.net/projects/infocentral/). Refer to the ChurchInfo and InfoCentral project sites for additional credits and history.
 
 ChurchCRM adds the following features to the previous generations of the project:
 
 - Member Directory
-- Member Profiles 
+- Member Profiles
 - Attendance Tracking
 - Group Management
 - Sunday School Management

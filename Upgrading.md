@@ -5,7 +5,7 @@
 * Create a valid backup of your ChurchInfo Database
 
 ##Side-by-side upgrade (preferred, easy)
-The preferred method for upgrading from ChurchInfo is a side-by-side upgrade.  This affords you the most flexibility for testing and the least amount of risk when upgrading.
+The preferred method for upgrading from ChurchInfo is a side-by-side upgrade. This affords you the most flexibility for testing and the least amount of risk when upgrading.
 
 To perform a side-by-side upgrade from an existing ChurchInfo installation:
 
@@ -35,10 +35,10 @@ To perform an in-place upgrade on an existing ChurchInfo installation:
     *  Include/Config.php
     *  Include/ReportConfig.php
 
-2.  Delete the entire contents of your current ChurchInfo directory.
-3.  Upload the entire churchCRM folder where ChurchInfo was.
-4.  Upload the files stashed in step 1 back to their original locations, replacing any conflicts
-3.  From a server Shell, execute the following MySQL scripts (in this order):
+2. Delete the entire contents of your current ChurchInfo directory.
+3. Upload the entire churchCRM folder where ChurchInfo was.
+4. Upload the files stashed in step 1 back to their original locations, replacing any conflicts
+3. From a server Shell, execute the following MySQL scripts (in this order):
     1. src\mysql\upgrade\1.2.14-2.0.0.sql
     2. src\mysql\upgrade\rebuild_nav_menus.sql
 6. Login to the database using your previous username and password

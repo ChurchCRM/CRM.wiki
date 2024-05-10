@@ -1,15 +1,15 @@
 # Synopsis
-Donations are currently tracked by the giving family.  This causes difficulty with IRS reporting of donations made by members living in the same household, but filing taxes separately.
+Donations are currently tracked by the giving family. This causes difficulty with IRS reporting of donations made by members living in the same household, but filing taxes separately.
 
 # Success Criteria
-* All pledges (past and future) are assigned to an account.  Accounts may be owned by families or persons.
+* All pledges (past and future) are assigned to an account. Accounts may be owned by families or persons.
 * Tax reports are updated to reflect accounts
 * A Family Giving report is created to show all donations from accounts owned by members of the family.
 * PledgeEditor is deprecated in favor of double-entry splits from a donor account to a designated fund account.
 * FamilyView is updated to display total giving from all accounts owned by all members of the family.
 * PersonView is updated to display the person's giving (borrow logic from existing FamilyView)
 * Split-Fund donations remain intact (i.e. a single payment can be split between multiple donation funds)
-* All donation database interactions are handled via the ORM.  All Legacy SQL Concatenated strings are removed.
+* All donation database interactions are handled via the ORM. All Legacy SQL Concatenated strings are removed.
 * Permissions are respected
    - Only members with bFinance, or self are able to see donations.
 
@@ -60,10 +60,10 @@ Donations are currently tracked by the giving family.  This causes difficulty wi
 * DonationFund
 
 # Anticipated Pain Points
-* pledge_plg uses "groupkey" to "group" split pledges across different funds.  This key includes the family id.  Will need a migration script to update these group keys.
+* pledge_plg uses "groupkey" to "group" split pledges across different funds. This key includes the family id. Will need a migration script to update these group keys.
    -  GroupKey is a string concatenation of ```$methodSpecificID.'|'.$uniqueNum.'|'.$famID.'|'.$fundIDs.'|'.$date;``` as defined in https://github.com/ChurchCRM/CRM/blob/master/src/Include/Functions.php#L1873
-*  This database migration will be complex, and possibly beyond what's reasonable within MySQL.  A PHP-based upgrade script will probably be necessary.  Tracking in [#2983](../issues/2983)
-*  The double entry framework will create an "assets" account that will only grow since the users are not creating "expense" journal entries. As journal entries from donor accounts to donation funds accrue without related expenses, the donation fund accounts will not be accurate if/when expense tracking is created.   This will require a journal entry to "zero-out" or "balance" the relevant donation fund accounts.
+*  This database migration will be complex, and possibly beyond what's reasonable within MySQL. A PHP-based upgrade script will probably be necessary. Tracking in [#2983](../issues/2983)
+*  The double entry framework will create an "assets" account that will only grow since the users are not creating "expense" journal entries. As journal entries from donor accounts to donation funds accrue without related expenses, the donation fund accounts will not be accurate if/when expense tracking is created. This will require a journal entry to "zero-out" or "balance" the relevant donation fund accounts.
 
 # Plan
 
@@ -95,14 +95,14 @@ This schema change is inspired by the [GNUCash schema implementation](https://wi
 ## Upgrade Script
 1. Create new tables defined above
 2. Create new account for each family
-3.  Create account owner link to that family.
-4.  If system has "bEnableNonDeductible" enabled, create secondary account for the family for non-deductible contributions.  Link ownership
+3. Create account owner link to that family.
+4. If system has "bEnableNonDeductible" enabled, create secondary account for the family for non-deductible contributions. Link ownership
 5. Iterate through each pledge
-   1.  Lookup family account (and optionally non-deductible account)
-   2.  Lookup the donation fund account
-   3.  Create a transaction to which all splits are linked.
-   4.  Create a split debiting the family account for the tax-deductible value
-   5.  Create a split crediting the donation fund account for the tax-deductible value
-   6.  Create a split debiting the family account for the NON tax-deductible value
-   7.  Create a split crediting the donation fund account for the NON tax-deductible value
+   1. Lookup family account (and optionally non-deductible account)
+   2. Lookup the donation fund account
+   3. Create a transaction to which all splits are linked.
+   4. Create a split debiting the family account for the tax-deductible value
+   5. Create a split crediting the donation fund account for the tax-deductible value
+   6. Create a split debiting the family account for the NON tax-deductible value
+   7. Create a split crediting the donation fund account for the NON tax-deductible value
 

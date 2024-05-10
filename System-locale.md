@@ -14,6 +14,6 @@
 
 2. Click the "Admin" left-nav menu, and choose "Edit General Settings"
 3. Select Settings tab
-4. Click System Settings  
+4. Click System Settings
 5. Select `Localization` tab
-6. Change `sLanguage` to one of the available languages in the drop down. 
+6. Change `sLanguage` to one of the available languages in the drop down.

@@ -1,6 +1,6 @@
-# Installation 
+# Installation
 
-## Install How to 
+## Install How to
 - [Self Hosted vs Shared Hosting](Self-Hosted-vs-Shared-Hosting)
 - [Recommended Shared Hosting Providers](Shared-Hosting-Providers)
 - [Installing ChurchCRM In-Cpanel/shared hosting](Installing-ChurchCRM-in-Cpanel-shared-hosting)
@@ -10,18 +10,18 @@
 - [WAMP](WAMP)
 - [XAMPP](Installing-xampp-for-ChurchCRM)
 
-## Video 
+## Video
 
 [![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
 
 
 # ChurchCRM Requirements?
 
-ChurchCRM requires a PHP-compatible Web server (such as Apache) 
-and can run a MySQL database server.  We highly recommend Linux, but the choice is yours. 
+ChurchCRM requires a PHP-compatible Web server (such as Apache)
+and can run a MySQL database server. We highly recommend Linux, but the choice is yours.
 As for PHP and MySQL, we do have the following requirements ([in addition to some platform/system-level prerequisites too](ChurchCRM-Application-Platform-Prerequisites)):
-  
-## PHP 
+
+## PHP
  * PHP Version 8.1 or greater (*for ChurchCRM 5.x+*)
  * Certain PHP modules (sometimes referred to as extensions) must be enabled:
    * php-curl
@@ -36,7 +36,7 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
    * php-sodium
    * php-xml 
    * php-zip
-     
+  
  * gettext enabled
  * register_globals turned OFF (see below)
  * Phar extension must be enabled.
@@ -47,7 +47,7 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
 ## WebServer
   We are tested on apache2 with the following settings.
   * `mod_rewrite` must be enabled
-    
+ 
 ```
 <VirtualHost *:8080>
     DocumentRoot /home/ubuntu/workspace/src
@@ -70,7 +70,7 @@ ServerName https://${C9_HOSTNAME}
 
 ```
 
-## Also see  
+## Also see
 
 * [System locale](System-locale)
 * [WAMP](WAMP)

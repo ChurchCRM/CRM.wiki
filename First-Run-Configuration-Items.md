@@ -23,7 +23,7 @@ At the top right of the page select the "Admin" left-nav menu, and choose "Edit 
 * Set `sChurchLatitude` (You can find this information at http://www.latlong.net/)
 * Set `sChurchLongitude` (You can find this information at http://www.latlong.net/)
 * Set `sHeader`. You can add a custom header to ChurchCRM by entering the HTML for the custom header.
-    Example: If you enter ``<H2>My Church</H2>``, ChurchCRM will display "My Church" in large, 
+    Example: If you enter ``<H2>My Church</H2>``, ChurchCRM will display "My Church" in large,
     bold letters at the top of each page.
 * Set `sMailChimpApiKey`. MailChimp is a web service that makes it easy to send and track bulk emails. If you do not have an account, create a free one here: http://mailchimp.com/signup. Once you have an account, create an API Key at http://kb.mailchimp.com/accounts/management/about-api-keys and enter that value into this setting.
 
@@ -64,7 +64,7 @@ Security Considerations:
 - If you are using the database backup utility, make sure the churchcrm/SQL directory is not accessible to your users!
 Otherwise, with the right timing, anybody can download and read the temporary
 files used in creating database backups. Different web servers have various means of access
-control.  For example, in Apache you might add this to your httpd.conf:
+control. For example, in Apache you might add this to your httpd.conf:
 
 ```
 <Directory /home/httpd/html/churchcrm/SQL>
@@ -75,7 +75,7 @@ control.  For example, in Apache you might add this to your httpd.conf:
 
 Please see your web server's documentation if you need further help.
 
-## System locale 
+## System locale
 
 1. Ensure System has correct locals ```sudo locale-gen es_ES```
 
@@ -84,4 +84,4 @@ Please see your web server's documentation if you need further help.
 
 2. Click the "Admin" left-nav menu, and choose "Edit General Settings"
 3. Select ```Localization``` tab
-4. Change ```sLanguage``` to one of the available languages in the drop down. 
+4. Change ```sLanguage``` to one of the available languages in the drop down.

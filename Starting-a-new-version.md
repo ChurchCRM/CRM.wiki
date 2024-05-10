@@ -1,6 +1,6 @@
 1. Create a new branch -> build\5.2.2
 
-2. Rev to the new version 
+2. Rev to the new version
 
 ```
 system-dev:CRM dawoudio$ ./scripts/startNewRelease.js 5.2.2
@@ -12,7 +12,7 @@ src/composer.json  updated to version:  5.2.2
 Current DB version:  5.2.1
 ```
 
-3. Update the demo db to the same version 
+3. Update the demo db to the same version
 
 4. Copy the release notes from the last version to the [`CHANGELOG.md`](https://github.com/ChurchCRM/CRM/blob/master/CHANGELOG.md)
 

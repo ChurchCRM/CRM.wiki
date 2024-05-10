@@ -12,24 +12,24 @@ The software prerequisites for installing the ChurchCRM application are:
 yum -y update
 ```
 #### Install some useful utilities
-You may not want or need all of these packages. However, these were installed on the virtual machine in this example installation to add to the CentOS minimal installation. You can review what each of these packages does using the command `yum info PACKAGE_NAME`. If you choose not to install this list, make sure you at least install `wget` and `unzip` packages.  Those are used to fetch and uncompress the ChurchCRM application. Additionally, installing the `policycoreutils-python` package will aid in troubleshooting SELinux issues.
+You may not want or need all of these packages. However, these were installed on the virtual machine in this example installation to add to the CentOS minimal installation. You can review what each of these packages does using the command `yum info PACKAGE_NAME`. If you choose not to install this list, make sure you at least install `wget` and `unzip` packages. Those are used to fetch and uncompress the ChurchCRM application. Additionally, installing the `policycoreutils-python` package will aid in troubleshooting SELinux issues.
 ```
 yum -y install unzip traceroute strace man autoconf automake binutils bison coreutils flex gcc gnutls gnutls-devel gmp gmp-devel libgcrypt libgcrypt-devel libidn libtool m4 make openssl openssl-devel wget zlib zlib-devel pcre pcre-devel ncurses ncurses-devel kernel-devel kernel-headers emacs-nox openssh-clients lsof bind-utils cmake gcc-c++ lsof net-tools tcpdump telnet logwatch nmap yum-utils policycoreutils-python
 ```
 ## Install the Apache web server
 This will install the Apache web server and the mod_ssl Transport Layer Security module and enable the web server to start across reboots.
 ```
-yum -y install httpd mod_ssl  
-systemctl enable httpd  
+yum -y install httpd mod_ssl
+systemctl enable httpd
 systemctl start httpd
 ```
 #### Fix mod_rewrite prerequisite
 This will allow the Apache rewrite module to be enabled later in the web server configuration. Edit `/etc/httpd/conf/httpd.conf`:
 ```
-51c151  
-< AllowOverride All  
----  
-> AllowOverride None  
+51c151
+< AllowOverride All
+---
+> AllowOverride None
 ```
 #### Reload the web server
 The web server configuration has changed so reload the new configuration.
@@ -37,9 +37,9 @@ The web server configuration has changed so reload the new configuration.
 systemctl reload httpd
 ```
 #### Configure a self-signed certificate
-The ChurchCRM application authenticates users, therefore, it is __important__ to protect the credentials (usernames and passwords).  Do create a self-signed certificate or have a Certificate Authority sign your Certificate Signing Request (the `YOURSITE-csr.pem` file below).
+The ChurchCRM application authenticates users, therefore, it is __important__ to protect the credentials (usernames and passwords). Do create a self-signed certificate or have a Certificate Authority sign your Certificate Signing Request (the `YOURSITE-csr.pem` file below).
 
-If you are just __testing__ the ChurchCRM application, the installation of mod_ssl above will create a self-signed certificate, `/etc/pki/tls/certs/localhosts.crt` and key, `/etc/pki/tls/private/localhost.key`.  Feel free to use this certificate and key for testing.  You should __not__ use any self-signed certificate for a production ChurchCRM instance.
+If you are just __testing__ the ChurchCRM application, the installation of mod_ssl above will create a self-signed certificate, `/etc/pki/tls/certs/localhosts.crt` and key, `/etc/pki/tls/private/localhost.key`. Feel free to use this certificate and key for testing. You should __not__ use any self-signed certificate for a production ChurchCRM instance.
 ```
 cd /var/tmp
 mkdir cert
@@ -62,16 +62,16 @@ chmod o= /etc/pki/tls/certs/dhparam.pem
 chgrp apache /etc/pki/tls/certs/dhparam.pem
 ```
 #### Open the firewall
-These firewall commands will open port 80 (http) and port 443 (https).  This allows network access to the web server.
+These firewall commands will open port 80 (http) and port 443 (https). This allows network access to the web server.
 ```
 firewall-cmd --permanent --zone=public --add-service=http
 firewall-cmd --permanent --zone=public --add-service=https
 firewall-cmd --reload
 ```
 #### Test the Apache web server and firewall configuration
-Open a local web browser and test both `http://YOURSITE.DOMAIN` and `https://YOURSITE.DOMAIN` access.  You should see the Apache installation page showing "Testing 123.."
+Open a local web browser and test both `http://YOURSITE.DOMAIN` and `https://YOURSITE.DOMAIN` access. You should see the Apache installation page showing "Testing 123.."
 
-If this works, continue.  If not, review the logs in `/var/log/httpd/*` and address any errors.
+If this works, continue. If not, review the logs in `/var/log/httpd/*` and address any errors.
 
 ## Install the PHP Hypertext Preprocessor using the Webtatic repo
 These commands install the Webtatic repo and the miscellaneous PHP utilities that the ChurchCRM application needs.
@@ -80,7 +80,7 @@ yum -y install https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 yum -y install php71w php71w-pear php71w-mcrypt php71w-mysql php71w-zip php71w-phar php71w-gd php71w-mbstring
 ```
 #### Configure PHP
-Edit `/etc/php.ini` and replace `America/New_York` with your timezone.  You may need to increase the size of `post_max_size` and `upload_max_filesize` even more than this example. For a production instance of the ChurchCRM application you may need to increase `memory_limit`.
+Edit `/etc/php.ini` and replace `America/New_York` with your timezone. You may need to increase the size of `post_max_size` and `upload_max_filesize` even more than this example. For a production instance of the ChurchCRM application you may need to increase `memory_limit`.
 ```
 155d154
 < short_open_tag On
@@ -109,12 +109,12 @@ cat > /var/www/html/info.php << EOF
 <?php phpinfo(); ?>
 EOF
 ```
-Open your local browser to `http://YOURSITE.DOMAIN/info.php`. This should display information about your PHP installation.  If this works, delete the test file.
+Open your local browser to `http://YOURSITE.DOMAIN/info.php`. This should display information about your PHP installation. If this works, delete the test file.
 ```
 rm /var/www/html/info.php
 ```
 ## Install the MySQL Database
-These commands install the MySQL datebase.  You can alternately install the MariaDB database. Just skip installing the repository in the first `yum` command.
+These commands install the MySQL datebase. You can alternately install the MariaDB database. Just skip installing the repository in the first `yum` command.
 ```
 yum -y install http://repo.mysql.com/mysql-community-release-el7-5.noarch.rpm
 yum -y install mysql-server
@@ -135,7 +135,7 @@ NOTE: RUNNING ALL PARTS OF THIS SCRIPT IS RECOMMENDED FOR ALL MySQL
       SERVERS IN PRODUCTION USE!  PLEASE READ EACH STEP CAREFULLY!
 
 In order to log into MySQL to secure it, we'll need the current
-password for the root user.  If you've just installed MySQL, and
+password for the root user. If you've just installed MySQL, and
 you haven't set the root password yet, the password will be blank,
 so you should just press enter here.
 
@@ -155,21 +155,21 @@ Reloading privilege tables..
 
 By default, a MySQL installation has an anonymous user, allowing anyone
 to log into MySQL without having to have a user account created for
-them.  This is intended only for testing, and to make the installation
-go a bit smoother.  You should remove them before moving into a
+them. This is intended only for testing, and to make the installation
+go a bit smoother. You should remove them before moving into a
 production environment.
 
 Remove anonymous users? [Y/n] Y <-- Enter Y
  ... Success!
 
-Normally, root should only be allowed to connect from 'localhost'.  This
+Normally, root should only be allowed to connect from 'localhost'. This
 ensures that someone cannot guess at the root password from the network.
 
 Disallow root login remotely? [Y/n] Y <-- Enter Y
  ... Success!
 
 By default, MySQL comes with a database named 'test' that anyone can
-access.  This is also intended only for testing, and should be removed
+access. This is also intended only for testing, and should be removed
 before moving into a production environment.
 
 Remove test database and access to it? [Y/n] Y <-- Enter Y
@@ -207,9 +207,9 @@ FLUSH PRIVILEGES;
 These SQL commands create a database named `churchcrm` and a database user named `ccrmadm` and grants that user access to all of the tables that will be created in the `churchcrm` database.
 
 ## Install the ChurchCRM application files
-You can install the ChurchCRM application anywhere under the web server document root.  This example is using the `var/www/html/churchcrm` directory under the default document root `/var/www/html`.
+You can install the ChurchCRM application anywhere under the web server document root. This example is using the `var/www/html/churchcrm` directory under the default document root `/var/www/html`.
 
-The latest release can be found at: https://github.com/ChurchCRM/CRM/releases.  Just substitute the release (e.g. 3.0.2) information for RELEASE below.
+The latest release can be found at: https://github.com/ChurchCRM/CRM/releases. Just substitute the release (e.g. 3.0.2) information for RELEASE below.
 
 All of the ChurchCRM application files are unzipped, the directory and file permissions are corrected, and the file integrity check is setup.
 ```
@@ -225,11 +225,11 @@ chown -R apache:apache /var/www/html/churchcrm/Images
 chown root:apache /var/www/html/churchcrm/tmp_attach
 chmod g+w /var/www/html/churchcrm/tmp_attach/
 cd /var/www/html/churchcrm
-cp /var/www/html/churchcrm{signatures,integrityCheck}.json 
+cp /var/www/html/churchcrm{signatures,integrityCheck}.json
 chown apache:apache /var/www/html/churchcrm/integrityCheck.json
 ```
 #### Configure the Apache web server to serve the ChurchCRM application
-Edit `/etc/httpd/conf.d/ssl.conf` removing, but __saving__ everything from `<Virtualhost>` to `</Virtualhost>`.  The `<Virtualhost>` part will be the beginning of `/etc/httpd/conf.d/YOURSITE.conf`. Save `/etc/httpd/conf.d/ssl.conf`.
+Edit `/etc/httpd/conf.d/ssl.conf` removing, but __saving__ everything from `<Virtualhost>` to `</Virtualhost>`. The `<Virtualhost>` part will be the beginning of `/etc/httpd/conf.d/YOURSITE.conf`. Save `/etc/httpd/conf.d/ssl.conf`.
 
 Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/YOURSITE.conf`. You should end up with something like this:
 ```
@@ -256,7 +256,7 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
 
   #   SSL Protocol support:
   # List the enable protocol levels with which clients will be able to
-  # connect.  Disable SSLv2 access by default:
+  # connect. Disable SSLv2 access by default:
   SSLProtocol all -SSLv2 -SSLv3
 
   #   SSL Cipher Suite:
@@ -275,26 +275,26 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #   compromised, captures of past or future traffic must be
   #   considered compromised, too.
   #SSLCipherSuite RC4-SHA:AES128-SHA:HIGH:MEDIUM:!aNULL:!MD5
-  SSLHonorCipherOrder on 
+  SSLHonorCipherOrder on
 
   #   HTTP Strict Transport Security
   #   You may need to comment this out if you are using a self-signed
   #   certificate.
   Header add Strict-Transport-Security "max-age=15768000"
 
-  #   DH Parameters for Apache 2.4.8 or later and OpenSSL 1.0.2 or later 
+  #   DH Parameters for Apache 2.4.8 or later and OpenSSL 1.0.2 or later
   #SSLOpenSSLConfCmd DHParameters "/etc/pki/tls/certs/dhparam.pem"
 
   #   Server Certificate:
-  # Point SSLCertificateFile at a PEM encoded certificate.  If
+  # Point SSLCertificateFile at a PEM encoded certificate. If
   # the certificate is encrypted, then you will be prompted for a
-  # pass phrase.  Note that a kill -HUP will prompt again.  A new
+  # pass phrase. Note that a kill -HUP will prompt again. A new
   # certificate can be generated using the genkey(1) command.
   SSLCertificateFile /etc/pki/tls/certs/YOURSITE-crt.pem
 
   #   Server Private Key:
   #   If the key is not combined with the certificate, use this
-  #   directive to point at the key file.  Keep in mind that if
+  #   directive to point at the key file. Keep in mind that if
   #   you've both a RSA and a DSA private key you can configure
   #   both in parallel (to also allow the use of DSA ciphers, etc.)
   SSLCertificateKeyFile /etc/pki/tls/private/YOURSITE-key.pem
@@ -315,8 +315,8 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #SSLCACertificateFile /etc/pki/tls/certs/ca-bundle.crt
 
   #   Client Authentication (Type):
-  #   Client certificate verification type and depth.  Types are
-  #   none, optional, require and optional_no_ca.  Depth is a
+  #   Client certificate verification type and depth. Types are
+  #   none, optional, require and optional_no_ca. Depth is a
   #   number which specifies how deeply to verify the certificate
   #   issuer chain before deciding the certificate is not valid.
   #SSLVerifyClient require
@@ -325,8 +325,8 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #   Access Control:
   #   With SSLRequire you can do per-directory access control based
   #   on arbitrary complex boolean expressions containing server
-  #   variable checks and other lookup directives.  The syntax is a
-  #   mixture between C and Perl.  See the mod_ssl documentation
+  #   variable checks and other lookup directives. The syntax is a
+  #   mixture between C and Perl. See the mod_ssl documentation
   #   for more details.
   #<Location />
   #SSLRequire (    %{SSL_CIPHER} !~ m/^(EXP|NULL)/ \
@@ -340,8 +340,8 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #   SSL Engine Options:
   #   Set various options for the SSL engine.
   #   o FakeBasicAuth:
-  #     Translate the client X.509 into a Basic Authorisation.  This means that
-  #     the standard Auth/DBMAuth methods can be used for access control.  The
+  #     Translate the client X.509 into a Basic Authorisation. This means that
+  #     the standard Auth/DBMAuth methods can be used for access control. The
   #     user name is the `one line' version of the client's X.509 certificate.
   #     Note that no password is obtained from the user. Every entry in the user
   #     file needs this password: `xxj31ZMTZzkVA'.
@@ -363,7 +363,7 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #     and no other module can change it.
   #   o OptRenegotiate:
   #     This enables optimized SSL connection renegotiation handling when SSL
-  #     directives are used in per-directory context. 
+  #     directives are used in per-directory context.
   #SSLOptions +FakeBasicAuth +ExportCertData +StrictRequire
   <Files ~ "\.(cgi|shtml|phtml|php3?)$">
   SSLOptions +StdEnvVars
@@ -379,7 +379,7 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #   approach you can use one of the following variables:
   #   o ssl-unclean-shutdown:
   #     This forces an unclean shutdown when the connection is closed, i.e. no
-  #     SSL close notify alert is send or allowed to received.  This violates
+  #     SSL close notify alert is send or allowed to received. This violates
   #     the SSL/TLS standard but is needed for some brain-dead browsers. Use
   #     this when you receive I/O errors because of the standard approach where
   #     mod_ssl sends the close notify alert.
@@ -389,7 +389,7 @@ Using the saved part of `/etc/httpd/conf.d/ssl.conf`, create `/etc/httpd/conf.d/
   #     alert of the client. This is 100% SSL/TLS standard compliant, but in
   #     practice often causes hanging connections with brain-dead browsers. Use
   #     this only for browsers where you know that their SSL implementation
-  #     works correctly. 
+  #     works correctly.
   #   Notice: Most problems of broken clients are also related to the HTTP
   #   keep-alive facility, so you usually additionally want to disable
   #   keep-alive for those clients, too. Use variable "nokeepalive" for this.
@@ -442,7 +442,7 @@ Make any changes and reload the page in your browser until you have all checkmar
 ![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-2.png "Setup Screen 2")
 Review this information and click Next.
 ![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-3.png "Setup Screen 3")
-Enter the Root Path for your installation. In this example it is `/churchcrm`.  Enter the Base URL.  The example development VM used here was `church-dev.home`. You will need to enter `https://YOURSITE.DOMAIN` and click Next.
+Enter the Root Path for your installation. In this example it is `/churchcrm`. Enter the Base URL. The example development VM used here was `church-dev.home`. You will need to enter `https://YOURSITE.DOMAIN` and click Next.
 ![alt text](https://raw.githubusercontent.com/wiki/ChurchCRM/CRM/images/Setup/setup-4.png "Setup Screen 4")
 Enter the database host, typically `localhost`.
 Enter the database port, typically `3306` for MySQL.
@@ -455,7 +455,7 @@ This should display the login dialog box. If the login dialog box is not display
 ## Internet Accessible Sites
 If your site is accessible from the public Internet, you should test the Transport Layer Security configuration of your site using: https://www.ssllabs.com/ssltest. The above SSL configuration should yield a very good rating if a real Certificate Authority was used to sign your Certificate Signing Request. The SSL Labs site provides a lot of documentation.
 
-Free certificates are availale from LetsEncrypt.  For CentOS installation instructions see: https://www.tecmint.com/install-lets-encrypt-ssl-certificate-to-secure-apache-on-rhel-centos/.
+Free certificates are availale from LetsEncrypt. For CentOS installation instructions see: https://www.tecmint.com/install-lets-encrypt-ssl-certificate-to-secure-apache-on-rhel-centos/.
 
 ## Troubleshooting
 In the event that the application is not correctly integrating with the PHP Hypertext Preprocessor, the database, or the web server, you will need to review the contents of the log files:
@@ -475,13 +475,13 @@ If you suspect SELinux is causing problems or you find `denied` actions in the `
 ```
 setenforce 0
 ```
-Note: A reboot will set this back to Enforcing.  If you continue to find more denied actions in the auditd log, `/var/log/audit/audit.log` file, you can try these commands:
+Note: A reboot will set this back to Enforcing. If you continue to find more denied actions in the auditd log, `/var/log/audit/audit.log` file, you can try these commands:
 ```
 grep denied /var/log/audit/audit.log | audit2allow -M local
 semodule -i local.pp
 kill -USR1 `cat /run/auditd.pid`
 ```
-This can be kind of a rinse, lather, and repeat process.  Just increment the `local` above to `local1`, `local2`, etc. as needed. After you are no longer seeing any denied actions in the auditd log, `/var/log/audit/audit.log`, set SELinux back to Enforcing:
+This can be kind of a rinse, lather, and repeat process. Just increment the `local` above to `local1`, `local2`, etc. as needed. After you are no longer seeing any denied actions in the auditd log, `/var/log/audit/audit.log`, set SELinux back to Enforcing:
 ```
 setenforce 1
 ```

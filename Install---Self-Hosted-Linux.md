@@ -1,3 +1,5 @@
+# Install Self Hosted Linux
+
 __Update__ April 3, 2018: A newer installation page is available at [Installing on CentOS 7](Installing-on-CentOS-7).
 
 This page needs a lot of love, and is currently a pastebin of possibly-working server config snippets.
@@ -23,9 +25,9 @@ allowed to create databases), and create a database for ChurchCRM.
 
    * For example: ```mysqladmin -u [user] -p create [database-name]```
 
-4. You should be able to access ChurchCRM at "http://[servername]/churchcrm". The setup page will help you configure the app for first-time use.  
+4. You should be able to access ChurchCRM at "http://[servername]/churchcrm". The setup page will help you configure the app for first-time use.
 
-The database script will have set up an initial user called "**Admin**" with a password of "**changeme**" (passwords are case insensitive). You will be prompted to change this password upon login.  Once you have created other user accounts, you may delete or rename this default account.  Just make sure that you always have a user with administrative priviledges.
+The database script will have set up an initial user called "**Admin**" with a password of "**changeme**" (passwords are case insensitive). You will be prompted to change this password upon login. Once you have created other user accounts, you may delete or rename this default account. Just make sure that you always have a user with administrative priviledges.
 
 
 ## CentOS 7 config
@@ -47,7 +49,7 @@ sudo yum install unzip -Y
 
 ```
 NameVirtualHost *:80
-        
+     
 <VirtualHost *:80>
     ServerAdmin webmaster@example.com
     ServerName crm.churchcrm.io
@@ -101,9 +103,9 @@ service mysqld start
 sudo mysql_secure_installation
 ```
 
-Create the DB and the user... 
+Create the DB and the user...
 
-#Install CRM 
+#Install CRM
 
 ```
 cd /var/www/
@@ -114,7 +116,7 @@ unzip ChurchCRM-2.4.4.zip
 
 
 
-## Apache 2 Config 
+## Apache 2 Config
 ```
 Configuring apache for ChurchCRM install
 

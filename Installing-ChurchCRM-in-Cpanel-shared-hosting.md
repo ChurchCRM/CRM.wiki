@@ -15,10 +15,10 @@ Installing ChurchCRM in Cpanel/shared hosting
 13. **Using Cpanel's Filemanager**
 14. In Cpanel's Filemanager, upload and extract all the files in the ChurchCRM zip file you downloaded in step 8 to your preferred installation directory (steps 2,3,& 4 above) (be aware that the zip file contains a single directory "churchcrm" you need to get all the files in that directory to your prefered directory)
 15. Check permissions on all files are mode 644 (rw-r--r--) and directories are mode 755 (rwxr-xr-x). See "[File System Permissions](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions)" for more detail. Depending on your hosting provider, there may be nothing needed for this.
-16. You should be able to access ChurchCRM at "`http//mywebsite.org/churchcrm` (for a subdirectory and subdomain install) or "`http//churchcrm.mywebsite.org`" (for a subdomain install), or  `http//mywebsite.org` (for web root install) 
-17. The setup page will help you configure the app for first-time use.  
+16. You should be able to access ChurchCRM at "`http//mywebsite.org/churchcrm` (for a subdirectory and subdomain install) or "`http//churchcrm.mywebsite.org`" (for a subdomain install), or  `http//mywebsite.org` (for web root install)
+17. The setup page will help you configure the app for first-time use.
 
-The database script would have set up an initial user called "**Admin**" with a password of "**changeme**". You will be prompted to change this password upon login.  Once you have created other user accounts, you may delete or rename this default account.  Just make sure that you always have a user with administrative privileges.
+The database script would have set up an initial user called "**Admin**" with a password of "**changeme**". You will be prompted to change this password upon login. Once you have created other user accounts, you may delete or rename this default account. Just make sure that you always have a user with administrative privileges.
 
 ***NOTE***
 

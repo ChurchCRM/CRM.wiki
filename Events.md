@@ -1,4 +1,4 @@
-ChurchCRM allows you to create events which will appear in your church calendar.  
+ChurchCRM allows you to create events which will appear in your church calendar.
 Events can be recurring (such as a weekly church service) or unique (such as a community outreach day).
 Once an event is created, you can:
 - Take attendance for your event and review attendance metrics
@@ -10,9 +10,9 @@ Once an event is created, you can:
 * See [Issue #212](https://github.com/ChurchCRM/CRM/issues/212#issuecomment-597958039)
 
 ## Creating an Event Type
-Event types behave like templates which define the parameters for events you will create in the future. Event types allow you to set details such as the recurrence frequency and the default start time an event can have. 
+Event types behave like templates which define the parameters for events you will create in the future. Event types allow you to set details such as the recurrence frequency and the default start time an event can have.
 
-You can also create free-form text fields allowing you to identify the type of individuals you would like to count for the purpose of attendance. These fields are arbitrary, carry no inherent meaning, and possess no relationship with the ChurchCRM database itself. 
+You can also create free-form text fields allowing you to identify the type of individuals you would like to count for the purpose of attendance. These fields are arbitrary, carry no inherent meaning, and possess no relationship with the ChurchCRM database itself.
 
 **To create an event type:**
 
@@ -34,7 +34,7 @@ To do this, you will add a new event type and make the following settings:
 - **Attendance Counts**: Regular Churchgoers, Newcomers
 
 ## Creating an Event
-Events inherit some properties from event types.  You can additionally define the event title, description, date range, event sermon (if any), and status.
+Events inherit some properties from event types. You can additionally define the event title, description, date range, event sermon (if any), and status.
 
 **To create an event:**
 
@@ -82,7 +82,7 @@ Throughout the course of an event, you can take attendance to track the particip
 
 ## Generating Attendance Reports for an Event
 
-You can generate reports based on attendance history for an event.  The tracked person types measured are defined in the event type.
+You can generate reports based on attendance history for an event. The tracked person types measured are defined in the event type.
 
 **To generate a report:**
 
@@ -95,7 +95,7 @@ You can generate reports based on attendance history for an event.  The tracked 
 ## Checking Children In and Out of an Event
 
 During any event, you can monitor the checking in and checking out of children to comply with your church child protection policy.
-In this scenario, you use the `PersonID` number associated with an individual to identify them in the system.  This `PersonID` number is recognizable in the URL of the individual’s record in the system.
+In this scenario, you use the `PersonID` number associated with an individual to identify them in the system. This `PersonID` number is recognizable in the URL of the individual’s record in the system.
 
 **To check a child into an event:**
 
@@ -103,7 +103,7 @@ In this scenario, you use the `PersonID` number associated with an individual to
 
 2.	Select an event.
 
-3.	Enter the `PersonID` of the child in the left-hand field and the `PersonID` of the parent or guardian in the right-hand field.  Note that you can use the Person Listing (*Members -> View All Members*) to look up and determine the `PersonID` of any individual.
+3.	Enter the `PersonID` of the child in the left-hand field and the `PersonID` of the parent or guardian in the right-hand field. Note that you can use the Person Listing (*Members -> View All Members*) to look up and determine the `PersonID` of any individual.
 
 4.	Choose *Verify*.
 
@@ -117,7 +117,7 @@ In this scenario, you use the `PersonID` number associated with an individual to
 
 3.	Locate the entry of a child who had previously been checked into the system and choose *Checkout*.
 
-4.	Enter the `PersonID` of the parent or guardian in the right-hand field.  Note that you can use the **Person Listing** (*Members -> View All Members*) to look up and determine the `PersonID` of any individual.
+4.	Enter the `PersonID` of the parent or guardian in the right-hand field. Note that you can use the **Person Listing** (*Members -> View All Members*) to look up and determine the `PersonID` of any individual.
 
 5.	Choose *Verify CheckOut*.
 
