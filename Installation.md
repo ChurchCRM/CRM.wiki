@@ -25,8 +25,6 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
  * PHP Version 8.1 or greater (*for ChurchCRM 5.x+*)
  * Certain PHP modules (sometimes referred to as extensions) must be enabled:
    * php-curl
-   * php-cli 
-   * php-dev 
    * php-gd
    * php-intl 
    * php-json 
@@ -35,6 +33,7 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
    * php-bcmath 
    * php-mbstring 
    * php-soap 
+   * php-sodium
    * php-xml 
    * php-zip
      
