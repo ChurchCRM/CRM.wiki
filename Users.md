@@ -1,11 +1,9 @@
 ## How do I add new Users?
 
-Users can be added by
+Users can be added by:
 
 1. clicking on _"Add New User"_ in the Admin ⚙ menu
-
 2. A list of all non-users will appear and you can select the individual you wish to make a user.
-
 3. Select the rights and then click _"Save"_.
 
 ## What are the different rights available?
@@ -20,7 +18,6 @@ The Rights are as follows:
 - Manage Donations and [Finances](Finances): Financial donations can be added, edited, and deleted with this option.
 - View, Add, and Edit [Notes](Notes): Notes can be added, edited, and deleted with this option.
 - Edit Self: This allows editing of the user and [family](Families) members only. This option allows users to maintain their own data, especially email addresses and phone numbers which change frequently.
-- Canvasser: This allows editing of [canvass](Canvass) data and operation of the canvass automation features.
 - Admin: This option automatically selects all previous options.
 
 ## How do I edit Users?
@@ -28,9 +25,7 @@ The Rights are as follows:
 Users can be edited by clicking on _"Edit Users"_ in the Admin ⚙ menu. A list of users will appear and you can select which individual you wish to edit.
 
 - _"Reset"_ will reset the password for the next logon.
-
 - _"Edit"_ allows the rights and style to be edited.
-
 - _"Delete"_ removes user rights from the individual.
 
 ## What is the default password assigned to new Users?

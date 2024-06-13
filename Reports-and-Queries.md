@@ -24,29 +24,20 @@ Reports are built-in reports that give specific reports about user information. 
 - Volunteers: Find volunteers for a particular opportunity
 - Volunteers: Find volunteers for who match two specific opportunity codes
 - Advanced Search: Search by any part of Name, City, State, Zip, or Home Phone.
-- Families to canvass: People in families that are ok to canvass.
 - Class & Attendance Reports
 
 ### [Sunday School](Sunday-School) Reports: Generate class lists and attendance sheets
 
 - Event Attendance: Generate attendance -AND- non-attendance reports for events
-
 - Class Students: Find students for a particular class
-
 - Class Teachers: Find teachers for a particular class
-
 - Registered students
-
 - Finance Reports
 
 ### Finance Reports
 
 - [Financial Reports](Finances): Pledges and Payments
-
-- [Canvass Automation](Canvass): support for conducting an every-member canvass.
-
 - Pledge comparison: Compare pledges between two fiscal years
-
 
 ## What is a Free-Text Query?
 
