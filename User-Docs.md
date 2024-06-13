@@ -26,7 +26,6 @@
 * [Geographic Utilities](Geographic)
 * [Data Import](Data-Import)
 * [Email](Email)
-* [Canvass](Canvass)
 
 ## Finances
 

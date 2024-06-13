@@ -20,7 +20,6 @@ ChurchCRM contains many roles to control access to your church's sensitive data:
 * Manage Donations and Finance
 * View, Add, and Edit Notes
 * Edit Self
-* Canvasser
 * Admin
 
 ## Granular Permissions

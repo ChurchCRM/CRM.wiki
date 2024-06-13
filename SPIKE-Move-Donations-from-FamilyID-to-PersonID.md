@@ -46,13 +46,11 @@ Donations are currently tracked by the giving family. This causes difficulty wit
 * `ReminderReport.php`
 * `PledgeSummary.php`
 * `FamilyPledgeSummary.php`
-* `CanvassReports.php`
 * `AdvancedDeposit.php`
 * `PledgeEditor.php`
 * `PledgeDetails.php`
 * `PledgeDelete.php`
 * `Functions.php`
-* `CanvassUtilities.php`
 * `FamilyView.php`
 * `FinancialService.php`
 * `FinancialReports.php`
