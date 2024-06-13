@@ -1,8 +1,8 @@
-# Current API
+# Internal APIs
+
 ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
 
 Please see the [Postman collections and Dev Env settings](https://github.com/ChurchCRM/CRM/tree/master/postman).
-
 
 ## Families
 
@@ -10,84 +10,89 @@ Please see the [Postman collections and Dev Env settings](https://github.com/Chu
   * Update the family status to activated or deactivated with :familyId and :status true/false. Pass true to activate and false to deactivate.
 
 ## Groups
-*  [POST] /api/groups
-  *  Post Data options:
-  ```
+
+* [POST] /api/groups
+  * Post Data options:
+
+  ```json
     {
       'groupName':"groupName",
       'isSundaySchool':[true|false]
     }
   ```
-  *  if ```isSundaySchool``` is specified, the group will be marked as a Sunday School class, and the ```Teacher``` and ```Student``` roles will be created.
 
-*  [POST] /api/groups/:groupID/removeuser/:userID
+  * if `isSundaySchool` is specified, the group will be marked as a Sunday School class, and the `Teacher` and `Student` roles will be created.
+
+* [POST] /api/groups/:groupID/removeuser/:userID
   * Removes the user with ID :userID from group with ID :groupID
 
-*  [POST] /api/groups/:groupID/adduser/:userID
+* [POST] /api/groups/:groupID/adduser/:userID
   * Adds the user with ID :userID to the group with ID :groupID
 
-*  [DELETE] /api/groups/:groupID
+* [DELETE] /api/groups/:groupID
   * Deletes the group with ID :groupID
 
-*  [GET] /api/groups/:groupID
+* [GET] /api/groups/:groupID
   * Returns a JSON objecte representing the group with ID :groupID
 
-*  [POST] /api/groups/:groupID/roles/:roleID
+* [POST] /api/groups/:groupID/roles/:roleID
   * Alters the role with ID :roleID for group with ID :groupID/adduser/
   * Requires JSON with either "groupRoleName", or "groupRoleOrder" properties set
 
-*  [DELETE] /api/groups/:groupID/roles/:roleID
-  *  Deletes the specified roleID in the group
+* [DELETE] /api/groups/:groupID/roles/:roleID
+  * Deletes the specified roleID in the group
 
-*  [POST]  /api/groups/:groupID/defaultRole
-  *  Sets the default role fo the group with ID :groupID
-  *  Requres JSON in the POST body with the "roleID"  property set
+* [POST]  /api/groups/:groupID/defaultRole
+  * Sets the default role fo the group with ID :groupID
+  * Requres JSON in the POST body with the "roleID"  property set
 
-*  [POST] /api/groups/:groupID/roles/
+* [POST] /api/groups/:groupID/roles/
   * Creates a new group role for group with ID :groupID
   * requires JSON in the POST body with roleName set to the new role's name
 
-*  [POST] /api/groups/:groupID/userRole/:userID
-  *  Sets the role of a user in a group
-  *  requires JSON in the POST body with roleID set to the ID of the user's role in the specified group
-*  [POST]  /api/:groupID/setGroupSpecificPropertyStatus
-  *  requires JSON property GroupSpecificPropertyStatus either true or false
-*  [POST]  /api/:groupID/settings/active/{true/false}
-  *  sets the status to true or false
-*  [POST]  /api/:groupID/settings/email/export/{true/false}
-  *  sets the email export status to true or false
+* [POST] /api/groups/:groupID/userRole/:userID
+  * Sets the role of a user in a group
+  * requires JSON in the POST body with roleID set to the ID of the user's role in the specified group
+* [POST]  /api/:groupID/setGroupSpecificPropertyStatus
+  * requires JSON property GroupSpecificPropertyStatus either true or false
+* [POST]  /api/:groupID/settings/active/{true/false}
+  * sets the status to true or false
+* [POST]  /api/:groupID/settings/email/export/{true/false}
+  * sets the email export status to true or false
 
 ## Deposits
-*  [GET] /
+
+* [GET] /
   * Returns all deposits
 
-*  [POST] /
-  *  Creates a new deposit
-  *  Requires JSON body with properties: depositType, depositComment, depositDate
+* [POST] /
+  * Creates a new deposit
+  * Requires JSON body with properties: depositType, depositComment, depositDate
 
-*  [GET] /:id
+* [GET] /:id
   * Returns the deposit with the selected ID
 
-*  [POST]  /:id
-  *  Updates the deposit
-  *  requires JSON body with properties: depositType, depositComment, depositDate, depositClosed
+* [POST]  /:id
+  * Updates the deposit
+  * requires JSON body with properties: depositType, depositComment, depositDate, depositClosed
 
-*  [GET] /:id/ofx
-  *  Returns an OFX file representing the requested deposit
+* [GET] /:id/ofx
+  * Returns an OFX file representing the requested deposit
 
-*  [GET] /:id/pdf
-  *  Returns a PDF file representing the requested deposit
+* [GET] /:id/pdf
+  * Returns a PDF file representing the requested deposit
 
-*  [GET]  /:id/csv
-  *  Returns a CSV file representing the requested deposit
+* [GET]  /:id/csv
+  * Returns a CSV file representing the requested deposit
 
-*  [DELETE] /:id
+* [DELETE] /:id
   * Deletes the selected deposit
 
-*  [GET] /:id/payments
+* [GET] /:id/payments
   * Returns all payments associated with the supplied deposit ID
 
 ## Payments
+
 * [GET] /
   * Returns all payments
 

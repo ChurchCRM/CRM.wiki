@@ -1,11 +1,12 @@
-# Supported Languages
-
-ChurchCRM Supports Localization is 20+ languages.
+# Localization
 
 ## Want to help translate this project?
+
 [Join the Project on POEditor](https://poeditor.com/join/project/RABdnDSqAt)
 
 ## Supported languages
+
+ChurchCRM Supports Localization is 20+ languages.
 
 ### Fully translated
 

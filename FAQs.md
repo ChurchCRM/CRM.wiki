@@ -52,8 +52,6 @@ Explore various methods for debugging the ChurchCRM application, including turni
 
 Enable the logs in the System Settings, the default value is INFO but you may want to change that. The logs are created in the `/logs` dir. Please note that logs are not cleaned by the system and it is up to the admin to clean files.
 
-
-
 ## What if my host doesn't have register_globals turned OFF?
 
 There is a simple workaround if your server does not have register_globals
@@ -61,7 +59,6 @@ turned off. Create a file called ".htaccess" with a simple text editor and
 insert the following line into that new file:
 	php_flag register_globals off
 Save this file and upload this file into the main ChurchCRM directory.
-
 
 ## How can I enable the Phar extension?
 

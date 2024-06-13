@@ -27,7 +27,6 @@ At the top right of the page select the "Admin" left-nav menu, and choose "Edit 
     bold letters at the top of each page.
 * Set `sMailChimpApiKey`. MailChimp is a web service that makes it easy to send and track bulk emails. If you do not have an account, create a free one here: http://mailchimp.com/signup. Once you have an account, create an API Key at http://kb.mailchimp.com/accounts/management/about-api-keys and enter that value into this setting.
 
-
 ### Report Settings
 At the top right of the page, select the "Admin" left-nav menu, and choose "Edit General Settings" then select the "Report Settings" tab at the top.
 The settings in this section define various reports, such as giving statements.
@@ -35,15 +34,16 @@ The settings in this section define various reports, such as giving statements.
 ##### Church Information
 
 * Set `sChurchName`
-* Set `sChurchAddress` 	
+* Set `sChurchAddress`
 * Set `sChurchCity`
-* Set `sChurchState`	
+* Set `sChurchState`
 * Set `sChurchZip`
 * Set `sChurchPhone`
 * Set `sChurchEmail`
 * Set `sHomeAreaCode`
 
 ##### Signature Information
+
 These are the different signatures used on your financial reports.
 
 * Set `sTaxSigner`
@@ -79,8 +79,8 @@ Please see your web server's documentation if you need further help.
 
 1. Ensure System has correct locals ```sudo locale-gen es_ES```
 
-    The hosting system must have the correct locale as `gettext` depends on system libs for localization
-     - see [HowTo : Change Locale (Language and Character Set) in Linux](http://www.shellhacks.com/en/HowTo-Change-Locale-Language-and-Character-Set-in-Linux)
+   The hosting system must have the correct locale as `gettext` depends on system libs for localization
+   - see [HowTo : Change Locale (Language and Character Set) in Linux](http://www.shellhacks.com/en/HowTo-Change-Locale-Language-and-Character-Set-in-Linux)
 
 2. Click the "Admin" left-nav menu, and choose "Edit General Settings"
 3. Select ```Localization``` tab

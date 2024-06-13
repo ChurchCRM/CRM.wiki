@@ -1,11 +1,15 @@
-# Assumptions
-- For the purpose of this document, we're assuming ChurchCRM is being configured to use Spanish translation/locale (ie, `es_ES`). Sustitute the correct locale for your desired translation etc.
+# System Locale
+
+## Assumptions
+
+- For the purpose of this document, we're assuming ChurchCRM is being configured to use Spanish translation/locale (i.e.: `es_ES`). Substitute the correct locale for your desired translation etc.
 - You have command-line access and root (or `sudo`) privileges on the host
 
-# Procedure
+## Procedure
+
 1. Ensure System has correct locals:
 
-    `sudo locale-gen es_ES`
+    `sudo locale-gen es_ES`{.sh}
 
     - **Remember** to substitute `es_ES` with *YOUR* required locale!
 

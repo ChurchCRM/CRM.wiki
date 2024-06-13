@@ -1,3 +1,5 @@
+# Secret Keys in Config.php
+
 Beginning with the 4.x releases, ChurchCRM supports 2 Factor Authentication (2FA) using Timed One-Time Passwords (TOTP).
 
 These TOTP codes are generated using an app like Google Authenticator / Microsoft Authenticator, or similar.
@@ -13,7 +15,8 @@ This `TwoFASecretKey` is stored separately from the database in order to protect
 Having both a database dump, *and* this `Config.php` file, TOTP secrets may be necessarily recovered.
 
 For example:
-```
+
+```php
 $sSERVERNAME = 'localhost';
 $dbPort = '3306';
 $sUSER = 'churchcrm';
@@ -21,13 +24,14 @@ $sPASSWORD = 'churchcrm';
 $sDATABASE = 'churchcrm';
 $TwoFASecretKey = 'YourSuperSecretRandomStringGoesHere_BetweenTheSingleQuotes';
 ```
-**Do NOT use the secret in the config above!!**
+
+**Do NOT use the secret in the configuration above!!**
 
 Some good sources of random strings (*30-60 characters should be plenty*):
 
 * Most password management systems have a password generation tool (*1Password, LastPass, Dashlane, etc*)
-* https://passwordsgenerator.net
-* command line tool `pwgen` - eg, `pwgen -nsB1 30 5` will generate 5 different 30-character secrets to choose from. Pick one that looks appealing.
+* <https://passwordsgenerator.net>
+* command line tool `pwgen` - e.g., `pwgen -nsB1 30 5` will generate 5 different 30-character secrets to choose from. Pick one that looks appealing.
 * `/dev/urandom` can be used for one-shot string generation too. eg, `head /dev/urandom | LC_CTYPE=C tr -dc "[:alnum:]" | head -c 30 ; echo ''` will generate a single 30-character string. Note, the "odd" invocation of `tr` is to work around nuances in MacOS/BSD-based operating systems.
 
-Once you update your Config.php with your random string, the error should go away and you can now use 2FA with ChurchCRM.
+Once you update your `Config.php` with your random string, the error should go away and you can now use 2FA with ChurchCRM.

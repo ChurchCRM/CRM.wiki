@@ -7,8 +7,6 @@ subgraph apache
     CRMRootDirectory --yes--> PageExists{LoadPage}
     CRMRootDirectory --no--> index{.htaccess forces index.php to Look for<br/> prettyurl or redirect to Menu}
     index --> PageExists{Is Page root dir, v2, or API?}
- 
- 
   end
 
 subgraph AuthenticationManager
@@ -42,11 +40,6 @@ subgraph initApi
     endAuthenticationManager .->  RenderAPIResult
   end
 
-
-
-
 LoadGlobals --root--> render(Render Page)
 LoadGlobals --v2--> renderslim(Load Slim App / Routes)
-
-
 ```

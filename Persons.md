@@ -1,3 +1,5 @@
+# Person
+
 Not surprisingly, a Person record represents a single individual. Person records can be grouped together into [Families](Families), can belong to [Groups](Groups), can have [Properties](Properties), and can be made Users of the application.
 
 ## How do I find a specific Person?
@@ -42,10 +44,8 @@ Age will be calculated as best it can with the information given. At minimum a B
 Leaving old people in the database doesn't hurt anything and may help with historical record keeping. But if you have to...
 
 1. Filter for the desired person, and bring up their Person View.
-
 2. Select _"Delete this Record"_
-> If this link doesn't appear, then you don't have permissions to delete records
-
+   > If this link doesn't appear, then you don't have permissions to delete records
 3. Confirm the deletion
 
 ## What are Custom Person Fields?

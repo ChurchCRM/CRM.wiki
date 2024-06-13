@@ -1,3 +1,5 @@
+# Users
+
 ## How do I add new Users?
 
 Users can be added by:
@@ -36,6 +38,6 @@ The first time a new user logs in, they will be forced to change their password.
 
 ## Password Change Behavior
 
- - Users are required to change their password at first login.
- - Users are required to change their password when it has been "reset" by an administrator.
- - Users are not required to change their password if it has been "set" by and administrator.
+- Users are required to change their password at first login.
+- Users are required to change their password when it has been "reset" by an administrator.
+- Users are not required to change their password if it has been "set" by and administrator.
