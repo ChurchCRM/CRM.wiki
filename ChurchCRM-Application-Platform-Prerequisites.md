@@ -44,6 +44,8 @@ ChurchCRM makes use of many features added with PHP 8.1. Lower versions will not
 
 ### Mod Rewrite
 
+ChurchCRM relies on Apache's `mod_rewrite` for functionality at the moment. We would like to depreciate this requirement but it still exists for now. Testing for the presence/absence of `mod_rewrite` from inside the PHP code can be difficult to reliablably detect on all hosting configurations. If you know for certain that this module is loaded and working on your Apache setup, it is SAFE to ignore this prerequisite during setup.
+
 ### GD Library for image manipulation
 
 ### FileInfo Extension for image manipulation
