@@ -9,7 +9,7 @@
 
 1. Ensure System has correct locals:
 
-    `sudo locale-gen es_ES`{.sh}
+    `sudo locale-gen es_ES`
 
     - **Remember** to substitute `es_ES` with *YOUR* required locale!
 
