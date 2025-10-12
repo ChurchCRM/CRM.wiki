@@ -32,8 +32,11 @@ ChurchCRM uses [Cypress](https://docs.cypress.io/) for comprehensive end-to-end 
 # Start the testing environment
 npm run docker:test:start
 
-# Run all tests
+# Run all tests in headless mode
 npm run test
+
+# Run tests in interactive UI mode (for development/debugging)
+npm run docker:test:ui
 
 # Stop the testing environment  
 npm run docker:test:stop
