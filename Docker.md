@@ -1,6 +1,9 @@
-# Docker Development Environment
+# Docker Developmen## Steps
 
-ChurchCRM provides a complete Docker-based development environment that includes all necessary services and tools for developing and testing ChurchCRM.
+1. Clone ChurchCRM Repo: `git clone git@github.com:ChurchCRM/CRM.git`
+2. `cd` into the project directory: `cd CRM`
+3. Start Docker Environment: `npm run docker-dev-start` .
+    * **Note:** Containers are started in the backgroundchCRM provides a complete Docker-based development environment that includes all necessary services and tools for developing and testing ChurchCRM.
 
 ## Overview
 
