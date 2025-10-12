@@ -12,7 +12,28 @@ ChurchCRM adds the following features to the previous generations of the project
 - Sunday School Management
 - Event Management
 - Volunteer Management
-- Checkout all of the system [Features](Features)
+- [View all system Features](Features)
+
+## Getting Started
+
+### 🚀 New to ChurchCRM?
+**[Quick Start Guide](Quick-Start)** - Get up and running in minutes
+
+### 📋 Installation Options
+- **[Installation Guide](Installation)** - Complete installation instructions
+- **[Self-Hosted Linux](Self-Hosting-on-Linux)** - Run on your own server
+- **[Shared Hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)** - Use cPanel hosting
+
+### 💻 For Developers
+- **[Development Setup](Development)** - Set up development environment
+- **[Docker Environment](Docker)** - Container-based development
+- **[Contributing Guide](Contributing)** - How to contribute to the project
+
+## System Requirements
+
+- **PHP 8.1+** with required extensions
+- **MariaDB 5.5+** or MySQL 5.5+
+- **Apache 2.4+** web server (recommended)
 
 ## The ChurchCRM team:
 
