@@ -8,10 +8,18 @@ For JavaScript client-side code, ChurchCRM uses i18next: <https://www.i18next.co
 
 ## Generate Master Localization file
 
-- ssh into vagrant box
-- cd `/vagrant`
-- Run `npm run locale-gen`
-- Review changes in `/vagrant/src/locale/messages.po`
+### Option 1: Run locally (Recommended)
+- cd to your ChurchCRM project directory
+- Run `npm run locale:term-extract`
+- Review changes in `locale/messages.po`
+
+### Option 2: Run in Docker container
+- SSH into Docker container: `npm run docker:dev:login-web`
+- cd `/home/ChurchCRM`
+- Run `npm run locale:term-extract`
+- Review changes in `/home/ChurchCRM/locale/messages.po`
+
+### After generating the file:
 - Commit `messages.po`
 - Create a Pull Request for changes
 - Upload to [POEditor.com](https://poeditor.com/)

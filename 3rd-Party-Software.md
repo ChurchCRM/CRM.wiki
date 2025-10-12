@@ -13,8 +13,8 @@
 - Please see [Postman](https://www.getpostman.com)
 - Import our [Postman scripts](https://github.com/ChurchCRM/CRM/tree/master/postman)
   - Import Env
-    - Local Vagrant Box
-    - demo.churchcrm.io
+    - Local Docker Environment (for development)
+    - demo.churchcrm.io (stable release version)
   - Import the API collections
 
 ## 3rd Party Software
