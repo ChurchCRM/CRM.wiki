@@ -9,6 +9,7 @@
 # Reporting Issues
 
 ## 🚨 Best Way: Use ChurchCRM's Built-in Issue Reporter
+<img width="2694" height="335" alt="image" src="https://github.com/user-attachments/assets/6bee546b-07ef-4759-9e43-cbcc0620ec52" />
 
 **For the fastest and most accurate support, report bugs directly from your ChurchCRM installation:**
 
