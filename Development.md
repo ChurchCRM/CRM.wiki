@@ -1,53 +1,190 @@
-# ChurchCRM Development QuickStart
+# ChurchCRM Development Guide
 
-[![#2 - CRM Development QuickStart](http://img.youtube.com/vi/vULjGvIb_uA/0.jpg)](https://www.youtube.com/watch?v=vULjGvIb_uA)
+Welcome to ChurchCRM development! This guide will help you set up a complete development environment and start contributing to the project.
 
-## Credits and Thanks
+[![Development QuickStart Video](http://img.youtube.com/vi/vULjGvIb_uA/0.jpg)](https://www.youtube.com/watch?v=vULjGvIb_uA)
 
-### The ChurchCRM Team
+## Quick Start
 
-[Contributors](https://github.com/ChurchCRM/CRM/graphs/contributors?from=2014-11-26&to=2017-04-29&type=c)
+### Prerequisites
 
-### Other Open Source code used in this project
+1. **Install Git**: Follow the [Git installation guide](https://github.com/git-guides/install-git)
+   - Alternative: Use [GitHub Desktop](https://desktop.github.com/) for a graphical interface
 
-This application uses Open Source components. You can find the source code of their open source projects along with license information below. We acknowledge and are grateful to these developers for their contributions to open source.
+2. **Install Node.js 20+**: Download from [nodejs.org](https://nodejs.org/en/download/)
 
-* [View the list of PHP Open Source we use](https://github.com/ChurchCRM/CRM/blob/master/src/composer.json#L31)
-* [View the list of NPM Open Source we use](https://github.com/ChurchCRM/CRM/blob/master/package.json#L20)
+3. **Install Docker**: Download from the official website:
+   - [Docker for Windows](https://docs.docker.com/desktop/install/windows/)
+   - [Docker for macOS](https://docs.docker.com/desktop/install/mac/)
+   - [Docker for Linux](https://docs.docker.com/desktop/install/linux/)
 
-## Must-Read Developer Pages
+### Development Setup
 
-* [PHP Tips](http://www.martinstoeckli.ch/php/php.html)
-* [ORM Cheatsheet](http://ormcheatsheet.com/propel/)
-* [Code Functional Reference](Code-Functional-Reference)
-* [Git Cheetsheet](https://ndpsoftware.com/git-cheatsheet.html)
+```bash
+# 1. Clone the repository
+git clone https://github.com/ChurchCRM/CRM.git
+cd CRM
 
-ChurchCRM is a fork of [ChurchInfo](http://www.churchdb.org/), which is a fork from [InfoCentral](https://sourceforge.net/projects/infocentral/). Refer to the ChurchInfo and InfoCentral project sites for additional credits and history.
+# 2. Install dependencies  
+npm ci
+npm run deploy
 
-## Development Methods
+# 3. Start Docker development environment
+docker compose -f "docker/docker-compose.test-php8-apache.yaml" up -d --build
 
-### macOS
+# 4. Access the application
+# Open http://localhost/ in your browser
+# Login: admin / changeme
+```
 
-Mac Fresh Install - This was completed/tested on macOS Ventura.
+## Development Workflow
 
-#### Setup the Development Environment
+### Making Changes
 
-* Open the Mac App Store and download/install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12)
-  * This takes a long time to download; start it first
-  * Open Xcode accept agreement
-  * Click Install
-  * Close Xcode
+1. **Code Changes**: Edit files in your local repository
+2. **Build Assets**: Run `npm run deploy` to rebuild CSS/JS assets
+3. **View Changes**: Refresh http://localhost/ to see your changes
+4. **Database Access**: Use http://localhost:8088/ (adminer) for database management
 
-* [GitHub Desktop](https://desktop.github.com/)
-  * Login with a GitHub account
-  * Clone ChurhCRM/CRM to a local dir
+### Key npm Scripts
 
-* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-  * No Need to create an account
+```bash
+# Build and deployment
+npm run deploy              # Main build command (CSS, JS, PHP dependencies)
+npm run composer-install    # Install PHP dependencies only
+npm run orm-gen             # Generate ORM models from database schema
 
-1. Install [Homebrew](https://brew.sh/)
-2. Install Node/NPM:  `brew install node`{.sh}
-3. Install Composer: `brew install composer`{.sh}
+# Docker development
+npm run docker:dev:start    # Start development containers
+npm run docker:dev:stop     # Stop development containers  
+npm run docker:dev:logs     # View container logs
+npm run docker:dev:login-web # SSH into web container
+
+# Testing
+npm run test               # Run Cypress end-to-end tests
+npm run docker:test:start  # Start testing environment
+npm run docker-test-stop   # Stop testing environment
+
+# Localization
+npm run locale:audit       # Check translation completeness
+npm run locale:download    # Download latest translations
+npm run locale:term-extract # Extract terms for translation
+```
+
+## Technology Stack
+
+### Frontend
+- **Framework**: AdminLTE (Bootstrap-based admin theme)
+- **CSS**: SASS compilation to `churchcrm.min.css`
+- **JavaScript**: jQuery, plus React/TypeScript for newer components
+- **Build Tools**: Grunt (task runner) + Webpack (React components)
+
+### Backend  
+- **Language**: PHP 8.1+
+- **Framework**: Slim Framework v4 (MVC architecture)
+- **Database ORM**: Propel (with auto-generated models)
+- **Database**: MariaDB/MySQL 5.5+
+
+### Testing
+- **End-to-End**: Cypress (browser automation)
+- **Integration**: PHP-based tests
+- **Environment**: Docker containers for consistent testing
+
+## Architecture Guidelines
+
+### For New APIs and Pages
+Use **Slim MVC** architecture:
+- **Models**: Propel ORM entities in `src/ChurchCRM/model/`
+- **Views**: PHP templates in `src/templates/` or React components in `react/`
+- **Controllers**: Slim route handlers in `src/api/routes/` or `src/v2/routes/`
+
+### For UI Components
+Follow **AdminLTE** design principles:
+- Use existing AdminLTE components when possible
+- Create modular, responsive designs
+- Add custom styling in SASS files under `src/skin/scss/`
+
+### For JavaScript
+- **Legacy code**: jQuery-based, located in `src/skin/js/`
+- **New components**: React/TypeScript, located in `react/`
+- **Internationalization**: Use i18next for user-facing text
+
+## Database Development
+
+### Schema Changes
+1. Edit schema in `src/mysql/upgrade.json`
+2. Run `npm run orm-gen` to regenerate Propel models
+3. Test changes with Docker database container
+
+### Sample Data
+- Development database includes sample families, people, and events
+- Reset database: Use adminer or API endpoint `/api/database/reset`
+
+## Contributing Guidelines
+
+### Before Starting
+1. Read the [Contributing Guide](Contributing)
+2. Join the developer chat at [Matrix](https://gitter.im/ChurchCRM/CRM)
+3. Look for [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) labels
+
+### Development Process
+1. **Fork** the repository on GitHub
+2. **Create** a feature branch: `git checkout -b feature-name`
+3. **Make** your changes and test thoroughly
+4. **Submit** a pull request with clear description
+
+### Code Standards
+- Follow [PSR-12](https://www.php-fig.org/psr/psr-12/) for PHP code
+- Use consistent indentation and naming conventions
+- Add comments for complex logic
+- Update documentation for user-facing changes
+
+## Advanced Development
+
+### Container Development
+For development inside containers:
+```bash
+# SSH into web container
+npm run docker-dev-login-web
+
+# Inside container
+cd /home/ChurchCRM
+npm run deploy
+chmod a+rwx src/logs  # Fix log permissions
+```
+
+### Building for Production
+```bash
+# Generate production assets
+npm run deploy
+
+# Create release package
+grunt compress
+```
+
+### Debugging
+- **PHP Errors**: Check `src/logs/` for application logs
+- **Container Logs**: Use `npm run docker:dev:logs`
+- **Database**: Use adminer at http://localhost:8088/
+- **Email Testing**: Check http://localhost:8025/ for sent emails
+
+## Resources
+
+### Documentation
+- [Code Functional Reference](Code-Functional-Reference)
+- [Database Structure](Database-Structure)
+- [Localization System](Localization)
+
+### External Resources
+- [AdminLTE Documentation](https://adminlte.io/)
+- [Slim Framework Docs](https://www.slimframework.com/)
+- [Propel ORM Guide](http://propelorm.org/documentation/)
+- [Cypress Testing](https://docs.cypress.io/)
+
+### Community
+- [Matrix Chat](https://gitter.im/ChurchCRM/CRM) - Developer discussions
+- [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) - Bug reports and feature requests
+- [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) - General questions
 
 In the ChurchCRM source directory run:
 
@@ -74,7 +211,7 @@ If this happens, simply execute the following (*fix courtesy of ["m_kos" at Stac
 Start the application and test it locally:
 
 1. `npm run deploy`{.sh}
-2. `npm run docker-test-start`{.sh}
+2. `npm run docker:test:start`{.sh}
 3. Open your browser and visit <http://localhost/> and log in with admin/changeme
 
 #### Make Code Change
