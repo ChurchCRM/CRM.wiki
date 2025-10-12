@@ -11,6 +11,7 @@
   * [Development Setup](Development)
   * [Docker Environment](Docker)
   * [Testing Guide](Testing)
+  * [Localization Management](Localization-Management)
   * [Contributing Guide](Contributing)
   * [Code Style Guide](Code-Conventions---Style-Guide)
   * [Automated Testing](Automated-Testing)
