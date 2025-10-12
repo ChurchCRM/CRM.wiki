@@ -171,6 +171,7 @@ grunt compress
 ## Resources
 
 ### Documentation
+- [Automated Testing](Automated-Testing) - Cypress end-to-end testing guide
 - [Code Functional Reference](Code-Functional-Reference)
 - [Database Structure](Database-Structure)
 - [Localization System](Localization)

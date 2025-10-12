@@ -46,7 +46,7 @@ Schema changes must be applied to:
 * The `Schema.xml` document used to generate the ORM
 * The `Install.sql` file used for initial installation
 * The `Upgrade.sql` file to be used during the upgrade of existing installations
-* The `ChurchCRM-Database.sql` file in the demo directory for TravisCI tests to pass
+* The `ChurchCRM-Database.sql` file in the demo directory for automated tests to pass
 
 ## Legacy Code
 
