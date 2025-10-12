@@ -1,35 +1,43 @@
 # Build Environment
 
-## Shell Scripts
+> **Note**: This page contains outdated information about Vagrant-based development. For current development setup, please see the [Development Guide](Development) and [Docker Environment](Docker) pages.
 
-1. Start vagrant - `vagrant up` on the project root dir
-2. Log in to vagrant   - `ssh vagrant@192.168.33.10` / vagrant
-3. `cd /vagrant/vagrant`
+## Modern Development Setup
 
-## UI Dependency Management
+ChurchCRM now uses a Docker-based development environment. For the latest setup instructions:
 
-See composer.json in the root dir.
+1. **[Development Guide](Development)** - Complete development setup
+2. **[Docker Environment](Docker)** - Container-based development
+3. **[Contributing Guide](Contributing)** - How to contribute to the project
 
-## Skins
+## Build Process
 
-See `vagrant/build-skin.sh`
+The current build process uses npm scripts:
 
-To add/update a new ui dependency:
+```bash
+# Install dependencies and build assets
+npm ci
+npm run deploy
 
-1. Update `composer.json
-2. Update `build-skin.sh` if needed
-3. ssh into vagrant box (vagrant/vagrant)
-4. Run `./vagrant/build-skin.sh`
-5. Review changes
-6. Commit changes
+# Individual build commands
+npm run composer-install  # PHP dependencies
+npm run orm-gen           # Generate ORM models
+```
 
-## SASS
+## Asset Pipeline
 
-See `vagrant/install-sass.sh` and `vagrant/build-sass.sh`
+### CSS/SASS
+- Source files in `src/skin/churchcrm.scss`
+- Compiled to `src/skin/churchcrm.min.css`
+- Uses SASS for preprocessing
 
-1. Update `src/skin/churchcrm.scss` as needed
-2. ssh into vagrant box (vagrant/vagrant)
-3. Run `install-sass.sh` once
-4. Run `build-sass.sh`
-5. Review changes
-6. Commit changes
+### JavaScript
+- Legacy JS in `src/skin/js/`
+- React components in `react/` (compiled with Webpack)
+- Third-party libraries copied from node_modules via Grunt
+
+### Localization
+- Translation files managed through POEditor
+- Build commands: `npm run locale:download`, `npm run locale:term-extract`
+
+For detailed build information, see the [Development Guide](Development).

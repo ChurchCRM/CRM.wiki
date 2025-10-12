@@ -10,9 +10,10 @@
 * **For Developers**
   * [Development Setup](Development)
   * [Docker Environment](Docker)
+  * [Testing Guide](Testing)
   * [Contributing Guide](Contributing)
   * [Code Style Guide](Code-Conventions---Style-Guide)
-  * [Testing](Automated-Testing)
+  * [Automated Testing](Automated-Testing)
   * [Code Reference](Code-Functional-Reference)
   * [Database Structure](Database-Structure)
 * **Features & Usage**

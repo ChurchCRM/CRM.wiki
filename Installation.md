@@ -15,14 +15,15 @@
 
 [![How to Install](http://img.youtube.com/vi/SMjZpo3aO5Q/0.jpg)](https://www.youtube.com/watch?v=SMjZpo3aO5Q)
 
-## ChurchCRM Requirements?
+## ChurchCRM Requirements
 
-ChurchCRM requires a PHP-compatible Web server (such as Apache) and can run a MySQL database server. We highly recommend Linux, but the choice is yours.
-As for PHP and MySQL, we do have the following requirements ([in addition to some platform/system-level prerequisites too](ChurchCRM-Application-Platform-Prerequisites)):
+ChurchCRM requires a PHP-compatible Web server (such as Apache) and a MySQL/MariaDB database server. We highly recommend Linux, but the choice is yours.
+
+**Current System Requirements:**
 
 ## PHP
 
- * PHP Version 8.1 or greater (*for ChurchCRM 5.x+*)
+ * **PHP Version 8.1 or greater** (*required for ChurchCRM 5.x+*)
  * Certain PHP modules (sometimes referred to as extensions) must be enabled:
    * php-bcmath
    * php-curl
@@ -37,16 +38,16 @@ As for PHP and MySQL, we do have the following requirements ([in addition to som
    * php-sodium
    * php-xml
    * php-zip
- * register_globals turned OFF (see below)
- * Phar extension must be enabled.
+ * register_globals turned OFF
+ * Phar extension must be enabled
 
-## MySQL Server
+## Database Server
 
-Version 5.5 or greater
+**MariaDB 5.5+ or MySQL 5.5+** (MariaDB recommended)
 
-## WebServer
+## Web Server
 
-We are tested on apache2 with the following settings:
+We are tested on Apache 2.4+ with the following settings:
 
 * `mod_rewrite` must be enabled
 

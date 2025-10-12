@@ -1,5 +1,33 @@
 # Install Self Hosted Linux
 
+> **⚠️ ARCHIVED**: This page contains outdated installation information. For current installation instructions, please use:
+> - **[Quick Start Guide](Quick-Start)** - Fast installation options
+> - **[Rocky Linux Installation](Self‐Hosted-on-RockyLinux)** - Current Linux guide  
+> - **[Installation Hub](Installation)** - All installation options
+
+---
+
+## Modern Installation Options
+
+### Automated Script (Ubuntu/Debian)
+```bash
+wget https://raw.githubusercontent.com/ChurchCRM/CRM/master/install/install.sh
+chmod +x install.sh
+sudo ./install.sh your_db_name your_db_user your_db_password
+```
+
+### Manual Installation
+For manual installation on modern Linux systems, follow the [Rocky Linux guide](Self‐Hosted-on-RockyLinux) which provides detailed, tested instructions for current ChurchCRM versions.
+
+### Requirements
+- **PHP 8.1+** (not PHP 7.x as mentioned below)
+- **MariaDB 5.5+** or MySQL 5.5+
+- **Apache 2.4+** with mod_rewrite
+
+---
+
+## Historical Content (Outdated)
+
 __Update__ April 3, 2018: A newer installation page is available at [Installing on CentOS 7](Installing-on-CentOS-7).
 
 This page needs a lot of love, and is currently a pastebin of possibly-working server config snippets.
