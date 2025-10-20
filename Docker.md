@@ -92,7 +92,7 @@ npm run test                 # Run Cypress tests
 1. **Make Code Changes**: Edit files in your local repository
 2. **Build Assets**: Run `npm run deploy` to rebuild CSS/JS
 3. **Test Changes**: Access http://localhost/ to see your changes
-4. **View Logs**: Use `npm run docker:dev:logs` to debug issues
+4. **View Logs**: Use `npm run docker:dev:logs` to debug issues, or access **Admin** → **System Logs** in the UI
 5. **Database Access**: Use adminer at http://localhost:8088/
 
 ## Configuration

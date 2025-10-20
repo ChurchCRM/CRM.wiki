@@ -43,3 +43,7 @@ if($_SESSION['bAdmin'])
   #This user has been assigned the Admin role
 }
 ```
+
+## Developer Security
+
+For developers contributing to ChurchCRM, see the [Developer Security Guide](Developer-Security) which covers security best practices including Content Security Policy (CSP) compliance.

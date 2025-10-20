@@ -17,6 +17,7 @@
   * [Automated Testing](Automated-Testing)
   * [Code Reference](Code-Functional-Reference)
   * [Database Structure](Database-Structure)
+  * [Developer Security](Developer-Security)
 * **Features & Usage**
   * [Features Overview](Features)
   * [User Documentation](User-Docs)

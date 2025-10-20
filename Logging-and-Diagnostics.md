@@ -41,6 +41,25 @@ Thankfully, ChurchCRM has a number of logs we can use to help which are in the `
 2. `yyyy-mm-dd-app.log` - application log: with internal events and basic debugging information (this is the log we usually need to see).
 3. `yyyy-mm-dd-orm.log` - ORM logs: not usually stuff we would ask for, but if we do, we will ask for the "ORM logs".
 
+#### 3.1.1 Viewing Logs Via Admin UI
+
+System administrators can view, filter, and manage logs directly from the ChurchCRM admin interface:
+
+1. Log in to ChurchCRM as an administrator
+2. Go to **Admin** → **System Logs**
+3. In the **Log Settings** section, you can adjust the log level (DEBUG, INFO, NOTICE, WARNING, ERROR, CRITICAL, ALERT, EMERGENCY)
+4. In the **System Logs** section, you can:
+   - **View** any log file by clicking the eye icon - this opens a modal where you can filter by log level and view specific entries
+   - **Delete** individual log files by clicking the trash icon
+   - **Delete All Logs** using the red button (if logs are present)
+   - **Adjust the log level** to control the verbosity of future log entries
+
+**Note:** Lower numbers log more details (DEBUG = 100), while higher numbers only log severe issues (EMERGENCY = 600). Changes to the log level apply to new log entries immediately.
+
+#### 3.1.2 Accessing Logs Directly From the File System
+
+You can also access logs directly from the file system if you have SSH access or file manager access to your server. If you deployed ChurchCRM at `/var/www/vhosts/churchcrm`, the logs are stored at `/var/www/vhosts/churchcrm/logs`. You can download them using SFTP, SCP, or a file manager provided by your hosting provider.
+
 ### 3.2 Apache Logs
 
 Apache logs its own messages and developers will sometimes ask for the **Apache error log**. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.

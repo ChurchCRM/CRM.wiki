@@ -28,7 +28,7 @@ Please see our [[documentation on setting up permissions correctly|File-System-P
 
 ## Check cPanel Logs for Errors
 
-cPanel Should have a section to review your hosting Errors. 
+cPanel should have a section to review your hosting errors. You can also check ChurchCRM logs by navigating to **Admin** → **System Logs** to view application, authentication, and ORM logs. See [Logging and Diagnostics](Logging-and-Diagnostics.md) for more details. 
 
 ## Check VM PHP Errors for issues
 
