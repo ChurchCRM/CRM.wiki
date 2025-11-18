@@ -62,11 +62,29 @@ You can also access logs directly from the file system if you have SSH access or
 
 ### 3.2 Apache Logs
 
-Apache logs its own messages and developers will sometimes ask for the **Apache error log**. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.
+Apache logs its own messages and developers will sometimes ask for the **Apache error log**. Where this log is entirely dependent on the way Apache is configured.
 
-Docker will have its own logging setup. See [Docker Development Environment](Docker) for details.
+**Self-Hosted / VPS (SSH):**
+Generally speaking, if you are self-hosting or running on a virtual machine, look under `/var/log/`:
+```bash
+# Apache error log (common locations)
+tail -100 /var/log/apache2/error_log     # Debian/Ubuntu
+tail -100 /var/log/httpd/error_log       # CentOS/RHEL
+# Search for errors
+grep ERROR /var/log/apache2/error_log
+```
 
-Shared hosting providers sometimes hide Apache error logs and you may need to raise a support case with your provider to get a copy of it Sometimes the Apache error log might be buried in cPanel or your hosting provider's management portal, so have a look around first.
+**Shared Hosting (cPanel):**
+Shared hosting providers sometimes hide Apache error logs:
+1. Log in to **cPanel**
+2. Look for **Error Log** (usually in Main section, or search for "Error Log")
+3. Download or view the current error log
+4. If you can't find it, contact your hosting provider's support
+
+**Docker:**
+See [Docker Development Environment](Docker) for details on viewing container logs.
+
+**Tip:** When reporting an issue, if your ChurchCRM logs don't show the problem, an Apache error log is often very helpful for diagnosis.
 
 ## 4. Sharing Logs With Developers
 
