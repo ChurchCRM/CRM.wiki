@@ -23,36 +23,53 @@ For specific scenarios beyond the main guide:
 
 ## For Developers
 
-### 🐳 Docker Development (Recommended)
+### 🚀 GitHub Codespaces (Easiest & Recommended!)
 
-**Prerequisites:**
-- [Git](https://git-scm.com/)
-- [Node.js 20+](https://nodejs.org/)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+**Zero setup required** - Everything installs automatically in your browser!
 
-**Setup (5 minutes):**
+1. Go to [ChurchCRM Repository](https://github.com/ChurchCRM/CRM)
+2. Click **Code** → **Codespaces** → **Create codespace on master**
+3. Wait 2-3 minutes for automatic setup
+4. **Code is immediately ready** - you can start editing
+5. Run: `npm run docker:dev:start` to start the application
+6. Access at http://localhost/ (admin/changeme)
+
+**What's automatically installed:**
+- PHP 8.2+, Node.js 22, Docker, Git LFS
+- All npm and Composer dependencies
+- Frontend already built
+- VS Code extensions configured
+
+For details, see [Development Guide](Development).
+
+### 💻 VS Code Dev Containers (Local)
+
+If you prefer to develop locally:
+
+1. Install [VS Code](https://code.visualstudio.com/)
+2. Install **"Dev Containers"** extension
+3. Clone and open: `git clone https://github.com/ChurchCRM/CRM.git && cd CRM`
+4. Click **"Reopen in Container"** when prompted
+5. Wait for automatic setup (~2 minutes)
+6. Run: `npm run docker:dev:start`
+
+Same automated setup as Codespaces!
+
+### 🐳 Manual Docker Setup (Alternative)
+
+If you prefer manual setup instead of Codespaces or Dev Containers:
+
+1. **Install requirements**: Git, PHP 8.2+, Node.js 22+, Docker
+2. Clone and setup:
 ```bash
-# 1. Clone repository
 git clone https://github.com/ChurchCRM/CRM.git
 cd CRM
-
-# 2. Install dependencies
-npm ci
-npm run deploy
-
-# 3. Start development environment
-docker compose -f "docker/docker-compose.test-php8-apache.yaml" up -d --build
-
-# 4. Access ChurchCRM
-open http://localhost/
-# Login: admin / changeme
+npm ci && npm run build:frontend
+docker compose -f "docker/docker-compose.test-php8-apache.yaml" up -d
 ```
+3. Access at http://localhost/ (admin/changeme)
 
-**Development Tools:**
-- **Application**: http://localhost/
-- **Database Admin**: http://localhost:8088/ (adminer)
-- **Email Testing**: http://localhost:8025/
-- **View Logs**: `npm run docker-dev-logs`
+For comprehensive setup details, see [Development Guide](Development).
 
 ### 🔧 Alternative Development Setup
 
@@ -64,31 +81,13 @@ If you prefer not to use Docker:
 4. **Configure Database**: Create database and run setup wizard
 5. **Access**: http://localhost/churchcrm/
 
-## After Installation
+## Next Steps
 
-### Initial Setup
-1. **Access ChurchCRM** at your domain/IP
-2. **Login** with default credentials: `admin` / `changeme`
-3. **Change Password** (you'll be prompted)
-4. **Configure Church Info** in System Settings
-5. **Set up Email** for notifications (optional)
-
-### Next Steps
-- [First Run Configuration Items](First-Run-Configuration-Items)
-- [Features Overview](Features)
-- [User Documentation](User-Docs)
-
-## Need Help?
-
-### Common Issues
-- [FAQs](FAQs) - Frequently asked questions
-- [Troubleshooting](Troubleshooting) - Common problems and solutions
-- [500 Error](500-Error) - Server error fixes
-
-### Getting Support
-- [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) - Bug reports
-- [Matrix Chat](https://gitter.im/ChurchCRM/CRM) - Community support
-- [Contributing](Contributing) - How to help improve ChurchCRM
+After installation or development setup, see [Development Guide](Development) for comprehensive information about:
+- Initial setup and configuration
+- Running the application
+- Debugging and troubleshooting
+- Getting developer support
 
 ## System Requirements Summary
 

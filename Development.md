@@ -4,45 +4,125 @@ Welcome to ChurchCRM development! This guide will help you set up a complete dev
 
 [![Development QuickStart Video](http://img.youtube.com/vi/vULjGvIb_uA/0.jpg)](https://www.youtube.com/watch?v=vULjGvIb_uA)
 
-## Quick Start
+## Quick Start - GitHub Codespaces (Easiest!)
 
-### Prerequisites
+**GitHub Codespaces** is the recommended way to develop ChurchCRM. Everything is automatically set up for you:
 
-1. **Install Git**: Follow the [Git installation guide](https://github.com/git-guides/install-git)
-   - Alternative: Use [GitHub Desktop](https://desktop.github.com/) for a graphical interface
+### Using GitHub Codespaces
+1. Go to [ChurchCRM GitHub Repository](https://github.com/ChurchCRM/CRM)
+2. Click **"Code"** → **"Codespaces"** → **"Create codespace on master"**
+3. Wait 2-3 minutes for automatic setup
+4. **Code is ready immediately!** You can edit files and run builds
+5. When ready to test the application: Run `npm run docker:dev:start`
+6. Access the app at http://localhost (login: admin/changeme)
 
-2. **Install Node.js 20+**: Download from [nodejs.org](https://nodejs.org/en/download/)
+**What's automatically installed:**
+- ✅ PHP 8.2+
+- ✅ Node.js 22 with all dependencies
+- ✅ Git & Git LFS
+- ✅ Docker support
+- ✅ VS Code extensions (PHP IntelliSense, Copilot, Xdebug, etc.)
+- ✅ Frontend & backend dependencies already built
 
-3. **Install Docker**: Download from the official website:
+**Your devcontainer includes:**
+- All required PHP extensions (bcmath, curl, gd, gettext, intl, json, mbstring, mysqli, opcache, soap, sodium, xml, zip)
+- Pre-configured VS Code settings and extensions
+- Docker port forwarding (80, 3306, 8025, 8088)
+- Automatic initialization script
+
+For detailed devcontainer information, see [Development Container Setup](https://github.com/ChurchCRM/CRM/blob/master/.devcontainer/README.md).
+
+## Alternative: VS Code Dev Containers (Local)
+
+If you prefer to develop locally with VS Code:
+
+1. **Install VS Code** from [code.visualstudio.com](https://code.visualstudio.com/)
+2. **Install "Dev Containers" extension** in VS Code (search in Extensions)
+3. Clone the repository: `git clone https://github.com/ChurchCRM/CRM.git`
+4. Open the folder in VS Code
+5. Click the **"Reopen in Container"** button that appears
+6. Wait for setup to complete (~2-3 minutes)
+7. Run `npm run docker:dev:start` when ready to test
+
+Same automatic setup as Codespaces - everything is pre-configured!
+
+## Manual Development Setup (Not Recommended)
+
+If you need to develop outside containers, follow these steps:
+
+### Prerequisites (Manual Setup Only)
+
+1. **Git**: [Installation guide](https://github.com/git-guides/install-git)
+2. **PHP 8.2+**: See [System Requirements](ChurchCRM-Application-Platform-Prerequisites#php-82-or-higher)
+3. **Node.js 22+**: [nodejs.org](https://nodejs.org/en/download/)
+4. **Composer**: [getcomposer.org](https://getcomposer.org/download/)
+5. **Docker** (optional, needed for testing):
    - [Docker for Windows](https://docs.docker.com/desktop/install/windows/)
    - [Docker for macOS](https://docs.docker.com/desktop/install/mac/)
    - [Docker for Linux](https://docs.docker.com/desktop/install/linux/)
 
-### Development Setup
+### Manual Setup Steps
 
 ```bash
-# 1. Clone the repository
+# 1. Clone repository
 git clone https://github.com/ChurchCRM/CRM.git
 cd CRM
 
-# 2. Install dependencies  
+# 2. Install npm dependencies
 npm ci
-npm run deploy
 
-# 3. Start Docker development environment
-docker compose -f "docker/docker-compose.test-php8-apache.yaml" up -d --build
+# 3. Install PHP dependencies
+cd src
+composer install
+cd ..
 
-# 4. Access the application
-# Open http://localhost/ in your browser
-# Login: admin / changeme
+# 4. Build frontend assets
+npm run build:frontend
+
+# 5. When ready to test, start Docker
+npm run docker:dev:start
+
+# 6. Access application at http://localhost/
 ```
 
+**⚠️ Note:** Manual setup is more complex. **Codespaces/Dev Containers handle all of this automatically** and are strongly recommended.
+
 ## Development Workflow
+
+### With Codespaces / Dev Containers (Recommended)
+
+**Everything is automatically ready after setup!**
+
+```bash
+# 1. Immediately available (no Docker needed for builds):
+npm run build              # Full build (PHP + frontend)
+npm run build:frontend     # Rebuild JS/CSS only
+npm run build:php          # Update PHP dependencies
+
+# 2. When ready to test the application:
+npm run docker:dev:start   # Start MariaDB, Apache, MailHog
+npm run docker:dev:stop    # Stop services
+npm run docker:dev:logs    # View service logs
+
+# 3. Application is then available at:
+# - Main app: http://localhost/
+# - Email testing: http://localhost:8025/
+# - Database admin: http://localhost:8088/
+# - Login: admin / changeme
+```
+
+### Typical Development Cycle
+
+1. **Code Changes**: Edit files in VS Code
+2. **Frontend Changes**: Run `npm run build:frontend` (rebuilds CSS/JS)
+3. **Refresh Browser**: See changes immediately
+4. **Database Access**: Use Adminer at http://localhost:8088/
+5. **Email Testing**: Check MailHog at http://localhost:8025/
 
 ### Making Changes
 
 1. **Code Changes**: Edit files in your local repository
-2. **Build Assets**: Run `npm run deploy` to rebuild CSS/JS assets
+2. **Build Assets**: Run `npm run build:frontend` to rebuild CSS/JS assets
 3. **View Changes**: Refresh http://localhost/ to see your changes
 4. **Database Access**: Use http://localhost:8088/ (adminer) for database management
 
@@ -70,6 +150,43 @@ npm run locale:audit       # Check translation completeness
 npm run locale:download    # Download latest translations
 npm run locale:term-extract # Extract terms for translation
 ```
+
+## After Development Setup
+
+Once your development environment is running, you'll need to complete initial setup:
+
+### Default Credentials
+- **Username**: `admin`
+- **Password**: `changeme`
+
+> **Important**: Change this password immediately after first login for security.
+
+### First-Time Setup
+
+1. **Access ChurchCRM**
+   - If using Codespaces: Open the forwarded port link (port 80)
+   - If using Dev Containers: Visit `http://localhost/`
+
+2. **Login** with `admin` / `changeme`
+
+3. **Change Password**
+   - You'll be prompted to change your password on first login
+   - Set a strong password for your development account
+
+4. **Configure Church Information** (Optional for development)
+   - Go to System Settings to configure your church details
+   - This helps personalize the interface but is optional for development work
+
+5. **Test Email Integration** (Optional)
+   - MailHog is running on port 8025 for testing email functionality
+   - Outgoing emails are captured and can be viewed at `http://localhost:8025`
+
+### Next Development Steps
+
+- Read [First-Run Configuration Items](First-Run-Configuration-Items) for production setup
+- Review [Features Overview](Features) to understand ChurchCRM capabilities
+- Check [Database Structure](Database-Structure) to understand the data model
+- Explore [Code Functional Reference](Code-Functional-Reference) for API information
 
 ## Technology Stack
 
@@ -138,6 +255,44 @@ Follow **AdminLTE** design principles:
 - Use consistent indentation and naming conventions
 - Add comments for complex logic
 - Update documentation for user-facing changes
+
+## Debugging & Getting Support
+
+### Troubleshooting Development Issues
+
+#### Container or Setup Problems
+- **Container won't start**: Check `npm run docker:dev:logs` for error messages
+- **Port conflicts**: Ensure ports 80, 3306, 8025, 8088 are available
+- **Git LFS errors**: Run `git lfs install && git lfs pull` to download large files
+- **npm/Composer errors**: Delete `node_modules/` and `vendor/` folders, then run `npm ci && composer install`
+
+#### Application Errors
+- **White page or 500 errors**: Check `src/logs/error.log` for PHP errors
+- **Database connection issues**: Verify credentials, check `npm run docker:dev:logs` for database errors
+- **Email not sending**: MailHog captures emails at `http://localhost:8025/`
+- **Assets not loading**: Run `npm run build:frontend` to rebuild frontend assets
+
+#### Debugging Tools
+- **Database**: Access via Adminer at `http://localhost:8088/` (MySQL/MariaDB)
+- **PHP Logs**: Located in `src/logs/` - check `error.log` and `access.log`
+- **Container Logs**: `npm run docker:dev:logs` shows all container output
+- **Xdebug**: Pre-configured in dev container for step debugging via VS Code
+
+### Getting Help
+
+#### Developer Resources
+- **[FAQs](FAQs)** - Frequently asked questions about ChurchCRM
+- **[Troubleshooting Guide](Troubleshooting)** - Common problems and solutions
+- **[500 Error Solutions](500-Error)** - Server error troubleshooting
+
+#### Community Support
+- **[Matrix Chat](https://gitter.im/ChurchCRM/CRM)** - Real-time developer discussions and questions
+- **[GitHub Issues](https://github.com/ChurchCRM/CRM/issues)** - Report bugs, request features, or ask technical questions
+- **[GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** - General questions and community support
+
+#### Contributing & Improving ChurchCRM
+- **[Contributing Guide](Contributing)** - How to contribute code and documentation
+- **[Issue Labels](https://github.com/ChurchCRM/CRM/labels)** - Find `help wanted` or `good first issue` to start contributing
 
 ## Advanced Development
 
