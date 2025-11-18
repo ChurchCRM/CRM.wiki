@@ -1,21 +1,34 @@
-# Testing Guide
+# Cypress Testing Guide
 
-ChurchCRM uses [Cypress](https://cypress.io) for comprehensive end-to-end testing of both UI components and APIs. **All new code and PRs are required to include appropriate test cases** to ensure code quality and prevent regressions.
+**ChurchCRM uses [Cypress.io](https://cypress.io)** for comprehensive end-to-end testing of both UI components and APIs.
+
+**🚨 Important:** All new code and pull requests **must include appropriate test cases** to ensure code quality and prevent regressions.
+
+**Related:** See [Automated Testing Overview](Automated-Testing) for testing philosophy and strategy.
+
+## Why Cypress?
+
+- ✅ **Fast & Reliable**: Real browser testing with excellent debugging
+- ✅ **Easy to Write**: Clear, JavaScript-based test syntax
+- ✅ **Great Developer Experience**: Interactive mode for test development
+- ✅ **Complete Coverage**: UI, API, authentication, and integration tests
+- ✅ **CI/CD Ready**: Automatic test runs on PRs and commits
 
 ## Overview
 
-The testing framework covers:
+The Cypress testing framework covers:
 - **UI Testing**: End-to-end user interface tests
 - **API Testing**: RESTful API endpoint validation  
 - **Authentication Testing**: Login flows and permission validation
 - **Integration Testing**: Cross-component functionality
 - **Data Validation**: CRUD operations and data integrity
 
-## Getting Started
+## Quick Start
 
 ### Prerequisites
 - [Docker development environment](Docker) set up and running
 - ChurchCRM application accessible at `http://localhost/`
+- Node.js 20+ installed
 
 ### Running Tests
 
@@ -23,15 +36,61 @@ The testing framework covers:
 # Start testing environment
 npm run docker:test:start
 
-# Run all Cypress tests
+# Run all Cypress tests (headless)
 npm run test
 
-# Run tests interactively (development)
+# Run tests interactively (for development & debugging)
 npx cypress open --config-file docker/cypress.config.ts
 
-# Stop testing environment
+# Stop testing environment when done
 npm run docker:test:stop
 ```
+
+### Interactive Mode (Recommended for Development)
+
+```bash
+# Opens Cypress GUI for interactive test development
+npx cypress open --config-file docker/cypress.config.ts
+
+# In the GUI:
+# 1. Select E2E Testing
+# 2. Choose your browser (Chrome recommended)
+# 3. Click a test file to run it interactively
+# 4. See real-time test execution with time-travel debugging
+```
+
+### Debugging Tests
+
+**When a test fails, use these tools:**
+
+```javascript
+// Pause execution to inspect state
+cy.pause();
+
+// Take a screenshot for visual debugging
+cy.screenshot('my-test-screenshot');
+
+// Log values to browser console
+cy.log('User ID: ' + userId);
+
+// Inspect element in the DOM
+cy.get('#myElement').debug();
+
+// Get the current value of an element
+cy.get('input[name="email"]').invoke('val').then(val => {
+    cy.log('Email value: ' + val);
+});
+```
+
+**Troubleshooting common test failures:**
+
+| Issue | Solution |
+|-------|----------|
+| **Test times out** | Use `cy.contains()` for waits instead of `cy.wait()` |
+| **Element not found** | Use `cy.debug()` to inspect DOM; check element selectors |
+| **401 Unauthorized** | Verify API keys in `cypress.config.ts`; check auth setup |
+| **Flaky tests** | Add explicit waits; avoid hardcoded delays; use unique test data |
+| **Database errors** | Run `npm run docker:test:start` to reset DB; check test data cleanup |
 
 ## Test Structure
 
@@ -327,11 +386,32 @@ describe("Data Cleanup", () => {
 });
 ```
 
-## Test Requirements for PRs
+## Test Requirements for Pull Requests
+
+### ✅ PR Testing Checklist
+
+**Your PR will NOT be merged unless:**
+
+- ✅ **All tests pass** - Run `npm run test` before submitting
+- ✅ **New tests included** - For any new features or bug fixes
+- ✅ **Existing tests updated** - If you changed existing functionality
+- ✅ **Tests are descriptive** - Clear names explaining what is being tested
+- ✅ **Test data is cleaned up** - No leftover test data in database
+- ✅ **No hardcoded waits** - Use `cy.contains()` or explicit waits instead
+- ✅ **Tests are independent** - Can run in any order
+
+### Why Tests Matter
+
+Tests provide:
+- 🛡️ **Protection against regressions** - Prevents old bugs from reappearing
+- 📝 **Documentation** - Tests show how features are supposed to work
+- 🚀 **Confidence** - Team can deploy with confidence
+- ⚡ **Faster reviews** - Clear tests make code review easier
+- 💰 **Saves time** - Catches bugs before production
 
 ### New Feature Requirements
 
-Every new feature **must** include:
+Every new feature **must** include tests for:
 
 1. **UI Tests**: Cover all user interactions and edge cases
 2. **API Tests**: Validate all endpoints and data operations  
@@ -512,19 +592,40 @@ Tests run automatically on:
 ### Common Issues
 
 **Tests failing locally but passing in CI:**
-- Ensure Docker environment is properly set up
+- Ensure Docker environment is properly set up: `npm run docker:test:start`
 - Check that local database has correct test data
-- Verify environment variables are configured
+- Verify environment variables are configured correctly
+- Try running: `npm run docker:test:stop` then `npm run docker:test:start` to reset
 
 **Flaky tests (intermittent failures):**
-- Add explicit waits for dynamic content
-- Use `cy.contains()` instead of hardcoded delays
-- Ensure test data is properly isolated
+- Add explicit waits for dynamic content instead of hardcoded `cy.wait()`
+- Use `cy.contains()` or `cy.get().should()` for element waits
+- Ensure test data is properly isolated between tests
+- Avoid timing-dependent assertions
 
-**API tests returning 401 errors:**
+**API tests returning 401 Unauthorized:**
 - Verify API keys are configured in `cypress.config.ts`
 - Check that authentication endpoints are accessible
 - Ensure test user accounts exist in test database
+- Try resetting Docker: `npm run docker:test:stop && npm run docker:test:start`
+
+**"Element not found" or "Timed out" errors:**
+- Use `cy.debug()` to inspect the DOM
+- Verify element selectors are correct
+- Check for dynamic content that needs explicit waits
+- Use `cy.contains('text')` instead of complex selectors
+
+**File upload tests failing:**
+- Verify test fixtures exist in `cypress/fixtures/`
+- Check file permissions on fixture files
+- Use `cy.selectFile()` instead of deprecated `attachFile()`
+
+**Debugging strategy:**
+1. Run test in interactive mode: `npx cypress open --config-file docker/cypress.config.ts`
+2. Pause at failure point: `cy.pause()`
+3. Check browser console and command log
+4. Take screenshot: `cy.screenshot()`
+5. Verify element is in DOM using Chrome DevTools
 
 ### Debug Commands
 
