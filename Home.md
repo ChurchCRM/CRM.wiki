@@ -16,17 +16,24 @@ ChurchCRM adds the following features to the previous generations of the project
 
 ## Getting Started
 
-### 🚀 Installation (Quickest Start)
-**👉 [Official Installation Guide](https://churchcrm.io/install.html)** - Step-by-step instructions on the main website
+### 🚀 New Installation
+**👉 [Official Installation Guide](https://churchcrm.io/install.html)** - Step-by-step instructions (recommended starting point)
 
-### 📖 Documentation
-- **[Installation Options](Installation)** - All installation methods explained
-- **[System Requirements](ChurchCRM-Application-Platform-Prerequisites)** - What you need
+After installation:
+1. **[First Run Setup](First-Run-Configuration-Items)** - Configure your church details
+2. **[Features Overview](Features)** - Learn what ChurchCRM can do
+3. **[User Documentation](User-Docs)** - Detailed guides for each feature
+
+### 📖 Need Help?
+- **[System Requirements](ChurchCRM-Application-Platform-Prerequisites)** - Before you install
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[FAQs](FAQs)** - Frequently asked questions
+- **[Upgrade Guide](Upgrade)** - Update to the latest version
 
 ### 💻 For Developers
-- **[Development Setup](Development)** - Set up development environment
-- **[Docker Environment](Docker)** - Container-based development
+- **[Development Setup](Development)** - Set up development environment (GitHub Codespaces or Docker)
 - **[Contributing Guide](Contributing)** - How to contribute to the project
+- **[Docker Environment](Docker)** - Local testing and development
 
 ## System Requirements
 
@@ -38,16 +45,24 @@ All system requirements are also included in the [Official Installation Guide](h
 
   * [See contributors](https://github.com/ChurchCRM/CRM/graphs/contributors)
 
-## Getting started
+## After You Install
 
-The application is based on the concepts of people who are members of families and are also members of common interest groups. After you have installed the ChurchCRM application and can login, you are ready to configure the application. The first thing to do is enter your church name, address, phone and email address into the Report Settings. ChurchCRM will display “My Church” in large, bold letters at the top of each page. During the configuration stage, give some consideration to how you will use ChurchCRM:
+The application is built around **people, families, and groups**. After you successfully install and log in:
 
-* What are the groups that you will use?
-* What properties do you need to record for people, families and groups?
-* Do you need to use custom fields?
-* Who needs access to the administration features?
-* Who should be given access to the Financial records?
-* Who can add or change records?
+### Initial Configuration
+1. Enter your **Church Details**: Church name, address, phone, and email (Report Settings)
+   - ChurchCRM displays "My Church" at the top of each page
+2. Plan your setup:
+   - Which **groups** will you use?
+   - What **custom fields** do you need?
+   - Who needs **access** to different features?
+   - Who manages **finances**?
+
+### Getting Comfortable
+- Explore the **[Features Overview](Features)** to learn what's available
+- Read **[User Documentation](User-Docs)** for specific feature guides
+- Start with your **people and families** data
+- Configure **groups** for your organization structure
 
 ## Other Open Source code used in this project:
 
