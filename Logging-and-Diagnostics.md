@@ -18,7 +18,7 @@ Please let us know the following about your ChurchCRM setup:
 In all setups as much of the following information as possible:
 
 * Operating system:
-  * **Windows** - XAMPP/MAMP/etc
+  * **Windows** - Docker Desktop
   * **Linux** - distribution/version/etc
   * **MacOS** - version/MAMP/Homebrew
 * Webserver:
@@ -64,7 +64,7 @@ You can also access logs directly from the file system if you have SSH access or
 
 Apache logs its own messages and developers will sometimes ask for the **Apache error log**. Where this log is entirely dependent on the way Apache is configured. Generally speaking, if you are self-hosting or running on a virtual machine, it will be somewhere under `/var/log/...`.
 
-XAMPP/MAMP will have their own logging setup too, so please review the setup for your hosting to find this log.
+Docker will have its own logging setup. See [Docker Development Environment](Docker) for details.
 
 Shared hosting providers sometimes hide Apache error logs and you may need to raise a support case with your provider to get a copy of it Sometimes the Apache error log might be buried in cPanel or your hosting provider's management portal, so have a look around first.
 

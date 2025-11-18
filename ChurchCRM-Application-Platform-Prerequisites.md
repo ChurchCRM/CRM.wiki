@@ -29,7 +29,7 @@ ChurchCRM requires **PHP 8.2 or higher** as the absolute minimum. This requireme
 **Installation:**
 - **Shared Hosting (cPanel):** Select PHP 8.2 or higher from your hosting control panel
 - **Self-Hosted Linux:** Follow the steps at [Install Self Hosted Linux](Install---Self-Hosted-Linux) or [Self-Hosted on RockyLinux](Self‐Hosted-on-RockyLinux)
-- **Local Development:** Install via [XAMPP](Installing-xampp-for-ChurchCRM), [WAMP](WAMP), or [MAMP Pro](MAMP-Pro)
+- **Local Development:** Use [Docker Development Environment](Docker) or [GitHub Codespaces](Development)
 
 **Tested Versions:**
 The application is tested and verified to work with the following PHP versions:
