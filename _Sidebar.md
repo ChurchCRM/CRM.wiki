@@ -36,7 +36,7 @@
 * [File Permissions](File-System-Permissions)
 * [Troubleshooting](Troubleshooting)
 * [Logging & Diagnostics](Logging-and-Diagnostics)
-* [SSL/Security](SSL)
+* [SSL/HTTPS Security](SSL)
 * [Localization](Localization)
 
 ## 👨‍💻 For Developers
