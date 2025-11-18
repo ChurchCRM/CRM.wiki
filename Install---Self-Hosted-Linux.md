@@ -1,7 +1,7 @@
 # Install Self Hosted Linux
 
 > **⚠️ ARCHIVED**: This page contains outdated installation information. For current installation instructions, please use:
-> - **[Quick Start Guide](Quick-Start)** - Fast installation options
+> - **[Development Guide](Development)** - Development setup for contributors
 > - **[Rocky Linux Installation](Self‐Hosted-on-RockyLinux)** - Current Linux guide  
 > - **[Installation Hub](Installation)** - All installation options
 
