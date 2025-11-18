@@ -20,32 +20,30 @@ Validation occurs in the [`getApplicationPrerequisites()` function](https://gith
 
 ## Detailed Prerequisites
 
-### PHP 8.2+
-
-#### Synopsis
-
-ChurchCRM makes use of many features added with PHP 8.2. Lower versions will not work.
-
-#### Symptoms of failure## Detailed Prerequisites
-
 ### PHP 8.2 or Higher
 
 **Status:** REQUIRED
 
-ChurchCRM makes use of many features added with PHP 8.2. Lower versions will not work.
+ChurchCRM requires **PHP 8.2 or higher** as the absolute minimum. This requirement is enforced in the application and verified at every page load.
 
-**Symptoms of failure:**
-* Errors and warnings about missing functions (especially `random_bytes()`)
-* Setup process displays a message indicating installation below PHP 8.2 is not possible and will halt
+**Installation:**
+- **Shared Hosting (cPanel):** Select PHP 8.2 or higher from your hosting control panel
+- **Self-Hosted Linux:** Follow the steps at [Install Self Hosted Linux](Install---Self-Hosted-Linux) or [Self-Hosted on RockyLinux](Self‐Hosted-on-RockyLinux)
+- **Local Development:** Install via [XAMPP](Installing-xampp-for-ChurchCRM), [WAMP](WAMP), or [MAMP Pro](MAMP-Pro)
 
-**Resolution:**
-* **Shared Hosting (cPanel):** Ensure PHP 8.2 or higher is selected for your site
-* **Self-Hosted Linux:** Follow the steps at [Install Self Hosted Linux](Install---Self-Hosted-Linux) or [Self-Hosted on RockyLinux](Self‐Hosted-on-RockyLinux)
-* **Local Development:** Install via [XAMPP](Installing-xampp-for-ChurchCRM), [WAMP](WAMP), or [MAMP Pro](MAMP-Pro)
+**Tested Versions:**
+The application is tested and verified to work with the following PHP versions:
+- PHP 8.2 (minimum supported)
+- PHP 8.3
+- PHP 8.4 (latest)
+
+For a complete list of tested versions and configurations, see the [GitHub Actions CI workflow](https://github.com/ChurchCRM/CRM/blob/master/.github/workflows/build-test-package.yml).
 
 ### Required PHP Extensions
 
-The following PHP extensions must be installed and enabled:
+The following PHP extensions must be installed and enabled. These are validated during setup and at every page load via the [`getApplicationPrerequisites()` function](https://github.com/ChurchCRM/CRM/blob/master/src/ChurchCRM/Service/AppIntegrityService.php#L213).
+
+**Core Database & String Handling:**
 
 #### bcmath
 **Purpose:** Arbitrary precision arithmetic  
@@ -54,18 +52,6 @@ The following PHP extensions must be installed and enabled:
 #### curl
 **Purpose:** HTTP requests and external API communication  
 **Installation:** `php-curl` package
-
-#### gd
-**Purpose:** Image manipulation (profile pictures, charts)  
-**Installation:** `php-gd` package
-
-#### gettext
-**Purpose:** Localization and translation support  
-**Installation:** `php-gettext` package
-
-#### intl
-**Purpose:** Internationalization and Unicode support  
-**Installation:** `php-intl` package
 
 #### json
 **Purpose:** JSON encoding/decoding (API responses)  
@@ -79,9 +65,36 @@ The following PHP extensions must be installed and enabled:
 **Purpose:** MySQL/MariaDB database access  
 **Installation:** `php-mysql` or `php-mysqli` package
 
-#### opcache
-**Purpose:** PHP bytecode caching for performance  
-**Installation:** `php-opcache` package (recommended for production)
+#### xml
+**Purpose:** XML parsing and processing  
+**Installation:** `php-xml` package
+
+**Image & Content Processing:**
+
+#### gd
+**Purpose:** Image manipulation (profile pictures, charts)  
+**Installation:** `php-gd` package  
+**Additional Requirements:** Requires FreeType library for text rendering
+
+#### exif
+**Purpose:** Read EXIF data from uploaded images  
+**Installation:** `php-exif` or usually included with `php-gd`
+
+#### finfo / fileinfo
+**Purpose:** Detect file types and MIME types  
+**Installation:** Usually bundled with PHP
+
+**Internationalization & Localization:**
+
+#### gettext
+**Purpose:** Localization and translation support  
+**Installation:** `php-gettext` package
+
+#### intl
+**Purpose:** Internationalization and Unicode support  
+**Installation:** `php-intl` package
+
+**Archive & Data Handling:**
 
 #### phar
 **Purpose:** PHP Archive support (installation/updates)  
@@ -91,17 +104,30 @@ The following PHP extensions must be installed and enabled:
 **Purpose:** SOAP web services support  
 **Installation:** `php-soap` package
 
+#### zip
+**Purpose:** ZIP file handling (imports/exports, backups)  
+**Installation:** `php-zip` package
+
+**Character Encoding & Cryptography:**
+
+#### iconv
+**Purpose:** Character set conversion for text handling  
+**Installation:** Usually bundled with PHP
+
+#### session
+**Purpose:** PHP session support  
+**Installation:** Usually bundled with PHP
+
 #### sodium
 **Purpose:** Modern cryptography (password hashing, encryption)  
 **Installation:** `php-sodium` package
 
-#### xml
-**Purpose:** XML parsing and processing  
-**Installation:** `php-xml` package
+**Regular Expression Support:**
 
-#### zip
-**Purpose:** ZIP file handling (imports/exports, backups)  
-**Installation:** `php-zip` package
+#### pcre (PCRE)
+**Purpose:** Regular expression support with Unicode (UTF-8)  
+**Installation:** Usually bundled with PHP  
+**Requirement:** Must support UTF-8 character matching (`preg_match` with /u flag)
 
 ### Web Server
 
@@ -123,20 +149,31 @@ ChurchCRM currently requires Apache's `mod_rewrite` module for URL routing. Whil
 
 ### File System Permissions
 
-#### Config file is writable
-The `src/Include/Config.php` file must be writable during setup
+These write permissions are validated during setup and at every page load via the [`getFilesystemPrerequisites()` function](https://github.com/ChurchCRM/CRM/blob/master/src/ChurchCRM/Service/AppIntegrityService.php#L248).
 
-#### Images directory is writable
-The `Images/` directory must be writable for:
-- Profile picture uploads
-- Report generation
-- Image cache storage
+#### Include/Config Directory
+**Path:** `Include/` directory (contains `Config.php`)  
+**Permission Required:** Writable  
+**Purpose:** Store application configuration during setup  
+**Typical Permission:** 755 or 775  
+**User:** Must be writable by PHP process owner (www-data, apache, or similar)
 
-#### Temporary directory is writable
-PHP must be able to write temporary files for:
-- File uploads
-- Session storage
-- Cache operations
+#### Images Directory
+**Path:** `Images/` directory  
+**Permission Required:** Writable (recursively)  
+**Purpose:** Store user uploads and generated images  
+**Typical Permission:** 755 or 775  
+**User:** Must be writable by PHP process owner  
+**Subdirectories That Must Be Writable:**
+- `Images/Family/` - Family profile pictures and documents
+- `Images/Person/` - Person profile pictures and photos
+
+#### Temporary Directory
+**Path:** System temporary directory (usually `/tmp` on Linux)  
+**Permission Required:** Writable  
+**Purpose:** PHP session storage, file uploads, temporary operations  
+**Configuration:** Controlled by `php.ini` session settings  
+**Note:** Ensure PHP's temporary directory is not mounted as `noexec`
 
 ### Character Set and Localization
 

@@ -99,13 +99,15 @@ Open a local web browser and test both `http://YOURSITE.DOMAIN` and `https://YOU
 
 If this works, continue. If not, review the logs in `/var/log/httpd/*` and address any errors.
 
-## Install the PHP Hypertext Preprocessor using the Webtatic repository
+## Install PHP
 
-These commands install the Webtatic repository and the miscellaneous PHP utilities that the ChurchCRM application needs.
+**Requirement:** Install PHP 8.2 or higher. See [System Requirements](ChurchCRM-Application-Platform-Prerequisites#php-82-or-higher) for details.
+
+Use your system's package manager to install PHP 8.2+ with all [required PHP extensions](ChurchCRM-Application-Platform-Prerequisites#required-php-extensions):
 
 ```sh
-yum -y install https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
-yum -y install php71w php71w-pear php71w-mcrypt php71w-mysql php71w-zip php71w-phar php71w-gd php71w-mbstring
+# Install PHP 8.2+ with required extensions
+yum install php php-cli php-mysql php-gd php-zip php-soap php-sodium php-intl php-mbstring php-bcmath php-curl php-xml -y
 ```
 
 ### Configure PHP

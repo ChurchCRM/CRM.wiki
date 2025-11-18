@@ -99,9 +99,15 @@ NameVirtualHost *:80
 
 ```
 rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+rpm -Uvh https://dl.fedoraproject.org/pub/remi/enterprise/remi-release-7.rpm
 ```
-`sudo yum install php70w php70w-pear php70w-mcrypt php70w-mysql php70w-zip php70w-phar php70w-gd php70w-mbstring -y`
+
+Install PHP 8.2 or higher with all [required PHP extensions](ChurchCRM-Application-Platform-Prerequisites#required-php-extensions):
+
+```bash
+# Enable remi PHP repository and install PHP 8.2+
+sudo yum install php php-cli php-mysql php-gd php-zip php-soap php-sodium php-intl php-mbstring php-bcmath php-curl php-xml -y
+```
 
 `vi /etc/php.ini`
 
@@ -113,7 +119,7 @@ max_input_time = 30
 ```
 sudo mkdir /var/log/php
 sudo chown apache /var/log/php
-```
+````
 
 `vi /etc/httpd/conf/httpd.conf`
 

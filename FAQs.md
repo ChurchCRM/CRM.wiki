@@ -56,15 +56,6 @@ insert the following line into that new file:
 	php_flag register_globals off
 Save this file and upload this file into the main ChurchCRM directory.
 
-## How can I enable the Phar extension?
-
-Some web hosts allow you to selectively enable PHP extensions by the use of a [phprc](http://php.net/manual/en/configuration.php) file.
-If your web host does not enable Phar by default and allows the use of phprc files,
-you can add the following to your phprc file:
-```
-extension=phar.so
-```
-
 ## How do I setup my Logo or Letter Head?
 
 Many of the reports and documents you can generate from Church CRM allow the inclusion of a logo or letter head. By default, this will be the following files in the `/Images` directory:
