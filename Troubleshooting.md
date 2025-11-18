@@ -43,7 +43,11 @@ If ChurchCRM logs don't show the issue:
 
 We encourage all problems to be tracked in GitHub issues. If you're having difficulties, someone else probably has too!
 
-Check these categories:
+**When you open an issue on GitHub:**
+- An auto-comment will appear with diagnostic collection tips
+- Follow the guidance in that comment to help us help you faster
+
+Check these issue categories:
 
 * [Installation / Upgrade](https://github.com/ChurchCRM/CRM/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3A%22Installation%20%2F%20Upgrade%22%20)
 * [Platform: Self Hosted](https://github.com/ChurchCRM/CRM/issues?q=is%3Aissue+setup+label%3A%22Platform%3A+Self-Hosted%22)
