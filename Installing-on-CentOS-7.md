@@ -6,8 +6,8 @@ The software prerequisites for installing the ChurchCRM application are:
 
 * Up to date CentOS 7 minimal installation
 * Apache web server (Nginx is not supported at this time)
-* PHP 7.x Hypertext Preprocessor
-* MySQL or MariaDB database
+* PHP (see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites))
+* MySQL or MariaDB database (see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites))
 
 ## Up to date CentOS 7 minimal installation
 

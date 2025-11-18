@@ -23,7 +23,7 @@ It may be possible to run with the stock RockyLinux php packages, but it seems t
 
 ```sh
 sudo dnf module reset php
-sudo dnf module enable php:remi-8.1
+sudo dnf module enable php:remi-8.2
 sudo dnf install php php-cli php-fpm php-mysqlnd php-zip php-curl php-gd
 sudo dnf module enable composer:remi:2
 sudo dnf install composer

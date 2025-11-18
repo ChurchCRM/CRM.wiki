@@ -80,10 +80,10 @@ npm run locale:term-extract # Extract terms for translation
 - **Build Tools**: Grunt (task runner) + Webpack (React components)
 
 ### Backend  
-- **Language**: PHP 8.1+
+- **Language**: PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for details)
 - **Framework**: Slim Framework v4 (MVC architecture)
 - **Database ORM**: Propel (with auto-generated models)
-- **Database**: MariaDB/MySQL 5.5+
+- **Database**: MySQL or MariaDB (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for details)
 
 ### Testing
 - **End-to-End**: Cypress (browser automation)

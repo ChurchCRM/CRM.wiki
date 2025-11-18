@@ -8,7 +8,7 @@
 ## Overview
 
 The Docker setup includes:
-- **webserver**: Apache + PHP 8.1+ with all ChurchCRM code
+- **webserver**: Apache with PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites)) with all ChurchCRM code
 - **database**: MariaDB server with sample data
 - **adminer**: Web-based database management interface  
 - **mailserver**: SMTP testing server for email functionality

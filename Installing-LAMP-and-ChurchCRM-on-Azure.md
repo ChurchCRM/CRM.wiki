@@ -99,8 +99,8 @@
     * Change `AllowOverride` from `None` to `All`
    2. `CTRL+x` ; `Y` ; `Enter`
 11. Edit `php.ini` file
-   1. `nano /etc/php/7.0/apache2/php.ini`
-    * Under “`[PHP];`”
+   1. `nano /etc/php/X.X/apache2/php.ini` (replace X.X with your PHP version)
+    * Under "`[PHP];`"
     * Add: `register_globals=0;`
     * Find `memory_limit = 128M` and change it to `32M`
     * Find `upload_max_filesize = 2M` and change it to `24M`

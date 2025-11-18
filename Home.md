@@ -31,9 +31,12 @@ ChurchCRM adds the following features to the previous generations of the project
 
 ## System Requirements
 
-- **PHP 8.1+** with required extensions
-- **MariaDB 5.5+** or MySQL 5.5+
-- **Apache 2.4+** web server (recommended)
+For complete system requirements, see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites).
+
+**Quick Reference:**
+- **PHP:** Current version required (see System Requirements)
+- **Database:** See System Requirements
+- **Web Server:** Apache (recommended)
 
 ## The ChurchCRM team:
 

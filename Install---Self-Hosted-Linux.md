@@ -20,9 +20,12 @@ sudo ./install.sh your_db_name your_db_user your_db_password
 For manual installation on modern Linux systems, follow the [Rocky Linux guide](Self‐Hosted-on-RockyLinux) which provides detailed, tested instructions for current ChurchCRM versions.
 
 ### Requirements
-- **PHP 8.1+** (not PHP 7.x as mentioned below)
-- **MariaDB 5.5+** or MySQL 5.5+
-- **Apache 2.4+** with mod_rewrite
+For complete system requirements, see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites).
+
+**Quick Reference:**
+- **PHP:** See System Requirements
+- **Database:** See System Requirements
+- **Web Server:** Apache with mod_rewrite
 
 ---
 

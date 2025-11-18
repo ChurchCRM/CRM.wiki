@@ -7,7 +7,7 @@ Get ChurchCRM up and running quickly with these streamlined instructions.
 ### 🚀 Shared Hosting (Easiest)
 If you have a shared hosting provider with cPanel:
 
-1. **Check Requirements**: PHP 8.1+, MariaDB/MySQL 5.5+
+1. **Check Requirements**: See [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites)
 2. **Follow Guide**: [Installing ChurchCRM in cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)
 3. **Alternative**: Use [Softaculous auto-installer](http://www.softaculous.com/softaculous/apps/erp/ChurchCRM) if available
 
@@ -73,7 +73,7 @@ open http://localhost/
 
 If you prefer not to use Docker:
 
-1. **Install Requirements**: PHP 8.1+, MariaDB, Apache, Node.js 20+
+1. **Install Requirements**: See [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites)
 2. **Clone Repository**: `git clone https://github.com/ChurchCRM/CRM.git`
 3. **Install Dependencies**: `npm ci && npm run deploy`
 4. **Configure Database**: Create database and run setup wizard
@@ -107,12 +107,12 @@ If you prefer not to use Docker:
 
 ## System Requirements Summary
 
+For complete system requirements, see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites).
+
 | Component | Requirement |
 |-----------|-------------|
-| **PHP** | 8.1+ with required extensions |
-| **Database** | MariaDB 5.5+ or MySQL 5.5+ |
-| **Web Server** | Apache 2.4+ (recommended) |
-| **Memory** | 256MB+ PHP memory limit |
-| **Storage** | 500MB+ available space |
-
-For detailed requirements, see [Installation](Installation) page.
+| **PHP** | See [System Requirements](ChurchCRM-Application-Platform-Prerequisites) |
+| **Database** | See [System Requirements](ChurchCRM-Application-Platform-Prerequisites) |
+| **Web Server** | Apache (recommended) |
+| **Memory** | See [System Requirements](ChurchCRM-Application-Platform-Prerequisites) |
+| **Storage** | See [System Requirements](ChurchCRM-Application-Platform-Prerequisites) |

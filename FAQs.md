@@ -30,10 +30,6 @@ Please check whether mod_rewrite is working on your server. In addition, read th
 
 see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/001-cloud9.conf](https://github.com/ChurchCRM/CRM/blob/master/cloud9/001-cloud9.conf) for the config used by our cloud9 dev system.
 
-## How do i upgrade my VM to php 7
-
-see [https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh](https://github.com/ChurchCRM/CRM/blob/master/cloud9/upgradePhp7.sh)
-
 ## Internal Server Error 500
 
 We have an [entire page dedicated to resolving 500 errors](https://github.com/ChurchCRM/CRM/wiki/500-Error), but we see in many cases the root cause being incorrect file permissions on the web server. Make sure you set the permissions as per our [documentation on setting up permissions correctly](https://github.com/ChurchCRM/CRM/wiki/File-System-Permissions) for details.
