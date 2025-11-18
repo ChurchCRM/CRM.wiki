@@ -1,11 +1,22 @@
 # Installation
 
-## How to Install
+## Quick Start - Installation Guide
 
+**👉 [Start Here: Official Installation Guide](https://churchcrm.io/install.html)**
+
+Visit the main website installation guide for step-by-step instructions with the following options:
+- **Softaculous** (One-click installation if available)
+- **cPanel Manual** (File manager, FTP, MySQL setup)
+- **Direct Download** (Any LAMP hosting)
+
+The website guide includes system requirements, database setup, and file permissions guidance.
+
+## Advanced Installation Options
+
+For more specialized installation scenarios, see:
 * [Self Hosted vs Shared Hosting](Self-Hosted-vs-Shared-Hosting)
 * [Recommended Shared Hosting Providers](Shared-Hosting-Providers)
 * [Installing ChurchCRM in cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)
-* [Softaculous](http://www.softaculous.com/softaculous/apps/erp/ChurchCRM)
 * [Self Hosting on Linux](Self-Hosting-on-Linux)
 * [Installing On Azure](Installing-LAMP-and-ChurchCRM-on-Azure)
 * [WAMP](WAMP)

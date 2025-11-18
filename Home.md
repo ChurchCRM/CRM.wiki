@@ -16,13 +16,13 @@ ChurchCRM adds the following features to the previous generations of the project
 
 ## Getting Started
 
-### 🚀 New to ChurchCRM?
-**[Quick Start Guide](Quick-Start)** - Get up and running in minutes
+### 🚀 Installation (Quickest Start)
+**👉 [Official Installation Guide](https://churchcrm.io/install.html)** - Step-by-step instructions on the main website
 
-### 📋 Installation Options
-- **[Installation Guide](Installation)** - Complete installation instructions
-- **[Self-Hosted Linux](Self-Hosting-on-Linux)** - Run on your own server
-- **[Shared Hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)** - Use cPanel hosting
+### 📖 Documentation
+- **[Quick Start Guide](Quick-Start)** - Get up and running in minutes
+- **[Installation Options](Installation)** - All installation methods explained
+- **[System Requirements](ChurchCRM-Application-Platform-Prerequisites)** - What you need
 
 ### 💻 For Developers
 - **[Development Setup](Development)** - Set up development environment
@@ -33,10 +33,7 @@ ChurchCRM adds the following features to the previous generations of the project
 
 For complete system requirements, see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites).
 
-**Quick Reference:**
-- **PHP:** Current version required (see System Requirements)
-- **Database:** See System Requirements
-- **Web Server:** Apache (recommended)
+All system requirements are also included in the [Official Installation Guide](https://churchcrm.io/install.html).
 
 ## The ChurchCRM team:
 

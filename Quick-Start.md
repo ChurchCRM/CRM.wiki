@@ -1,40 +1,25 @@
 # Quick Start Guide
 
-Get ChurchCRM up and running quickly with these streamlined instructions.
+Get ChurchCRM up and running quickly!
 
-## For Users (Installation)
+## 📖 Installation (New Users)
 
-### 🚀 Shared Hosting (Easiest)
-If you have a shared hosting provider with cPanel:
+**👉 [Start Here: Official Installation Guide](https://churchcrm.io/install.html)**
 
-1. **Check Requirements**: See [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites)
-2. **Follow Guide**: [Installing ChurchCRM in cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)
-3. **Alternative**: Use [Softaculous auto-installer](http://www.softaculous.com/softaculous/apps/erp/ChurchCRM) if available
+Visit the main website installation guide for comprehensive step-by-step instructions including:
+- System requirements
+- Softaculous (one-click installation)
+- cPanel manual installation
+- Direct download installation
+- File permissions and database setup
 
-### 🖥️ Self-Hosted Linux (Ubuntu/Rocky Linux)
-For your own server:
+## Advanced Installation Options
 
-**Ubuntu/Debian Quick Install:**
-```bash
-# Download and run the installer script
-wget https://raw.githubusercontent.com/ChurchCRM/CRM/master/install/install.sh
-chmod +x install.sh
-sudo ./install.sh your_db_name your_db_user your_db_password
-```
-
-**Manual Installation:**
-- [Rocky Linux 8](Self‐Hosted-on-RockyLinux) (recommended)
-- [Generic Linux Guide](Self-Hosting-on-Linux)
-
-### ☁️ Cloud Hosting
-- [Installing on Azure](Installing-LAMP-and-ChurchCRM-on-Azure)
-- [Oracle Cloud Free Tier](Install-Church-CRM-on-Oracle-Cloud-Free-Tier)
-
-### 💻 Local Development (XAMPP/WAMP)
-For testing on Windows/Mac:
-- [XAMPP Installation](Installing-xampp-for-ChurchCRM)
-- [WAMP Installation](WAMP)
-- [MAMP Pro](MAMP-Pro)
+For specific scenarios beyond the main guide:
+- **Shared Hosting**: [cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)
+- **Self-Hosted Linux**: [Rocky Linux](Self‐Hosted-on-RockyLinux) or [Generic Linux](Self-Hosting-on-Linux)
+- **Cloud**: [Azure](Installing-LAMP-and-ChurchCRM-on-Azure) or [Oracle Cloud](Install-Church-CRM-on-Oracle-Cloud-Free-Tier)
+- **Local Development**: [XAMPP](Installing-xampp-for-ChurchCRM), [WAMP](WAMP), or [MAMP Pro](MAMP-Pro)
 
 ## For Developers
 
