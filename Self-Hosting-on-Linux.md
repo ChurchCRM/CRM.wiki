@@ -1,29 +1,19 @@
 # Self-hosting on Linux
 
-This is a reference page that provides links to several of the available wiki pages regarding self hosting of ChurchCRM on various flavors of Linux:
+Quick reference for Linux-based ChurchCRM installations.
 
 ## Current Installation Guides
 
-* **[Rocky Linux 8](Self‐Hosted-on-RockyLinux)** - Recommended for new installations
-* **[Development Setup](Development)** - Set up development environment with Docker
-
-## Legacy Installation Guides
-
-* [CentOS 7](Installing-on-CentOS-7) - For older systems still using CentOS 7
+* **[Rocky Linux 8](Self‐Hosted-on-RockyLinux)** - Recommended for new Linux installations
+* **[Development Setup](Development)** - Set up local development environment with Docker
 
 ## External Resources
 
-* [Installing on Ubuntu 18.04+](https://websiteforstudents.com/install-churchcrm-on-ubuntu-18-04-16-04-with-apache2/) - Community guide that should work on other Ubuntu versions and Debian-based distributions with some package names that might differ slightly.
+* [Installing on Ubuntu 18.04+](https://websiteforstudents.com/install-churchcrm-on-ubuntu-18-04-16-04-with-apache2/) - Community guide for Ubuntu/Debian-based systems
 
-**Note**: The external guide may mention older PHP versions. Make sure to check [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for the current PHP version required.
+> **Note**: External guides may reference older PHP versions. Verify [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for current PHP version needed.
 
-## System Requirements
+## See Also
 
-For complete system requirements, see [ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites).
-
-**Quick Reference for Linux:**
-- **PHP:** See System Requirements
-- **Database:** See System Requirements
-- **Web Server:** Apache with mod_rewrite enabled
-
-For detailed requirements, see the [Installation](Installation) page.
+* **[Installation Hub](Installation)** - All installation methods
+* **[System Requirements](ChurchCRM-Application-Platform-Prerequisites)** - PHP, database, and server requirements
