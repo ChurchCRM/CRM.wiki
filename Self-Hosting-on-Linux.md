@@ -5,11 +5,10 @@ This is a reference page that provides links to several of the available wiki pa
 ## Current Installation Guides
 
 * **[Rocky Linux 8](Self‐Hosted-on-RockyLinux)** - Recommended for new installations
-* **[Ubuntu Quick Install](Quick-Start#️-self-hosted-linux-ubunturocky-linux)** - Automated script for Ubuntu/Debian
+* **[Development Setup](Development)** - Set up development environment with Docker
 
-## Alternative Options
+## Legacy Installation Guides
 
-* [Generic Linux install](Install---Self-Hosted-Linux) - Archived, contains outdated information
 * [CentOS 7](Installing-on-CentOS-7) - For older systems still using CentOS 7
 
 ## External Resources

@@ -1,5 +1,4 @@
 * [Home](Home)
-* [Quick Start](Quick-Start)
 * **Installation**
   * [Installation Guide](Installation)
   * [System Requirements](ChurchCRM-Application-Platform-Prerequisites)

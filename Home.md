@@ -20,7 +20,6 @@ ChurchCRM adds the following features to the previous generations of the project
 **👉 [Official Installation Guide](https://churchcrm.io/install.html)** - Step-by-step instructions on the main website
 
 ### 📖 Documentation
-- **[Quick Start Guide](Quick-Start)** - Get up and running in minutes
 - **[Installation Options](Installation)** - All installation methods explained
 - **[System Requirements](ChurchCRM-Application-Platform-Prerequisites)** - What you need
 
