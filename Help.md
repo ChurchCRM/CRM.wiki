@@ -1,5 +1,19 @@
 # Help & Support
 
+## 🎯 Get Live Help - GitHub Discussions
+
+**👉 [ChurchCRM GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** - Ask questions, get answers, connect with the community!
+
+Our community is most active on GitHub Discussions. Choose your category:
+- **[General Questions](https://github.com/ChurchCRM/CRM/discussions/categories/general-questions)** - General ChurchCRM questions
+- **[Installation Issues](https://github.com/ChurchCRM/CRM/discussions/categories/installation-issues)** - Setup and installation help
+- **[User Support](https://github.com/ChurchCRM/CRM/discussions/categories/user-support)** - How to use features
+- **[Administrator Questions](https://github.com/ChurchCRM/CRM/discussions/categories/administrator-questions)** - System administration
+- **[Developer Questions](https://github.com/ChurchCRM/CRM/discussions/categories/developer-questions)** - Development and customization
+- **[Troubleshooting](https://github.com/ChurchCRM/CRM/discussions/categories/troubleshooting)** - Debugging issues
+
+---
+
 ## 🚨 Got a Problem? Start Here
 
 **Choose your situation:**
@@ -7,25 +21,30 @@
 ### 1. **ChurchCRM App Issue or Bug**
 - **Best option:** Go to **Support** → **Report an Issue** in your ChurchCRM app (auto-collects diagnostics)
 - **Alternative:** See [Bug Reporting & Diagnostics Guide](Bug-Reporting-and-Diagnostics)
+- **Community help:** Post in [Troubleshooting](https://github.com/ChurchCRM/CRM/discussions/categories/troubleshooting) discussions
 
 ### 2. **Application Not Working**
 - Check [Troubleshooting Guide](Troubleshooting) for common issues
 - View logs in **Admin** → **System Logs** for error messages
 - See [Logging & Diagnostics](Logging-and-Diagnostics) for detailed log access
+- **Ask for help:** [Troubleshooting Discussion](https://github.com/ChurchCRM/CRM/discussions/categories/troubleshooting)
 
 ### 3. **Installation or Upgrade Issues**
 - See [Installation Guide](Installation) for setup help
 - See [Upgrade Guide](Upgrade) for update instructions
 - Check [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for compatibility
+- **Need help:** [Installation Issues Discussion](https://github.com/ChurchCRM/CRM/discussions/categories/installation-issues)
 
 ### 4. **Feature or Usage Questions**
 - See [Features Overview](Features) for what ChurchCRM can do
 - Check [User Documentation](User-Docs) for how-tos
 - Search [FAQs](FAQs) for common questions
+- **Ask community:** [User Support Discussion](https://github.com/ChurchCRM/CRM/discussions/categories/user-support)
 
 ### 5. **Forgot Password or Can't Log In**
 - See [Reset Password Guide](Reset-Password)
 - If that doesn't work, contact your system administrator
+- **Ask for help:** [User Support Discussion](https://github.com/ChurchCRM/CRM/discussions/categories/user-support)
 
 ---
 

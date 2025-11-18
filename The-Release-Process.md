@@ -30,4 +30,4 @@ This is the current, simplified release process for ChurchCRM. The process uses 
 
 ---
 
-> 📚 Looking for the [old, deprecated release process](Release-Procedure)?
+**Note:** This is the current release process. Legacy release procedures have been archived.

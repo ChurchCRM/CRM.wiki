@@ -1,6 +1,10 @@
-# Installation
+# Frequently Asked Questions
 
-## How do I log into a fresh install??
+> 💬 **Have a question?** Post it on [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) to get answers from the community!
+
+## Installation
+
+### How do I log into a fresh install??
 
 The installation and setup process creates an admin user which can then use to create other users etc:
 

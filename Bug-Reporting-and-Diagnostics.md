@@ -6,9 +6,25 @@ Thank you for helping improve ChurchCRM! This guide will help you report bugs ef
 
 **Choose your situation:**
 
-1. **Problem Inside ChurchCRM App** → Use in-app bug reporting (easiest)
-2. **Cannot Log In / Installation Issue** → See [Collect Diagnostics](#collect-diagnostics)
-3. **Want to Report on GitHub** → Use [Bug Report Template](#github-bug-report-template)
+1. **Need Help or Have Questions** → Post on [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) (community support)
+2. **Found a Bug** → Use [Bug Report Template](#github-bug-report-template) on GitHub Issues
+3. **Problem Inside ChurchCRM App** → Use in-app bug reporting (auto-collects diagnostics)
+4. **Cannot Log In / Installation Issue** → See [Collect Diagnostics](#collect-diagnostics)
+
+### Help vs Bug Reports
+
+**Use [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) for:**
+- How do I...? (feature questions)
+- How do I configure...? (setup questions)
+- Installation/setup help
+- Troubleshooting specific to your setup
+- General support questions
+
+**Use [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) for:**
+- Something doesn't work that should
+- Error messages or crashes
+- Features not behaving as documented
+- Reproducible bugs
 
 ---
 

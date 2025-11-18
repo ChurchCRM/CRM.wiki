@@ -25,6 +25,7 @@ After installation:
 3. **[User Documentation](User-Docs)** - Detailed guides for each feature
 
 ### 📖 Need Help?
+- **[GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** - 💬 Ask the community (most active support channel)
 - **[System Requirements](ChurchCRM-Application-Platform-Prerequisites)** - Before you install
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 - **[FAQs](FAQs)** - Frequently asked questions

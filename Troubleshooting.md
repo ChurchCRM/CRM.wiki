@@ -39,17 +39,20 @@ If ChurchCRM logs don't show the issue:
 
 **See [Logging and Diagnostics](Logging-and-Diagnostics) guide for detailed log information.**
 
-## Step 2: Check Known Issues
+## Step 2: Still Having Issues?
 
-We encourage all problems to be tracked in GitHub issues. If you're having difficulties, someone else probably has too!
+**Get help from the community on GitHub Discussions:**
+- **[Troubleshooting Discussions](https://github.com/ChurchCRM/CRM/discussions/categories/troubleshooting)** - Share your issue and get community help
+- **[General Questions](https://github.com/ChurchCRM/CRM/discussions/categories/general-questions)** - General questions about features
+- **[Administrator Questions](https://github.com/ChurchCRM/CRM/discussions/categories/administrator-questions)** - System administration help
 
-**When you open an issue on GitHub:**
-- An auto-comment will appear with diagnostic collection tips
-- Follow the guidance in that comment to help us help you faster
-
-Check these issue categories:
+If you've identified a bug, check GitHub issues:
 
 * [Installation / Upgrade](https://github.com/ChurchCRM/CRM/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3A%22Installation%20%2F%20Upgrade%22%20)
 * [Platform: Self Hosted](https://github.com/ChurchCRM/CRM/issues?q=is%3Aissue+setup+label%3A%22Platform%3A+Self-Hosted%22)
 * [Platform: Shared Hosting](https://github.com/ChurchCRM/CRM/issues?utf8=%E2%9C%93&q=label%3A%22Platform%3A%20Shared%20Hosting%20%22%20)
 * [Platform: Database](https://github.com/ChurchCRM/CRM/issues?q=label%3A%22Platform%3A+Database%22)
+
+**When you open an issue on GitHub:**
+- An auto-comment will appear with diagnostic collection tips
+- Follow the guidance in that comment to help us help you faster
