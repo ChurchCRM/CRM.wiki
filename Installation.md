@@ -25,6 +25,6 @@ For specific hosting environments:
 
 ## Additional Resources
 
-* **[Docker](Docker)** - Container-based deployment and development
+* **[Docker Development Environment](Docker)** - Container-based development setup (developers only)
 * **[FAQs](FAQs)** - Frequently asked questions
 * **[Video Tutorial](https://www.youtube.com/watch?v=SMjZpo3aO5Q)** - Installation walkthrough

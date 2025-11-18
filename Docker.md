@@ -1,17 +1,6 @@
-# Docker Developmen## Steps
+# Docker Development Environment
 
-1. Clone ChurchCRM Repo: `git clone git@github.com:ChurchCRM/CRM.git`
-2. `cd` into the project directory: `cd CRM`
-3. Start Docker Environment: `npm run docker-dev-start` .
-    * **Note:** Containers are started in the backgroundchCRM provides a complete Docker-based development environment that includes all necessary services and tools for developing and testing ChurchCRM.
-
-## Overview
-
-The Docker setup includes:
-- **webserver**: Apache with PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites)) with all ChurchCRM code
-- **database**: MariaDB server with sample data
-- **adminer**: Web-based database management interface  
-- **mailserver**: SMTP testing server for email functionality
+ChurchCRM provides a complete Docker-based development environment that includes all necessary services and tools for developing and testing ChurchCRM.
 
 ## Quick Start
 
@@ -36,7 +25,7 @@ The Docker setup includes:
 
 3. **Start Docker Environment**
    ```bash
-   docker compose -f "docker/docker-compose.test-php8-apache.yaml" up -d --build
+   npm run docker:dev:start
    ```
 
 4. **Access ChurchCRM**
@@ -44,6 +33,14 @@ The Docker setup includes:
    - **Default Login**: `admin` / `changeme`
    - **Database Admin**: http://localhost:8088/ (adminer)
    - **Mail Server**: http://localhost:8025/ (test emails)
+
+## Overview
+
+The Docker setup includes:
+- **webserver**: Apache with PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites)) with all ChurchCRM code
+- **database**: MariaDB server with sample data
+- **adminer**: Web-based database management interface  
+- **mailserver**: SMTP testing server for email functionality
 
 ### Available npm Scripts
 
