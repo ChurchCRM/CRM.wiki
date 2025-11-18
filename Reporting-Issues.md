@@ -1,15 +1,11 @@
 # Reporting Issues
 
-## 🚨 Best Way: Use ChurchCRM's Built-in Issue Reporter
+**For comprehensive guidance, see: [Bug Reporting & Diagnostics Guide](Bug-Reporting-and-Diagnostics)**
 
-**For the fastest and most accurate support, report bugs directly from your ChurchCRM installation:**
-
-### Step-by-Step Instructions
-
-# Reporting Issues
+---
 
 ## 🚨 Best Way: Use ChurchCRM's Built-in Issue Reporter
-<img width="1531" height="340" alt="image" src="https://github.com/user-attachments/assets/fca83288-00c7-416b-8bd6-dfa393d75229" />
+
 **For the fastest and most accurate support, report bugs directly from your ChurchCRM installation:**
 
 ### Step-by-Step Instructions

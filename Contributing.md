@@ -8,6 +8,17 @@ The project welcomes, and depends on, contributions from developers and users in
 - Documentation improvements
 - Bug reports and patch reviews
 
+## 🐛 Reporting Bugs
+
+**For comprehensive guidance on bug reporting and collecting diagnostics, see:**
+**[Bug Reporting & Diagnostics Guide](Bug-Reporting-and-Diagnostics)**
+
+Quick summary:
+1. **Use in-app reporting** if possible (Go to **Support** → **Report an Issue**)
+2. **Collect logs** from **Admin** → **System Logs** (easier than file access)
+3. **Include environment info** (version, PHP, browser, hosting type)
+4. **Follow the bug report template** when creating GitHub issues
+
 ## First Steps
 
 1. Read this whole page "top to bottom."

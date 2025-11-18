@@ -55,6 +55,7 @@
 
 ## 📚 Reference
 
+* [Bug Reporting & Diagnostics](Bug-Reporting-and-Diagnostics)
 * [FAQs](FAQs)
 * [3rd Party Software](3rd-Party-Software)
 * [Security](Security)
