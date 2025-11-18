@@ -4,7 +4,7 @@
 
 **[Start Here: Installation Guide](https://churchcrm.io/install.html)** - Complete step-by-step instructions on the official website
 
-The website guide includes three installation methods:
+The website guide includes three production installation methods:
 - **Softaculous** - One-click installation (easiest)
 - **cPanel Manual** - Using cPanel tools  
 - **Direct Download** - Any LAMP hosting
@@ -14,17 +14,24 @@ The website guide includes three installation methods:
 For complete system requirements including PHP extensions, database versions, and file permissions, see:
 - **[ChurchCRM System Requirements](ChurchCRM-Application-Platform-Prerequisites)**
 
-## Specialized Installation Guides
+## Production Installation Guides
 
-For specific hosting environments:
-* **[Self Hosting on Linux](Self-Hosting-on-Linux)** - Rocky Linux and Linux VPS guides
-* **[Installing ChurchCRM in cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)** - cPanel-specific detailed guide
-* **[Installing on Azure](Installing-LAMP-and-ChurchCRM-on-Azure)** - Microsoft Azure cloud setup
-* **[XAMPP](Installing-xampp-for-ChurchCRM)** - Local Windows/Mac development
-* **[WAMP](WAMP)** - Windows Apache MySQL PHP stack
+For specific production hosting environments with LAMP stack:
+
+* **[Self Hosting on Linux](Self-Hosting-on-Linux)** - Rocky Linux 8 and Linux VPS guides (recommended)
+* **[Installing ChurchCRM in cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting)** - Detailed cPanel hosting guide
+* **[Installing on Azure](Installing-LAMP-and-ChurchCRM-on-Azure)** - Microsoft Azure cloud setup (Ubuntu/LAMP)
+
+## Local Development & Testing
+
+For development and testing environments (NOT production):
+
+* **[Docker Development Environment](Docker)** - Container-based development setup (recommended, works on Windows/Mac/Linux)
+* **[Development Setup Guide](Development)** - GitHub Codespaces and VS Code Dev Containers
+
+> **Note:** For local testing on Windows/Mac, use Docker Desktop. XAMPP and WAMP are not officially supported.
 
 ## Additional Resources
 
-* **[Docker Development Environment](Docker)** - Container-based development setup (developers only)
 * **[FAQs](FAQs)** - Frequently asked questions
 * **[Video Tutorial](https://www.youtube.com/watch?v=SMjZpo3aO5Q)** - Installation walkthrough
