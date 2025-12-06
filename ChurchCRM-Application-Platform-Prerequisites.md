@@ -14,7 +14,7 @@ Validation occurs in the [`getApplicationPrerequisites()` function](https://gith
 |-----------|-------------|-------|
 | **PHP** | 8.2 or higher | Required for all core functionality |
 | **Web Server** | Apache 2.4+ with mod_rewrite | nginx may work but not officially supported |
-| **Database** | MySQL 5.7+ or MariaDB 10.2+ | MariaDB 10.2+ or higher recommended |
+| **Database** | MySQL 8.0.11+ or MariaDB 10.5+ | Required for modern schema features |
 | **Memory** | 256MB+ PHP memory limit | 512MB+ recommended for larger congregations |
 | **Storage** | 500MB+ available space | Depends on attachments and data size |
 
@@ -139,11 +139,16 @@ ChurchCRM currently requires Apache's `mod_rewrite` module for URL routing. Whil
 
 ### Database Server
 
-**MySQL 5.7+ or MariaDB 10.2+**
+**MySQL 8.0.11+ or MariaDB 10.5+**
 
-- **MariaDB 10.2 or higher** is recommended for better performance
-- Database must support:
-  - UTF-8 character set
+ChurchCRM requires **MySQL 8.0.11 or higher** or **MariaDB 10.5 or higher** for:
+- Modern schema features and compatibility
+- UTF-8mb4 character set support
+- Improved performance and reliability
+- Support for JSON and modern SQL features
+
+Database must support:
+  - UTF-8mb4 character set
   - InnoDB storage engine
   - Foreign key constraints
 
