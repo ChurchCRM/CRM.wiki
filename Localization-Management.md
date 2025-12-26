@@ -1,6 +1,60 @@
+
+
 # ChurchCRM Localization Management Guide
 
-This comprehensive guide covers the complete workflow for managing translations in ChurchCRM, including POEditor integration, term extraction, and the process of converting hardcoded strings into translatable terms.
+This guide is split for two audiences:
+
+---
+
+
+## For People Who Want to Help Localize
+
+### How to Add a New Locale
+
+- If your language is missing in POEditor, contact a project admin or open a GitHub issue to request it.
+- Once the locale is added, you can begin translating terms for it in POEditor.
+- When enough terms are translated, the language can be enabled in the app (see developer steps below).
+
+- **How the process works:**
+   - All user-facing text is extracted and managed in POEditor
+   - You can help by translating on POEditor or by submitting missing terms (see below)
+- **How to contribute:**
+   - Join the [POEditor project](https://poeditor.com/join/project/RABdnDSqAt)
+   - Translate missing terms for your language
+   - For large batches, see [Localization-with-AI.md](Localization-with-AI.md) for using AI to translate JSON batches
+- **Where to find missing terms:**
+   - Missing terms are batched in `CRM/locale/missing-terms/` (see the AI workflow)
+   - Progress and completeness are tracked in [CRM/locale/poeditor-audit.md](../CRM/locale/poeditor-audit.md)
+- **Best practices:**
+   - Translate full sentences, avoid abbreviations, and check context
+   - Use consistent translations for repeated UI terms
+
+---
+
+
+
+## For Developers
+
+### How to Add a New Locale
+
+- Add the new locale to `src/locale/locales.json` with the correct language code and metadata.
+- Create the directory structure: `mkdir -p src/locale/textdomain/<locale>/LC_MESSAGES`
+- Run `npm run locale:term-extract` to generate the initial messages.po.
+- Upload the new messages.po to POEditor and add the language in the POEditor project if not already present.
+- Download translations with `npm run locale:download` after terms are translated.
+- For full details, see [CRM/locale/README.md](../CRM/locale/README.md).
+
+- **Reference:**
+   - See [CRM/locale/README.md](../CRM/locale/README.md) for all technical details, scripts, troubleshooting, and configuration
+   - The rest of this page provides a workflow overview and best practices
+
+---
+
+---
+
+## Technical Details & Full Workflow
+
+This section covers the complete workflow for managing translations in ChurchCRM, including POEditor integration, term extraction, and the process of converting hardcoded strings into translatable terms.
 
 ## Table of Contents
 
