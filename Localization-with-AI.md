@@ -32,20 +32,33 @@ This page is split for two audiences:
 
 
 
+
+
 ## For Developers
+
+### Locale Management Scripts
+
+- `npm run locale:build` — Extracts all translatable terms from code, database, and static data into messages.po and builds locale files
+- `npm run locale:download` — Downloads latest translations from POEditor and updates local files
+- `npm run locale:audit` — Generates a completeness report (see CRM/locale/poeditor-audit.md)
+- `npm run locale:missing` — Generates JSON batch files of missing terms for each locale (used for AI/translator workflows)
+- `npm run locale:variants` — Populates variant locale files based on base locales
+- `npm run locale:lint` — Checks for locale file issues and consistency
+
+> **Note:** The GitHub Action automatically runs `locale:download` and `locale:missing` on a regular cycle to keep translations and missing-term batches up to date.
 
 ### How to Add a New Locale
 
 - Add the new locale to `src/locale/locales.json` with the correct language code and metadata.
 - Create the directory structure: `mkdir -p src/locale/textdomain/<locale>/LC_MESSAGES`
-- Run `npm run locale:term-extract` to generate the initial messages.po.
+- Run `npm run locale:build` to generate the initial messages.po.
 - Upload the new messages.po to POEditor and add the language in the POEditor project if not already present.
 - Download translations with `npm run locale:download` after terms are translated.
-- For full details, see [CRM/locale/README.md](../CRM/locale/README.md).
+- For full technical details, see the CRM/locale/README.md file in the codebase (not in the wiki).
 
 - **Reference:**
-   - See [CRM/locale/README.md](../CRM/locale/README.md) for all technical details, scripts, troubleshooting, and configuration
-   - See [Localization-Management.md](Localization-Management.md) for workflow overview
+   - See the CRM/locale/README.md file in the codebase for all technical details, scripts, troubleshooting, and configuration (not in the wiki)
+   - See [Localization-Management](Localization-Management) for workflow overview
 
 ---
 

@@ -31,10 +31,14 @@ After installation:
 - **[FAQs](FAQs)** - Frequently asked questions
 - **[Upgrade Guide](Upgrade)** - Update to the latest version
 
+
+### 🌐 Localization
+- **[Localization Overview](Localization)** - How to translate, contribute, or add new languages
+
 ### 💻 For Developers
-- **[Development Setup](Development)** - Set up development environment (GitHub Codespaces or Docker)
-- **[Contributing Guide](Contributing)** - How to contribute to the project
-- **[Docker Environment](Docker)** - Local testing and development
+**[Development Setup](Development)** - Set up development environment (GitHub Codespaces or Docker)
+**[Contributing Guide](Contributing)** - How to contribute to the project
+**[Docker Environment](Docker)** - Local testing and development
 
 ## System Requirements
 

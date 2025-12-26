@@ -37,7 +37,9 @@
 * [Troubleshooting](Troubleshooting)
 * [Logging & Diagnostics](Logging-and-Diagnostics)
 * [SSL/HTTPS Security](SSL)
-* [Localization](Localization)
+* [Localization Overview](Localization)
+  * [For Translators & Contributors](Localization-For-Translators)
+  * [For Developers](Localization-For-Developers)
 
 ## 👨‍💻 For Developers
 
