@@ -35,7 +35,8 @@ ChurchCRM requires **PHP 8.2 or higher** as the absolute minimum. This requireme
 The application is tested and verified to work with the following PHP versions:
 - PHP 8.2 (minimum supported)
 - PHP 8.3
-- PHP 8.4 (latest)
+- PHP 8.4
+- PHP 8.5 (safe to run)
 
 For a complete list of tested versions and configurations, see the [GitHub Actions CI workflow](https://github.com/ChurchCRM/CRM/blob/master/.github/workflows/build-test-package.yml).
 
