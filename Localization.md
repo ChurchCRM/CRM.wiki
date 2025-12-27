@@ -4,7 +4,14 @@ ChurchCRM supports 45+ languages. Start here to find the right guide for your ne
 
 ---
 
-## 👥 For Translators & Contributors
+## �️ For System Administrators
+- [Server Locale Requirements](https://github.com/ChurchCRM/CRM/wiki/Server-Locale-Requirements):
+  - **Critical**: Server must have locales installed for translations to work
+  - How to check and install system locales (Debian, Ubuntu, Rocky Linux, RHEL)
+  - Troubleshooting translation issues
+  - Docker and shared hosting considerations
+
+## �👥 For Translators & Contributors
 - [Localization Guide for Translators & Contributors](https://github.com/ChurchCRM/CRM/wiki/Localization-For-Translators):
   - How to join the POEditor project
   - How to translate, review, and contribute

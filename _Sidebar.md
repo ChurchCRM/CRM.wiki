@@ -38,6 +38,7 @@
 * [Logging & Diagnostics](Logging-and-Diagnostics)
 * [SSL/HTTPS Security](SSL)
 * [Localization Overview](Localization)
+  * [Server Locale Requirements](Server-Locale-Requirements)
   * [For Translators & Contributors](Localization-For-Translators)
   * [For Developers](Localization-For-Developers)
 
