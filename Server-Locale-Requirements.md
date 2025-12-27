@@ -237,19 +237,23 @@ If you're on shared hosting (cPanel, Plesk, etc.):
 
 ### For Docker/Container Deployments
 
-In your `Dockerfile`, install required locales:
+In your `Dockerfile`, install required locales. ChurchCRM's setup wizard will detect which locales are available on the system:
 
 ```dockerfile
-# Debian/Ubuntu base
+# Debian/Ubuntu base - Install specific locales
 RUN apt-get update && apt-get install -y locales && \
     locale-gen es_ES.UTF-8 && \
     locale-gen fr_FR.UTF-8 && \
     locale-gen de_DE.UTF-8 && \
+    locale-gen pt_BR.UTF-8 && \
+    locale-gen zh_CN.UTF-8 && \
     update-locale
 
-# Or install all locales
+# Or install all locales (larger image size)
 RUN apt-get update && apt-get install -y locales-all
 ```
+
+**Note**: ChurchCRM automatically detects available system locales during setup and shows their availability status. The setup wizard runs `locale -a` or uses `setlocale()` to check which locales are installed.
 
 ## Common Locale Issues
 
