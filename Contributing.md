@@ -1,12 +1,26 @@
 # How to contribute
 
-We love to hear ideas from other ChurchInfo and ChurchCRM users!  It's what makes this platform so great and versatile. If you have an idea to contribute, please take a few moments to share it with us!
+We love to hear ideas from other ChurchInfo and ChurchCRM users! It's what makes this platform so great and versatile. If you have an idea to contribute, please take a few moments to share it with us!
 
-The project welcomes, and depends on, contributions from developers and users in the open source community. Contributions can be made in a number of ways. A few examples are:
+The project welcomes, and depends on, contributions from developers and users in the open source community. Contributions can be made in a number of ways:
 
-- Code patches via pull requests
-- Documentation improvements
-- Bug reports and patch reviews
+- 💻 Code patches via pull requests
+- 📚 Documentation improvements
+- 🐛 Bug reports and patch reviews
+- 🌍 [Translations](Localization-For-Translators)
+
+---
+
+## 🚀 Quick Start for New Contributors
+
+| Step | Action | Link |
+|------|--------|------|
+| 1 | Set up development environment | [Development Guide](Development) |
+| 2 | Find an issue to work on | [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) |
+| 3 | Understand the code standards | [Coding Standards](#coding-standards) |
+| 4 | Submit your PR | [PR Guidelines](#3-submitting-changes) |
+
+---
 
 ## 🐛 Reporting Bugs
 
@@ -80,9 +94,43 @@ Changes to ChurchCRM will trigger version number changes in accordance with [Sem
 
 #### Testing
 
-All PRs require appropriate tests of each piece of code that is modified. PRs lacking proper tests will not be merged. Please see our [Automated Testing](Automated-Testing) documentation.
+All PRs require appropriate tests of each piece of code that is modified. PRs lacking proper tests will not be merged. Please see our [Testing Guide](Testing) for details.
 
 *We are happy to help you write tests, but tests are required.*
+
+**What gets tested automatically (GitHub Actions):**
+
+When you submit a PR, these checks run automatically:
+
+| Check | What It Does | Required? |
+|-------|-------------|-----------|
+| Build, Test & Package | Builds app, runs all Cypress tests | ✅ Must pass |
+| TypeScript & Lint | Type checking and code style | ✅ Must pass |
+| Security Analysis | Scans for security vulnerabilities | ⚠️ Review findings |
+
+**Run tests locally before pushing:**
+```bash
+npm run test                           # Full Cypress test suite
+npx tsc --noEmit                       # TypeScript check
+npx eslint "react/**/*.{js,jsx,ts,tsx}" # Lint check
+```
+
+---
+
+## Coding Standards
+
+ChurchCRM follows specific coding patterns to maintain consistency:
+
+| Rule | Details |
+|------|---------|
+| **Database Access** | Use Propel ORM only - no raw SQL or `RunQuery()` |
+| **CSS Framework** | Bootstrap 4.6.2 - do NOT use Bootstrap 5 classes |
+| **Internationalization** | Wrap UI text with `gettext()` (PHP) or `i18next.t()` (JS) |
+| **Notifications** | Use `window.CRM.notify()` - no `alert()` calls |
+| **Asset Paths** | Use `SystemURLs::getRootPath()` for CSS/JS/image paths |
+| **API Errors** | Use `SlimUtils::renderErrorJSON()` for API error responses |
+
+> **📘 Full Standards:** See `.github/copilot-instructions.md` for the complete coding guidelines, including security patterns, Propel ORM usage, and testing requirements.
 
 ### 3. Submitting changes
 

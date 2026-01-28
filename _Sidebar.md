@@ -78,9 +78,10 @@
   * [Development Setup](Development)
   * [Docker Environment](Docker)
   * [Contributing Guide](Contributing)
-* **Testing**
+* **Testing & CI/CD**
   * [Testing Guide](Testing)
   * [Automated Testing](Automated-Testing)
+  * [GitHub Actions Workflow](Development#github-actions--cicd)
 * **Code & Architecture**
   * [Code Style Guide](Code-Conventions---Style-Guide)
   * [Adding v2 MVC Pages](Adding-a-v2-MVC-Page)

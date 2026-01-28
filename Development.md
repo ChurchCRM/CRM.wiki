@@ -2,6 +2,18 @@
 
 Welcome to ChurchCRM development! This guide will help you set up a complete development environment and start contributing to the project.
 
+---
+
+## 📋 Quick Links
+
+| New Developer? | Returning Developer? | Ready to Contribute? |
+|----------------|---------------------|---------------------|
+| [Quick Start →](#quick-start---github-codespaces-easiest) | [Development Cycle →](#typical-development-cycle) | [PR Checklist →](#pull-request-checklist) |
+| [First-Time Setup →](#first-time-setup) | [npm Scripts →](#key-npm-scripts) | [Testing Guide →](Testing) |
+| [Tech Stack →](#technology-stack) | [Debugging →](#debugging--getting-support) | [Contributing →](Contributing) |
+
+---
+
 [![Development QuickStart Video](http://img.youtube.com/vi/vULjGvIb_uA/0.jpg)](https://www.youtube.com/watch?v=vULjGvIb_uA)
 
 ## Quick Start - GitHub Codespaces (Easiest!)
@@ -246,15 +258,115 @@ Follow **AdminLTE** design principles:
 
 ### Development Process
 1. **Fork** the repository on GitHub
-2. **Create** a feature branch: `git checkout -b feature-name`
+2. **Create** a feature branch: `git checkout -b fix/issue-123-description`
 3. **Make** your changes and test thoroughly
-4. **Submit** a pull request with clear description
+4. **Run tests**: `npm run test` (required before PR)
+5. **Submit** a pull request with clear description
 
 ### Code Standards
 - Follow [PSR-12](https://www.php-fig.org/psr/psr-12/) for PHP code
-- Use consistent indentation and naming conventions
+- Use Propel ORM for all database access (no raw SQL)
+- Use Bootstrap 4.6.2 CSS classes (not Bootstrap 5)
+- Wrap all UI text with `gettext()` (PHP) or `i18next.t()` (JS)
 - Add comments for complex logic
 - Update documentation for user-facing changes
+
+> **📘 Full Standards:** See `.github/copilot-instructions.md` for complete coding standards and patterns.
+
+---
+
+## GitHub Actions & CI/CD
+
+ChurchCRM uses GitHub Actions to automate quality checks. Understanding these helps you submit successful PRs.
+
+### What Happens When You Submit a PR
+
+When you open a Pull Request, these automated checks run:
+
+| Workflow | What It Checks | Must Pass? |
+|----------|---------------|------------|
+| **Build, Test and Package** | Builds app, runs Cypress tests, creates release package | ✅ Yes |
+| **CI — Typecheck & Lint** | TypeScript type checking, ESLint for React code | ✅ Yes |
+| **Security Analysis (DevSkim)** | Scans for security vulnerabilities in code | ⚠️ Review |
+
+### Build, Test and Package Workflow
+
+This is the main CI workflow (`build-test-package.yml`):
+
+1. **Install Dependencies** - `npm ci` and Composer install
+2. **Build Application** - `npm run package` (frontend + backend)
+3. **Validate PHP Syntax** - Checks all PHP files for syntax errors
+4. **Start Docker** - Spins up test containers (web, database, mailhog)
+5. **Run Cypress Tests** - Full end-to-end test suite
+6. **Create Artifact** - Builds `ChurchCRM-{version}.zip` package
+
+**If tests fail:**
+- Cypress screenshots/videos are uploaded as artifacts
+- Download `cypress-artifacts-{run_id}` from the workflow run
+- Check `cypress/logs/` for detailed error messages
+
+### CI — Typecheck & Lint Workflow
+
+This workflow (`ci.yml`) ensures TypeScript and React code quality:
+
+- **TypeScript Check**: `npx tsc --noEmit` - Catches type errors
+- **ESLint**: `npx eslint "react/**/*.{js,jsx,ts,tsx}"` - Code style
+
+**Run locally before pushing:**
+```bash
+npx tsc --noEmit --pretty        # TypeScript check
+npx eslint "react/**/*.{js,jsx,ts,tsx}"  # Lint check
+```
+
+### Security Analysis Workflow
+
+The DevSkim security scanner (`security-devskim.yml`) runs on:
+- Every push to `master` and `develop`
+- Every PR to `master`
+- Weekly scheduled scans
+
+It checks for common security issues like:
+- SQL injection vulnerabilities
+- XSS (cross-site scripting) risks
+- Hardcoded credentials
+- Insecure cryptographic patterns
+
+### Other Automated Workflows
+
+| Workflow | Purpose | When It Runs |
+|----------|---------|-------------|
+| **Locale Generate App Terms** | Extracts translatable strings from code | Push to `master` (src/ changes) |
+| **Auto-comment on Issues** | Posts helpful templates on new issues | New issue opened |
+| **Manage Stale Issues** | Marks/closes inactive issues and PRs | Daily at 1:30 AM UTC |
+
+---
+
+## Pull Request Checklist
+
+Before submitting your PR, verify:
+
+### Required
+- [ ] **Branch naming**: `fix/issue-123-description` or `feature/description`
+- [ ] **Tests pass locally**: Run `npm run test`
+- [ ] **TypeScript compiles**: Run `npx tsc --noEmit`
+- [ ] **Linked to issue**: PR description includes `Fixes #123`
+
+### Code Quality
+- [ ] Propel ORM used (no raw SQL or `RunQuery()`)
+- [ ] Bootstrap 4.6.2 classes (not Bootstrap 5)
+- [ ] UI text wrapped with `gettext()` or `i18next.t()`
+- [ ] No `alert()` calls - use `window.CRM.notify()`
+- [ ] Asset paths use `SystemURLs::getRootPath()`
+
+### For UI Changes
+- [ ] Screenshot or GIF included in PR
+- [ ] Responsive design tested
+- [ ] Cypress UI test added/updated
+
+### For API Changes
+- [ ] API test added in `cypress/e2e/api/`
+- [ ] Error responses use `SlimUtils::renderErrorJSON()`
+- [ ] Documentation updated if needed
 
 ## Debugging & Getting Support
 
