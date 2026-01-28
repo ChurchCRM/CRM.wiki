@@ -1,40 +1,59 @@
-#
+# User Documentation
 
-## Administration
+This section covers day-to-day usage of ChurchCRM for end users. For system administration tasks, see the [Administration](Administration) section.
 
-* [Administration](Administration)
-* [Users](Users)
+---
 
-## People
+## 👥 People Management
 
-* [Classifications](Classifications)
-* [Families](Families)
-* [Persons](Persons)
-* [Notes](Notes)
-* [Custom Fields](Custom-Fields)
+Managing your congregation's member data:
+
+* [Families](Families) - Creating and managing family records
+* [Persons](Persons) - Individual member profiles and information
+* [Classifications](Classifications) - Categorizing members (members, visitors, etc.)
+* [Notes](Notes) - Adding notes to people and families
+* [Custom Fields](Custom-Fields) - Extending data with custom fields
   * [Custom Fields Types](Custom-Fields-Types)
-* [Cart](Cart)
+* [Properties](Properties) - Assigning labels and properties to records
 
-## Groups
+---
 
-* [Groups](Groups)
-* [Sunday School](Sunday-School)
+## 👪 Groups & Events
 
-## Tools
+Organizing your church activities:
 
-* [Search](Search)
-* [Geographic Utilities](Geographic)
-* [Data Import](Data-Import)
-* [Email](Email)
+* [Groups](Groups) - Creating and managing groups
+* [Events](Events) - Scheduling and tracking events
+* [Sunday School](Sunday-School) - Managing Sunday School classes
+* [Volunteers](Volunteers) - Volunteer management and scheduling
 
-## Finances
+---
 
-* [Finances](Finances)
-* [Fundraiser](Fundraiser)
+## 🔧 Tools
 
-## Other
+Utilities for working with data:
 
-* [Volunteers](Volunteers)
-* [Events](Events)
-* [Properties](Properties)
-* [Reports and Queries](Reports-and-Queries)
+* [Search](Search) - Finding people, families, and records
+* [Cart](Cart) - Batch operations on selected records
+* [Email](Email) - Sending emails to members
+* [Reports and Queries](Reports-and-Queries) - Generating reports
+* [Geographic Utilities](Geographic) - Maps and location features
+* [Data Import](Data-Import) - Importing data from CSV files
+
+---
+
+## 💰 Finances
+
+Tracking donations and fundraising:
+
+* [Finances](Finances) - Pledges, donations, and deposits
+* [Fundraiser](Fundraiser) - Managing fundraising campaigns
+
+---
+
+## ⚙️ Administration
+
+For users with administrative access:
+
+* [Administration](Administration) - Admin menu overview
+* [Users](Users) - Managing user accounts and permissions
