@@ -8,12 +8,11 @@ Once an event is created, you can:
 
 * Take attendance for your event and review attendance metrics
 * Manage child care security by checking children in and out of classrooms
+* View event history and statistics
 
-## Document To-Do
+> **Tip:** Events appear on your church calendar and can be set to recur automatically.
 
-* Details about calendars and "pinning" events
-* External integrations
-* See [Issue #212](https://github.com/ChurchCRM/CRM/issues/212#issuecomment-597958039)
+---
 
 ## Creating an Event Type
 

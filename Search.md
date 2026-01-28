@@ -2,31 +2,43 @@
 
 ChurchCRM offers a powerful search capability to quickly locate data within your application.
 
-## Using Search
+## Quick Start
 
-The top-left corner of the application provides a search bar capable of locating items from the following categories. There is also a keyboard shortcut `?` to open the search box.
+The search bar is located in the **top-left corner** of the application. Simply start typing to search!
 
-* People
-  * Searches by partial name
-  * Groups
-    * Searches by partial name
-  * Payments/Pledges
-    * *ONLY* users with access to financial data will see these results
-    * Searches by Check number
-    * Searches by value when search query is formatted as `min-max`; i.e. `100-500` will show all payments with a value between $100 and $500
-  * Deposits
-    * *ONLY* users with access to financial data will see these results
-    * Searches by deposit comment
-  * Families
-    * Searches by partial family name
-    * Searches by custom property values
-  * Addresses
-    * Searches families by partial address
-  * Calendar Events
-    * Searches events by title, description, and event text
+> **Keyboard Shortcut:** Press `?` anywhere in the app to open the search box.
+
+---
+
+## What You Can Search
+
+| Category | What's Searched | Notes |
+|----------|-----------------|-------|
+| **People** | First and last names | Partial matches work |
+| **Families** | Family names, custom properties | Partial matches work |
+| **Groups** | Group names | Partial matches work |
+| **Addresses** | Street addresses | Searches family addresses |
+| **Calendar Events** | Title, description, event text | |
+| **Payments/Pledges** | Check numbers, amount ranges | Finance permission required |
+| **Deposits** | Deposit comments | Finance permission required |
+
+### Searching by Amount Range
+
+To find payments within a specific range, format your search as `min-max`:
+- `100-500` finds payments between $100 and $500
+- `1000-5000` finds payments between $1,000 and $5,000
+
+> **Note:** Financial search results only appear for users with finance permissions.
+
+---
 
 ## Configuring Search
 
-Many parameters are available in `System Settings | Quick Search` to tune search results provided.
+Administrators can customize search behavior:
 
-Parameters here include a true/false value to specify whether results of a particular type should be included in results, as well as a `Max` value to limit the quantity of results of each type.
+1. Navigate to **Admin → System Settings → Quick Search**
+2. For each result type, you can:
+   - Enable/disable whether results of that type appear
+   - Set a maximum number of results to display
+
+This helps keep search results focused and relevant for your church's needs.

@@ -4,7 +4,21 @@ This section covers day-to-day usage of ChurchCRM for end users. For system admi
 
 ---
 
-## 👥 People Management
+## � Quick Start Guide
+
+New to ChurchCRM? Here's how to get started:
+
+1. **Add your first family** → [Families](Families)
+2. **Add family members** → [Persons](Persons)
+3. **Organize into groups** → [Groups](Groups)
+4. **Set up classifications** → [Classifications](Classifications)
+5. **Start tracking donations** → [Finances](Finances)
+
+> **Tip:** Use the [Search](Search) feature (press `?`) to quickly find any person, family, or group.
+
+---
+
+## �👥 People Management
 
 Managing your congregation's member data:
 

@@ -1,16 +1,18 @@
-ChurchCRM has a finance function for tracking tithes, pledges and gifts.
+# Finances
 
-The software keeps track of the following information:
+ChurchCRM includes comprehensive financial tracking for tithes, pledges, and gifts.
 
-*   **Pledge:** Promise of support, planning to donate a specific total amount.
+> **Note:** Only users with Finance permissions can access financial features. See [Users](Users) for permission details.
 
-*   **Deposit Slip:** Print a batch of donations on a standard bank deposit form for the bank.
+## Key Concepts
 
-*   **Payment:** A donation payment by cash, check, credit card, or bank draft.
-
-*   **Reminder Statements:** Print letters to remind Families of their pledge and report progress of their payments for the current fiscal year.
-
-*   **Tax Statements:** Print letters acknowledging donations over the calendar year for tax purposes.
+| Term | Description |
+|------|-------------|
+| **Pledge** | A promise of support - a planned donation of a specific total amount |
+| **Payment** | An actual donation by cash, check, credit card, or bank draft |
+| **Deposit Slip** | A batch of donations printed on a standard bank deposit form |
+| **Reminder Statement** | Letters reminding families of their pledge and payment progress |
+| **Tax Statement** | Year-end letters acknowledging donations for tax purposes |
 
 ## How do I enter a pledge?
 

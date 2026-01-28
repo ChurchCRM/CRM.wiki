@@ -1,6 +1,16 @@
-A Group is a collection of [People](Person), all of which occupy Roles within the Group. Groups can be used to represent organization, educational, and social constructs within the church.
+# Groups
 
-For example, a Group may be "Friday Night Bible Study." Roles within this group may be Leader, Assistant Leader, and Member. If 16 people are assigned to this group, 13 may occupy the Role of Member, 2 may occupy the Role of Assistant Leader, and 1 may occupy the Role of Leader.
+A Group is a collection of [People](Persons) who occupy Roles within the Group. Groups can represent organizational, educational, and social constructs within your church.
+
+**Example:** A Group called "Friday Night Bible Study" might have Roles like Leader, Assistant Leader, and Member. If 16 people are assigned to this group, 13 may be Members, 2 may be Assistant Leaders, and 1 may be the Leader.
+
+## Common Uses for Groups
+- Bible study classes
+- Ministry teams
+- [Sunday School](Sunday-School) classes
+- Volunteer teams
+- Committees
+- Small groups
 
 ## How do I add a new Group?
 

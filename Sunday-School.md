@@ -1,21 +1,54 @@
 # Sunday School
 
-## How do I create a Sunday School Class?
+Sunday School classes in ChurchCRM are managed as [Groups](Groups) with a special "Sunday School Class" type. This provides a dedicated dashboard with class-specific features.
 
-Sunday school classes are nothing more than [groups](Groups), with the "Type" set to "Sunday School Class."  To this effect, you can create Sunday School Classes by following these steps:
+## Creating a Sunday School Class
 
-1. Select _"Groups"_
-2. Select _"Add a new Group"_
-3. Enter the Name of the Sunday School Group, and set the _"Type of Group"_ to _"Sunday School Class"_
-4. Replace the default role text of "Member" to "Teacher"
-5. Click _"Save Changes"_
-6. Enter "Student" in the _"New Role Name"_ text box, and click _"Add New Group Member Role"_
-7. Add users to the group as either "Teacher" or "Student"
+1. Navigate to **Groups → Add a New Group**
+2. Enter the class name (e.g., "Children's Class - Ages 5-7")
+3. Set **Type of Group** to **Sunday School Class**
+4. Click **Save Changes**
 
-## How do I use ChurchCRM to track attendance?
+### Setting Up Roles
 
-Sunday School Attendance cannot be tracked directly, but rather by creating an [Event](Events). Please see the [events section](Events) of the documentation
+By default, groups have a "Member" role. For Sunday School, you'll want:
 
-## How can I use ChurchCRM to notify parents if their child requires attention?
+1. Rename the default "Member" role to "Teacher"
+2. Add a new role called "Student" (this will be the default role)
+3. Optionally add "Assistant Teacher" or "Substitute" roles
 
-Navigate to the Sunday School Dashboard of the group you wish to contact, and click the _"Compose Message"_ button.
+## Adding Students and Teachers
+
+1. Open the Sunday School class group
+2. Click **View Members**
+3. Use the search to find and add [people](Persons)
+4. Assign the appropriate role (Teacher or Student)
+
+> **Tip:** Use the [Cart](Cart) feature to add multiple students at once by selecting them and choosing "Empty Cart to Group."
+
+## Tracking Attendance
+
+Sunday School attendance is tracked through [Events](Events):
+
+1. Create an Event Type for your Sunday School (e.g., "Sunday School - Children")
+2. Create individual events for each class session
+3. Check in students as they arrive
+4. Generate attendance reports over time
+
+See the [Events](Events) documentation for detailed instructions.
+
+## Sunday School Dashboard
+
+Each Sunday School class has a dedicated dashboard showing:
+- Class roster with student and teacher lists
+- Attendance statistics
+- Quick actions for common tasks
+
+## Communicating with Parents
+
+To contact parents of students in a class:
+
+1. Navigate to the Sunday School Dashboard for your class
+2. Click the **Compose Message** button
+3. Select whether to message students, parents, or both
+4. Compose and send your message

@@ -1,33 +1,51 @@
 # Notes
 
-A Note is just a miscellaneous memo assigned to a [Person](Person) or [Family](Families) record. Any User with the Notes [permission](Administration) can add a Note, and as many Notes as desired can be added to a Person or Family record.
+Notes are miscellaneous memos that can be attached to [Person](Persons) or [Family](Families) records. Use them to record pastoral visits, prayer requests, important conversations, or any other relevant information.
 
-Notes can be public, meaning every User can see them, or private, meaning only the User who authored the Note can read it on subsequent views of the Person or Family record. Notes can be deleted or edited as desired.
+## Note Privacy
 
-## How do I view the Notes for a Person record?
+| Type | Who Can See |
+|------|-------------|
+| **Public** | All users with Notes permission |
+| **Private** | Only the user who created the note |
 
-1. Filter for the desired Person, and bring up the Person View for that record.
-2. At the bottom of the Person View will be a section called "Notes" which will contain all the notes for that record, in reverse chronological order (the most recent note first).
+> **Tip:** Use private notes for sensitive pastoral information that shouldn't be shared with all staff members.
 
-## How do I add a Note?
+---
 
-1. Filter for the Person record to which you'd like to add the Note, and bring up the Person View for that record.
-2. At the bottom of the Person View will be a section called "Notes." Click _"Add a Note to this Record"_.
-3. On the resulting page enter the text of the Note in the input box provided. You may enter as much or as little text as you like. If you would like the note to be private, meaning only you will able to read the Note in the future, check the box marked _"Private"_.
-4. When finished, press _"Save"_.
+## Viewing Notes
 
-## How do I edit a Note?
+1. Open the [Person](Persons) or [Family](Families) record
+2. Scroll to the **Notes** section at the bottom
+3. Notes are displayed in reverse chronological order (newest first)
 
-1. Filter for the Person record to which the desired Note is assigned.
-2. Find the desired Note in the "Notes" section and click _"Edit this Note"_.
-3. On the resulting form make any desired changes. Press _"Save"_ when finished.
+---
 
-## How to I make a private Note viewable by everyone?
+## Adding a Note
 
-Edit the Note, and un-check the _"Private"_ checkbox.
+1. Open the Person or Family record
+2. In the **Notes** section, click **Add a Note to this Record**
+3. Enter your note text (no length limit)
+4. Check **Private** if only you should see this note
+5. Click **Save**
 
-## How do I delete a Note?
+---
 
-1. Filter for the Person record to which the desired Note is assigned.
-2. Find the desired Note in the "Notes" section and click _"Delete this Note"_.
-3. On the resulting screen, confirm the deletion.
+## Editing a Note
+
+1. Find the note in the Notes section
+2. Click **Edit this Note**
+3. Make your changes
+4. Click **Save**
+
+> **Tip:** To make a private note public, edit it and uncheck the **Private** checkbox.
+
+---
+
+## Deleting a Note
+
+1. Find the note in the Notes section
+2. Click **Delete this Note**
+3. Confirm the deletion
+
+> **Warning:** Deleted notes cannot be recovered.

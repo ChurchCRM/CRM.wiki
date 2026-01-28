@@ -1,23 +1,56 @@
 # Classifications
 
-Classifications allow you to place your people into specific classifications for record-keeping. For example, you can note if the person is a Guest, a Church Member or a Sunday School Member.
+Classifications help you categorize people in your congregation for record-keeping and reporting purposes.
 
-## How do I change the Classifications?
+## Common Classifications
 
-Click on the link _"Classification Manager"_ (under _"People"_) in the menu.
+| Classification | Description |
+|---------------|-------------|
+| Member | Full church member |
+| Regular Attender | Attends regularly but not a member |
+| Guest/Visitor | First-time or occasional visitor |
+| Non-Attender | Member who no longer attends |
+| Sunday School Member | Enrolled in Sunday School |
 
-- If you want to add a new classification, type in a new name and click _"Add New Classification"_.
-- If you want to edit a new classification, type it into the blank of the classification you wish to edit.
+---
 
-> **Note:** Field changes will be lost if you do not "Save Changes" before using an up, down, delete, or 'add new' button! If you want to delete a classification, click the "delete" button to the right of the classification you wish to delete. If you wish to change its order, click on the "up" or "down" button to the left of the classification you wish to move.
+## Managing Classifications
 
-## How do I use Classifications?
+### Viewing & Editing Classifications
 
-When exporting records, you can select which classification you wish to use.
+1. Navigate to **People → Classification Manager**
+2. Here you can:
+   - **Add** - Type a new name and click "Add New Classification"
+   - **Edit** - Change any existing classification name
+   - **Reorder** - Use up/down arrows to change display order
+   - **Delete** - Remove unused classifications
 
-## How do I change an individuals Classification?
+> **Important:** Click "Save Changes" before using any buttons, or your edits will be lost!
 
-There are two ways:
+---
 
-1. You can change an entire family's classification by clicking on the "Assign a New Classification" link in the Family View. NOTE: Doing this changes EVERY family member's role, regardless of a previous role.
-2. You can change an individual's classification by clicking on the "Classification" Menu when you edit a record, if you have permissions.
+## Using Classifications
+
+### In Reports and Exports
+
+When generating reports or exporting data, you can filter by classification to target specific groups:
+- Export only Members for a directory
+- Generate a visitor follow-up list
+- Create mailing lists by classification
+
+### Changing a Person's Classification
+
+**For an Individual:**
+1. Open the [Person's](Persons) record
+2. Click **Edit**
+3. Find the **Classification** dropdown
+4. Select the new classification
+5. Click **Save**
+
+**For an Entire Family:**
+1. Open the [Family](Families) record
+2. Click **Assign a New Classification**
+3. Select the new classification
+4. Confirm the change
+
+> **Warning:** Changing a family's classification updates ALL family members, overriding any individual classifications.

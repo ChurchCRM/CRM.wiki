@@ -1,4 +1,14 @@
-Fundraiser automation is used for [events](Events) where members are buying and selling items and/or services to benefit the church. One example is a goods and services auction, where members donate items and services to be auctioned off. This feature is designed for events where most of the buyers and sellers are in the database.
+# Fundraiser
+
+The Fundraiser feature helps you manage [events](Events) where members buy and sell items or services to benefit the church.
+
+**Common uses:**
+- Goods and services auctions
+- Silent auctions
+- Bake sales with pre-orders
+- Craft fairs
+
+> **Tip:** This feature works best when most buyers and sellers are already in your ChurchCRM database.
 
 ## How is a fundraiser created?
 

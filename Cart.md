@@ -37,7 +37,7 @@ To add all people assigned to a Group:
 From the top menu, click _"Empty Cart to Group"_ (under _"Cart"_).
 Click on the desired Group or Create a New Group - Don't worry, if you make a new group, you can empty the cart to it as well.
 
-If you choose to make a new group, on the New Group page, there is a box for "Empty Cart to this Group?". It should already be checked, so just let InfoCentral make the move for you.
+If you choose to make a new group, on the New Group page, there is a box for "Empty Cart to this Group?". It should already be checked, so ChurchCRM will automatically add the cart members to the new group.
 
 ## How do I remove a person from the Cart?
 

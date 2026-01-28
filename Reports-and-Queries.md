@@ -1,38 +1,44 @@
 # Reports and Queries
 
-Reports are built-in reports that give specific reports about user information. Queries are pre-built queries on the database that return [individuals](Person)/[families](Families).
+ChurchCRM provides built-in reports and database queries to help you extract and analyze your church data.
 
-## Built in Reports
+---
 
-- Contact lists
-- Reports on groups and roles
-- People Directory: Printable directory of all people, grouped by family where assigned
-- Letters and Mailing Labels
-- Birthdays: Members with birthdays in a particular month
-- Family Member Count: Returns each family and the total number of people assigned to them.
-- Membership anniversaries: People who joined in a particular month
-- Person by Age: Returns any person records with ages between two given ages.
-- Person by properties: Returns person records which are assigned the given property.
-- Person by Role and Gender: Selects person records with the family role and gender specified.
-- Person Count
-- Recent friends: Friends who signed up in previous months
-- Select all members: People who are members
-- Select database users: People who are registered as database users
-- Total By Gender: Total of records matching a given gender.
-- Volunteers: Find volunteers for a particular opportunity
-- Volunteers: Find volunteers for who match two specific opportunity codes
-- Advanced Search: Search by any part of Name, City, State, Zip, or Home Phone.
-- Class & Attendance Reports
+## Overview
 
-### [Sunday School](Sunday-School) Reports: Generate class lists and attendance sheets
+| Type | Purpose |
+|------|--------|
+| **Reports** | Pre-formatted documents ready for printing (directories, labels, letters) |
+| **Queries** | Database searches that return lists of [people](Persons) or [families](Families) |
 
-- Event Attendance: Generate attendance -AND- non-attendance reports for events
-- Class Students: Find students for a particular class
-- Class Teachers: Find teachers for a particular class
-- Registered students
-- Finance Reports
+> **Tip:** Many query results can be added to the [Cart](Cart) for further processing.
 
-### Finance Reports
+---
+
+## Built-in Reports
+
+### Contact & Directory Reports
+- **Contact Lists** - Phone and email lists
+- **People Directory** - Printable directory grouped by family
+- **Letters and Mailing Labels** - For postal mailings
+
+### Membership Reports
+- **Birthdays** - Members with birthdays in a specific month
+- **Membership Anniversaries** - People who joined in a specific month
+- **Family Member Count** - Families with their member totals
+- **Person by Age** - People within a specified age range
+- **Person by Properties** - People with specific [properties](Properties) assigned
+- **Person by Role and Gender** - Filter by family role and gender
+- **Person Count** - Total counts by various criteria
+- **Total By Gender** - Gender statistics
+
+### Group Reports
+- **Reports on Groups and Roles** - Group membership details
+- **Class Students** - Students in a specific [Sunday School](Sunday-School) class
+- **Class Teachers** - Teachers for a specific class
+- **Registered Students** - All enrolled students
+
+### Other Reports
 
 - [Financial Reports](Finances): Pledges and Payments
 - Pledge comparison: Compare pledges between two fiscal years

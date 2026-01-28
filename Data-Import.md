@@ -1,55 +1,93 @@
 # Data Import
 
-You can import data from a comma-separated value (.csv) file. Every line in this file must contain information about one [person](Person).
+ChurchCRM can import member data from CSV (comma-separated value) files, making it easy to migrate from another system or import a membership list.
 
-The _"CSV Import"_ feature is in the "Admin -> CSV Import" menu. Once a file is chosen and uploaded, there will be a page which allows you to tell ChurchCRM which field of your file corresponds to specific fields in ChurchCRM. The list of possible fields that ChurchCRM will import is shown below. You do not need to import data into every field.
+> **Important:** Test your import first! It's easier to fix issues in your CSV file than in ChurchCRM.
 
-- Title
-- First Name
-- Middle Name
-- Last Name
-- Suffix
+---
+
+## Getting Started
+
+1. Navigate to **Admin → CSV Import**
+2. Upload your CSV file
+3. Map your CSV columns to ChurchCRM fields
+4. Review and import
+
+---
+
+## Supported Fields
+
+### Personal Information
+- Title, First Name, Middle Name, Last Name, Suffix
 - Gender
-- Donation Envelope
-- Address1
-- Address2
-- City
-- State
-- Zip
-- Country
-- Home Phone
-- Work Phone
-- Mobile Phone
-- Email
-- Work/Other Email
-- Birth Date
-- Membership Date
-- Wedding Date
-- [_Custom Person Field_](Custom Fields)
-- [_Custom Family Field_](Custom Fields)
+- Birth Date, Membership Date, Wedding Date
 
-Dates can be formatted as `YYYY-MM-DD`, `MM-DD-YYYY`, or `DD-MM-YYYY`. The date separator (dash, slash, etc.) or lack thereof does not matter.
+### Contact Information  
+- Address1, Address2, City, State, Zip, Country
+- Home Phone, Work Phone, Mobile Phone
+- Email, Work/Other Email
 
-It is best to import the data first  before you invest time into tweaking the database. This way you can use the feature of the import screen which deletes all of the Person and Family records (see image below) so you can try importing again. It is usually easier to do most of the necessary clean-up in your data file rather than navigating the ChurchCRM interface to make corrections.
+### Church-Specific
+- Donation Envelope number
+- [Custom Person Fields](Custom-Fields)
+- [Custom Family Fields](Custom-Fields)
 
-![Import clear data](images/import_clear.png)
+### Date Formats
 
-Once you are satisfied that the import has done what it can, you can make corrections using the ChurchCRM pages. You can move someone to a different family by editing the Person record. You can also specify family roles such as “child”, which helps ChurchCRM identify the adults for address labels.
+Dates can be formatted as:
+- `YYYY-MM-DD` (recommended)
+- `MM-DD-YYYY`
+- `DD-MM-YYYY`
 
-## Generating Family Records
+The separator (dash, slash, etc.) doesn't matter.
 
-ChurchCRM can automatically generate [family](Families) records for the imported person records. Two methods are offered to determine if two (or more) persons belong to the same family
+---
 
-- They share the same _Last Name_ and _Address1_ field values
-- They share values of a selected _Custom Family Field_
+## Tips for Successful Imports
 
-![Select family record mode](images/make_family.png)
+1. **Clean your data first** - It's easier to fix issues in Excel/Sheets than in ChurchCRM
+2. **Use the "Clear Data" option** - When testing, use this to start fresh between attempts
+3. **Don't rush** - Take time to properly map fields before importing
 
-The first option is a simple heuristic to detect traditional families. The second option allows the import of member directories with pre-assigned family identifiers and allows for families where not all members share the same last name.
-Switch on family record generation by ticking the checkbox in front of the drop-down list shown in the figure above, then select either _"Make Family records based on last name and address"_ (default) or one of listed custom family fields below.
+After importing, you can make corrections in ChurchCRM:
+- Move someone to a different family by editing their Person record
+- Assign family roles (head, spouse, child) to help with address labels
 
-## Member classification
+---
 
-Another area which may require attention is the [classification](Classifications) field, which keeps track of which people are members. This information becomes important when ChurchCRM is used to generate the list of voting members. By creating separate import files by membership type (member, guest, regular attender, etc.), you can assign a classification during the import process that will apply to each person in that file. Example: Create an import file that contains only “Members” so the classification of “Member” can be assigned during the import process. This way each person in that file will be classified as a “Member” in ChurchCRM. Then, import another file that contains only “Guests” so the classification of “Guest” can be assigned during the import process…and so on.
+## Automatic Family Generation
 
-> **Note:** If you are running the import on shared hosting then you may not have write access to the default area needed for import and the import script will show a file with 0 rows and not import anything. In this case, edit lines 139 and 316 of the CSVImport.php file so that they point to a writable location, e.g. `$system_temp = "../tmp";`
+ChurchCRM can automatically create [Family](Families) records during import using one of two methods:
+
+| Method | Best For |
+|--------|----------|
+| **Same Last Name + Address** | Traditional families at the same address |
+| **Custom Family Field** | Pre-assigned family IDs or non-traditional families |
+
+To enable automatic family generation:
+1. Check the box next to the family generation dropdown
+2. Select your preferred method
+3. The system will group people into families automatically
+
+---
+
+## Setting Classifications During Import
+
+To assign [classifications](Classifications) efficiently:
+
+1. **Separate your data** into multiple files by classification type
+2. **Import each file separately**, selecting the appropriate classification
+3. Example workflow:
+   - Import `members.csv` with classification "Member"
+   - Import `visitors.csv` with classification "Guest"
+   - Import `regular-attenders.csv` with classification "Regular Attender"
+
+This is much faster than manually classifying each person after import.
+
+---
+
+## Troubleshooting
+
+### Import Shows 0 Rows on Shared Hosting
+
+If you're on shared hosting and the import shows 0 rows, this is likely a file permission issue. Contact your hosting provider or system administrator to ensure the temp directory is writable.

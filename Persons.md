@@ -1,6 +1,8 @@
-# Person
+# Persons
 
-Not surprisingly, a Person record represents a single individual. Person records can be grouped together into [Families](Families), can belong to [Groups](Groups), can have [Properties](Properties), and can be made Users of the application.
+A Person record represents an individual in your congregation. Person records can be grouped into [Families](Families), belong to [Groups](Groups), have [Properties](Properties) assigned, and can be made [Users](Users) of the application.
+
+> **Tip:** Every person should belong to a family, even if they are a "family of one."
 
 ## How do I find a specific Person?
 

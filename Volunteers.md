@@ -1,10 +1,38 @@
 # Volunteers
 
-This feature is used to keep track of talent and the willingness of volunteers for specific tasks. For example, some volunteer opportunities might be “Baking”, “Babysitting”, “Lawn Mowing”, etc. When a need arises, the Volunteers query may be used to find people who are willing to serve.
+The Volunteers feature helps you track member talents and willingness to serve in specific roles. This makes it easy to find the right people when needs arise.
 
-After you have created some volunteer types and have associated them with individuals, you then need to query the data. For instance, if I have a need for baby sitting, how do you display the list of 5 people who have volunteered for babysitting?
+## Common Volunteer Opportunities
+- Baking / Meal preparation
+- Childcare / Babysitting
+- Grounds maintenance
+- Music ministry
+- Ushering / Greeting
+- Technical support
+- Teaching / Tutoring
 
-1. Select _"Data/Reports | Query Menu"_
-2. Down at the bottom, click _"Volunteers"_
-3. [People](Person) can be added to the cart after the query identifies them.
-4. Once they are in the cart you can make a mini-directory for contact information, print address labels, etc.
+## Setting Up Volunteer Opportunities
+
+1. Navigate to **Admin → Volunteer Opportunity Editor**
+2. Add the volunteer opportunities relevant to your church
+3. For each opportunity, you can specify a description
+
+## Assigning Volunteers to Opportunities
+
+1. Open a [Person's](Persons) record
+2. Look for the "Volunteer Opportunities" section
+3. Check the opportunities they're willing to help with
+4. Save the changes
+
+## Finding Volunteers
+
+When you need volunteers for a specific task:
+
+1. Navigate to **Data/Reports → Query Menu**
+2. Scroll to the bottom and click **Volunteers**
+3. Select the volunteer opportunity you need help with
+4. The query will return all [people](Persons) who volunteered for that task
+5. Add results to the [Cart](Cart) for further actions:
+   - Create a contact directory
+   - Print address labels
+   - Send emails
