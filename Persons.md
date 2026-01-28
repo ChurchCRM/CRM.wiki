@@ -54,9 +54,16 @@ Leaving old people in the database doesn't hurt anything and may help with histo
 
 Custom Person Fields is a powerful feature that allows you to add any fields that you need to use that do not come built-in with ChurchCRM. This feature allows you to, for example, add a Mentor to a person, or add an additional date (such as confirmation). The possibilities are endless.
 
+Common custom fields include:
+- **Nickname / Preferred Name** - Track what members like to be called
+- **Baptism or Confirmation Date** - Record important spiritual milestones  
+- **T-Shirt Size** - Useful for event planning
+- **Emergency Contact** - Important for youth ministry and events
+- **Spiritual Gifts** - Track members' gifts for ministry placement
+
 ## How do I use Custom Person Fields?
 
-See the [Custom Fields](Custom-Fields) help topic.
+See the [Custom Fields](Custom-Fields) help topic for step-by-step instructions on creating and managing custom fields, including a detailed guide for adding a **Nickname** field.
 
 ## How do I put a Person in the Cart?
 

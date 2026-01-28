@@ -31,6 +31,58 @@ If this link is not visible, this group may not have group-specific properties e
 
 See the [Custom Fields Types](Custom-Fields-Types) help topic.
 
+---
+
+## Common Use Cases
+
+Custom fields enable you to track virtually any information about people, families, or groups. Here are some popular examples:
+
+### Adding a Nickname Field
+
+Many churches want to track nicknames, preferred names, or "goes by" names for their members. Since ChurchCRM stores formal first and last names by default, you can add a **Nickname** custom field:
+
+1. Navigate to **People** → **Admin** → **Person Custom Fields**
+2. Add a new field with these settings:
+   | Setting | Value |
+   |---------|-------|
+   | **Type** | Text Field (50 Character) |
+   | **Name** | Nickname (or "Goes By", "Preferred Name") |
+   | **Side** | Left or Right (your preference) |
+   | **Security** | bAll (or appropriate security level) |
+3. Click **Add New Field**
+
+Now when viewing or editing any person's record:
+- The nickname will appear in the **Custom Fields** section on their profile
+- You can search notes and reports for the nickname value
+- Staff can quickly see preferred names when greeting members
+
+> **💡 Tip:** Encourage data entry volunteers to add nicknames during check-in or new member registration to keep this field populated.
+
+### Other Popular Custom Fields
+
+| Use Case | Recommended Field Type | Example |
+|----------|------------------------|---------|
+| **Spiritual Mentor** | Person From Group | Link to a mentor from "Mentors" group |
+| **Baptism Date** | Date | Track when members were baptized |
+| **Confirmation Date** | Date | Record confirmation ceremonies |
+| **T-Shirt Size** | Custom Drop-Down List | S, M, L, XL, XXL |
+| **Dietary Restrictions** | Text Field (100 Character) | Vegetarian, Gluten-Free, Allergies |
+| **Emergency Contact** | Text Field (100 Character) | Name and phone number |
+| **Employer** | Text Field (50 Character) | Workplace name |
+| **Spiritual Gifts** | Text Field (Long) | List of identified spiritual gifts |
+| **Ministry Interest** | Custom Drop-Down List | Music, Children, Outreach, etc. |
+| **Membership Year** | Year | When they joined the church |
+
+### Best Practices for Custom Fields
+
+- **Keep names clear and concise** - Field names appear on person/family views
+- **Use appropriate types** - Choose the smallest field type that fits your data
+- **Consider security** - Some fields (like health info) may need restricted access
+- **Document your fields** - Keep internal notes about what each custom field is for
+- **Review periodically** - Remove unused fields to keep the interface clean
+
+---
+
 ## How do I edit a Custom Field?
 
 > **Note:** When changes are made to the categories in either form, you must click _"Save Changes"_ before anything else or all changes will be lost.
