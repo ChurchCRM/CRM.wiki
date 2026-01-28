@@ -140,28 +140,84 @@ npm run docker:dev:logs    # View service logs
 
 ### Key npm Scripts
 
-```bash
-# Build and deployment
-npm run deploy              # Main build command (CSS, JS, PHP dependencies)
-npm run composer-install    # Install PHP dependencies only
-npm run orm-gen             # Generate ORM models from database schema
+All available scripts are defined in `package.json`. Here's a comprehensive reference:
 
-# Docker development
-npm run docker:dev:start    # Start development containers
-npm run docker:dev:stop     # Stop development containers  
-npm run docker:dev:logs     # View container logs
-npm run docker:dev:login-web # SSH into web container
+#### Build & Deploy
 
-# Testing
-npm run test               # Run Cypress end-to-end tests
-npm run docker:test:start  # Start testing environment
-npm run docker-test-stop   # Stop testing environment
+| Script | Description |
+|--------|-------------|
+| `npm run build` | Build PHP dependencies + frontend assets |
+| `npm run build:frontend` | Build frontend only (JS/CSS) |
+| `npm run build:php` | Install PHP dependencies via Composer |
+| `npm run build:webpack` | Run webpack bundler only |
+| `npm run build:orm` | Regenerate Propel ORM models |
+| `npm run build:signatures` | Generate file signatures for integrity checks |
+| `npm run build:php:validate` | Validate PHP syntax for all files |
+| `npm run deploy` | Full build + generate signatures (recommended) |
+| `npm run deploy:clean` | Clean install + full deploy |
+| `npm run package` | Create release package (.zip) |
+| `npm run clean` | Remove all generated files and dependencies |
 
-# Localization
-npm run locale:audit       # Check translation completeness
-npm run locale:download    # Download latest translations
-npm run locale:term-extract # Extract terms for translation
-```
+#### Docker - Development
+
+| Script | Description |
+|--------|-------------|
+| `npm run docker:dev:start` | Start dev containers (web, database, mailhog) |
+| `npm run docker:dev:stop` | Stop dev containers |
+| `npm run docker:dev:logs` | View container logs (follow mode) |
+| `npm run docker:dev:login:web` | Shell into web container |
+| `npm run docker:dev:login:db` | Shell into database container |
+
+#### Docker - Testing
+
+| Script | Description |
+|--------|-------------|
+| `npm run docker:test` | Start test containers |
+| `npm run docker:test:stop` | Stop test containers |
+| `npm run docker:test:down` | Stop and remove test containers + volumes |
+| `npm run docker:test:rebuild` | Full rebuild of test containers |
+| `npm run docker:test:restart` | Restart all test containers |
+| `npm run docker:test:restart:db` | Restart database only (refresh schema) |
+| `npm run docker:test:logs` | View test container logs |
+| `npm run docker:test:login:web` | Shell into test web container |
+| `npm run docker:test:login:db` | Shell into test database container |
+| `npm run docker:test:subdir` | Start test with subdirectory config |
+| `npm run docker:test:reset` | Reset CI containers (down + rebuild) |
+
+#### Docker - CI/CD
+
+| Script | Description |
+|--------|-------------|
+| `npm run docker:ci:start` | Start CI containers (GitHub Actions) |
+| `npm run docker:ci:down` | Stop and remove CI containers |
+
+#### Testing (Cypress)
+
+| Script | Description |
+|--------|-------------|
+| `npm run test` | Run all Cypress tests (headless) |
+| `npm run test:ui` | Open Cypress interactive UI |
+| `npm run test:fast` | Run tests with headed Chrome (no exit) |
+| `npm run test:api` | Run API tests only |
+| `npm run test:ui-only` | Run UI tests only (no API tests) |
+
+#### Localization
+
+| Script | Description |
+|--------|-------------|
+| `npm run locale:build` | Extract and build locale files |
+| `npm run locale:audit` | Check translation completeness |
+| `npm run locale:download` | Download translations from POEditor |
+| `npm run locale:variants` | Populate language variants |
+| `npm run locale:missing` | Build missing translation entries |
+| `npm run locale:lint` | Lint locale files for issues |
+
+#### Code Quality
+
+| Script | Description |
+|--------|-------------|
+| `npm run format:web` | Format code with Prettier |
+| `npm run audit` | Fix npm security vulnerabilities |
 
 ## After Development Setup
 
