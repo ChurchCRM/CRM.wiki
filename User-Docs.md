@@ -4,7 +4,7 @@ This section covers day-to-day usage of ChurchCRM for end users. For system admi
 
 ---
 
-## � Quick Start Guide
+## 🚀 Quick Start Guide
 
 New to ChurchCRM? Here's how to get started:
 
@@ -18,7 +18,7 @@ New to ChurchCRM? Here's how to get started:
 
 ---
 
-## �👥 People Management
+## 👥 People Management
 
 Managing your congregation's member data:
 
