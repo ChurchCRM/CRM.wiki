@@ -6,6 +6,9 @@ The Kiosk Manager allows you to set up self-service kiosk devices for event chec
 
 Kiosks are dedicated devices (tablets, computers, or touch screens) that can be placed in your church lobby or classrooms to allow members to check in to events, Sunday school classes, or other activities without requiring staff assistance.
 
+<img width="863" height="1188" alt="image" src="https://github.com/user-attachments/assets/456d1ca9-4784-4e41-b436-37c91a9d97d5" />
+
+
 ### Key Features
 
 - **Two-column tablet-optimized layout** - "Waiting to Check In" and "Checked In" sections
