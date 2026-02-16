@@ -19,3 +19,7 @@ See the [Users](Users) help topic.
 ## How do I configure automatic database backups?
 
 See the [Backup / Restore](Backup-Restore) page.
+
+## Upgrade & Maintenance
+
+- For manual upgrade and maintenance procedures (admin-only), see: [How to Manually Upgrade ChurchCRM](How-to-Manually-Upgrade-ChurchCRM.md)

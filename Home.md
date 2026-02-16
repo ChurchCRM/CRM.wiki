@@ -92,6 +92,13 @@ ChurchCRM supports multiple languages. See:
 
 ---
 
+## Test the System Before Importing Real Data
+
+- Test the system before you import real data: [Importing Demo Data via Admin Pages](Importing-Demo-Data.md)
+ 
+
+---
+
 ## The ChurchCRM Team
 
 * [See contributors](https://github.com/ChurchCRM/CRM/graphs/contributors)

@@ -23,3 +23,7 @@ The database script would have set up an initial user called "**Admin**" with a 
 ***NOTE***
 
 If the setup process fails, please feel free to reach out for help and review our documentation on how to gather logs and other diagnostic information [here](https://github.com/ChurchCRM/CRM/wiki/Logging-and-Diagnostics)
+
+## Test the System Before Importing Real Data
+
+- Test the system by importing demo data: [Importing Demo Data via Admin Pages](Importing-Demo-Data.md)

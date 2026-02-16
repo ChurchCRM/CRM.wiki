@@ -29,6 +29,8 @@ For development and testing environments (NOT production):
 * **[Docker Development Environment](Docker)** - Container-based development setup (recommended, works on Windows/Mac/Linux)
 * **[Development Setup Guide](Development)** - GitHub Codespaces and VS Code Dev Containers
 
+* Test the system before importing real data: [Importing Demo Data via Admin Pages](Importing-Demo-Data.md).
+
 > **Note:** For local testing on Windows/Mac, use Docker Desktop. XAMPP and WAMP are not officially supported.
 
 ## Additional Resources
