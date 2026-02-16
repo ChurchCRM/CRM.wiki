@@ -1,4 +1,3 @@
-## How to Manually Upgrade ChurchCRM
 
 If the built-in upgrade isn't working for you, you can perform a manual upgrade by following these steps.
 
