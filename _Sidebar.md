@@ -5,14 +5,14 @@
 
 *→ **[docs.churchcrm.io](https://docs.churchcrm.io)** for installation & setup*
 
-* **[Installation](https://docs.churchcrm.io/docs/installation)** ← Start here!
-  * [System Requirements](https://docs.churchcrm.io/docs/installation/system-requirements)
-  * [Self-Hosted Linux](https://docs.churchcrm.io/docs/installation/self-hosted-linux)
-  * [Rocky Linux](https://docs.churchcrm.io/docs/installation/rocky-linux)
-  * [Shared Hosting (cPanel)](https://docs.churchcrm.io/docs/installation/cpanel-shared-hosting)
-  * [Azure](https://docs.churchcrm.io/docs/installation/azure)
-* **[First Run Setup](https://docs.churchcrm.io/docs/getting-started/first-run)**
-* **[Features Overview](https://docs.churchcrm.io/docs/getting-started/features-overview)**
+* **[Installation](https://docs.churchcrm.io/installation)** ← Start here!
+  * [System Requirements](https://docs.churchcrm.io/installation/system-requirements)
+  * [Self-Hosted Linux](https://docs.churchcrm.io/installation/self-hosted-linux)
+  * [Rocky Linux](https://docs.churchcrm.io/installation/rocky-linux)
+  * [Shared Hosting (cPanel)](https://docs.churchcrm.io/installation/cpanel-shared-hosting)
+  * [Azure](https://docs.churchcrm.io/installation/azure)
+* **[First Run Setup](https://docs.churchcrm.io/getting-started/first-run)**
+* **[Features Overview](https://docs.churchcrm.io/getting-started/features-overview)**
 
 ---
 
@@ -20,26 +20,26 @@
 
 *→ **[docs.churchcrm.io](https://docs.churchcrm.io)** for user manuals*
 
-* [User Guide (docs)](https://docs.churchcrm.io/docs/user-guide)
-* **People Management** — [docs](https://docs.churchcrm.io/docs/user-guide)
-  * [Families](https://docs.churchcrm.io/docs/user-guide/families)
-  * [Persons](https://docs.churchcrm.io/docs/user-guide/persons)
-  * [Classifications](https://docs.churchcrm.io/docs/user-guide/classifications)
-  * [Notes](https://docs.churchcrm.io/docs/user-guide/notes)
-  * [Custom Fields](https://docs.churchcrm.io/docs/user-guide/custom-fields)
+* [User Guide (docs)](https://docs.churchcrm.io/user-guide)
+* **People Management** — [docs](https://docs.churchcrm.io/user-guide)
+  * [Families](https://docs.churchcrm.io/user-guide/families)
+  * [Persons](https://docs.churchcrm.io/user-guide/persons)
+  * [Classifications](https://docs.churchcrm.io/user-guide/classifications)
+  * [Notes](https://docs.churchcrm.io/user-guide/notes)
+  * [Custom Fields](https://docs.churchcrm.io/user-guide/custom-fields)
 * **Groups & Events**
-  * [Groups](https://docs.churchcrm.io/docs/user-guide/groups)
-  * [Events](https://docs.churchcrm.io/docs/user-guide/events)
-  * [Sunday School](https://docs.churchcrm.io/docs/user-guide/sunday-school)
-  * [Volunteers](https://docs.churchcrm.io/docs/user-guide/volunteers)
+  * [Groups](https://docs.churchcrm.io/user-guide/groups)
+  * [Events](https://docs.churchcrm.io/user-guide/events)
+  * [Sunday School](https://docs.churchcrm.io/user-guide/sunday-school)
+  * [Volunteers](https://docs.churchcrm.io/user-guide/volunteers)
 * **Tools**
-  * [Search](https://docs.churchcrm.io/docs/user-guide/search)
-  * [Cart](https://docs.churchcrm.io/docs/user-guide/cart)
-  * [Email](https://docs.churchcrm.io/docs/user-guide/email)
-  * [Reports & Queries](https://docs.churchcrm.io/docs/user-guide/reports-and-queries)
+  * [Search](https://docs.churchcrm.io/user-guide/search)
+  * [Cart](https://docs.churchcrm.io/user-guide/cart)
+  * [Email](https://docs.churchcrm.io/user-guide/email)
+  * [Reports & Queries](https://docs.churchcrm.io/user-guide/reports-and-queries)
 * **Finances**
-  * [Finances](https://docs.churchcrm.io/docs/user-guide/finances)
-  * [Fundraiser](https://docs.churchcrm.io/docs/user-guide/fundraiser)
+  * [Finances](https://docs.churchcrm.io/user-guide/finances)
+  * [Fundraiser](https://docs.churchcrm.io/user-guide/fundraiser)
 
 ---
 
@@ -48,28 +48,28 @@
 *→ **[docs.churchcrm.io](https://docs.churchcrm.io)** for admin manuals*
 
 * **User Management**
-  * [Administration](https://docs.churchcrm.io/docs/administration)
-  * [Users](https://docs.churchcrm.io/docs/administration/users)
-  * [Reset Password](https://docs.churchcrm.io/docs/administration/reset-password)
+  * [Administration](https://docs.churchcrm.io/administration)
+  * [Users](https://docs.churchcrm.io/administration/users)
+  * [Reset Password](https://docs.churchcrm.io/administration/reset-password)
 * **System Maintenance**
-  * [Upgrade](https://docs.churchcrm.io/docs/administration/upgrade)
-  * [Backup & Restore](https://docs.churchcrm.io/docs/administration/backup-restore)
-  * [Rollback](https://docs.churchcrm.io/docs/administration/rollback)
-  * [File Permissions](https://docs.churchcrm.io/docs/administration/file-system-permissions)
+  * [Upgrade](https://docs.churchcrm.io/administration/upgrade)
+  * [Backup & Restore](https://docs.churchcrm.io/administration/backup-restore)
+  * [Rollback](https://docs.churchcrm.io/administration/rollback)
+  * [File Permissions](https://docs.churchcrm.io/administration/file-system-permissions)
 * **Configuration**
   * [Google Maps Setup](Setting-up-Google-Maps-Integration)
-  * [Geographic](https://docs.churchcrm.io/docs/user-guide/geographic)
-  * [Kiosk Devices](https://docs.churchcrm.io/docs/user-guide/kiosk-devices)
-  * [Properties](https://docs.churchcrm.io/docs/user-guide/properties)
-  * [SSL/HTTPS](https://docs.churchcrm.io/docs/installation/ssl-https)
-  * [Secret Keys (2FA)](https://docs.churchcrm.io/docs/administration/secret-keys)
+  * [Geographic](https://docs.churchcrm.io/user-guide/geographic)
+  * [Kiosk Devices](https://docs.churchcrm.io/user-guide/kiosk-devices)
+  * [Properties](https://docs.churchcrm.io/user-guide/properties)
+  * [SSL/HTTPS](https://docs.churchcrm.io/installation/ssl-https)
+  * [Secret Keys (2FA)](https://docs.churchcrm.io/administration/secret-keys)
   * [Server Locale Requirements](Server-Locale-Requirements)
 * **Troubleshooting**
-  * [Troubleshooting](https://docs.churchcrm.io/docs/administration/troubleshooting)
-  * [Logging & Diagnostics](https://docs.churchcrm.io/docs/administration/logging-and-diagnostics)
-  * [500 Error](https://docs.churchcrm.io/docs/administration/500-error)
+  * [Troubleshooting](https://docs.churchcrm.io/administration/troubleshooting)
+  * [Logging & Diagnostics](https://docs.churchcrm.io/administration/logging-and-diagnostics)
+  * [500 Error](https://docs.churchcrm.io/administration/500-error)
 * **Localization**
-  * [Localization](https://docs.churchcrm.io/docs/administration/localization)
+  * [Localization](https://docs.churchcrm.io/administration/localization)
   * [For Translators](Localization-For-Translators)
 
 ---
@@ -104,10 +104,10 @@
 
 ## 📚 Help & Reference
 
-* [Reporting Issues](https://docs.churchcrm.io/docs/administration/reporting-issues)
-* [Bug Reporting & Diagnostics](https://docs.churchcrm.io/docs/administration/bug-reporting-and-diagnostics)
-* [FAQs](https://docs.churchcrm.io/docs/administration/faqs)
-* [Data Import](https://docs.churchcrm.io/docs/user-guide/data-import)
+* [Reporting Issues](https://docs.churchcrm.io/administration/reporting-issues)
+* [Bug Reporting & Diagnostics](https://docs.churchcrm.io/administration/bug-reporting-and-diagnostics)
+* [FAQs](https://docs.churchcrm.io/administration/faqs)
+* [Data Import](https://docs.churchcrm.io/user-guide/data-import)
 * [3rd Party Software](3rd-Party-Software)
-* [Security](https://docs.churchcrm.io/docs/administration/security)
+* [Security](https://docs.churchcrm.io/administration/security)
 * [Help & Support](Help)

@@ -2,6 +2,6 @@
 
 This content has moved to the official documentation site.
 
-**→ [Secret keys — docs.churchcrm.io](https://docs.churchcrm.io/docs/administration/secret-keys)**
+**→ [Secret keys — docs.churchcrm.io](https://docs.churchcrm.io/administration/secret-keys)**
 
 All user and administrator manuals are now at **[docs.churchcrm.io](https://docs.churchcrm.io)**. For a full list of wiki → docs mappings, see [Documentation Links](Documentation-Links).

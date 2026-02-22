@@ -2,6 +2,6 @@
 
 This content has moved to the official documentation site.
 
-**→ [Groups — docs.churchcrm.io](https://docs.churchcrm.io/docs/user-guide/groups)**
+**→ [Groups — docs.churchcrm.io](https://docs.churchcrm.io/user-guide/groups)**
 
 All user and administrator manuals are now at **[docs.churchcrm.io](https://docs.churchcrm.io)**. For a full list of wiki → docs mappings, see [Documentation Links](Documentation-Links).
