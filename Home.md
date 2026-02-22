@@ -1,42 +1,59 @@
 # Welcome to the ChurchCRM Wiki
 
+## 📖 User & admin manuals → use the Docs site
+
+**Installation, user guides, administration, and troubleshooting have moved to the official documentation site.**
+
+👉 **[docs.churchcrm.io](https://docs.churchcrm.io)** — use this for all **non-developer** manuals (installation, first run, user guide, upgrade, backup, troubleshooting, FAQs).
+
+**This wiki** is kept for **developer-focused** content only: contributing, code style, APIs, database structure, release process, and plugin development.
+
+| You are… | Go to |
+|----------|--------|
+| **End user** or **administrator** | **[docs.churchcrm.io](https://docs.churchcrm.io)** |
+| **Developer** (contributing, code, APIs) | This wiki (sections below) |
+
+**Old wiki link?** → **[Documentation Links: Wiki → Docs](Documentation-Links)** — full table of where each wiki page moved.
+
+---
+
 ## What Is ChurchCRM?
 
 ChurchCRM is a free, open-source, web-based church management system that helps churches manage their congregations effectively. It runs on any LAMP stack (Linux, Apache, MySQL, PHP) and is mobile-friendly.
 
 ### Key Features
-- 👥 **People & Families** - Manage member profiles, families, and classifications
-- 📅 **Events & Groups** - Track attendance, manage groups, and organize events
-- 💰 **Finances** - Handle pledges, donations, and generate tax statements
-- 📧 **Communications** - Send emails and generate reports
-- 🌍 **Localization** - Available in multiple languages
+- 👥 **People & Families** — Manage member profiles, families, and classifications
+- 📅 **Events & Groups** — Track attendance, manage groups, and organize events
+- 💰 **Finances** — Handle pledges, donations, and generate tax statements
+- 📧 **Communications** — Send emails and generate reports
+- 🌍 **Localization** — Available in multiple languages
 
-**[View all Features →](Features)**
+**[View all features →](https://docs.churchcrm.io/docs/getting-started/features-overview)** (docs)
 
 ---
 
 ## 📚 Quick Navigation by User Type
 
 ### 👤 End Users
-*Day-to-day usage of ChurchCRM*
+*Day-to-day usage of ChurchCRM — **[docs.churchcrm.io](https://docs.churchcrm.io)***
 
 | Getting Started | Core Features |
 |----------------|---------------|
-| [User Documentation](User-Docs) | [Families](Families) & [Persons](Persons) |
-| [Search](Search) | [Groups](Groups) & [Events](Events) |
-| [FAQs](FAQs) | [Finances](Finances) |
+| [User Guide](https://docs.churchcrm.io/docs/user-guide) | [Families](https://docs.churchcrm.io/docs/user-guide/families) & [Persons](https://docs.churchcrm.io/docs/user-guide/persons) |
+| [Search](https://docs.churchcrm.io/docs/user-guide/search) | [Groups](https://docs.churchcrm.io/docs/user-guide/groups) & [Events](https://docs.churchcrm.io/docs/user-guide/events) |
+| [FAQs](https://docs.churchcrm.io/docs/administration/faqs) | [Finances](https://docs.churchcrm.io/docs/user-guide/finances) |
 
 ### 🔧 Administrators
-*Server setup and system maintenance*
+*Server setup and system maintenance — **[docs.churchcrm.io](https://docs.churchcrm.io)***
 
 | Setup | Maintenance | Troubleshooting |
 |-------|-------------|-----------------|
-| [Installation Guide](Installation) | [Upgrade Guide](Upgrade) | [Troubleshooting](Troubleshooting) |
-| [System Requirements](ChurchCRM-Application-Platform-Prerequisites) | [Backup & Restore](Backup-Restore) | [500 Error Guide](500-Error) |
-| [First Run Setup](First-Run-Configuration-Items) | [Users & Permissions](Users) | [Logging & Diagnostics](Logging-and-Diagnostics) |
+| [Installation](https://docs.churchcrm.io/docs/installation) | [Upgrade](https://docs.churchcrm.io/docs/administration/upgrade) | [Troubleshooting](https://docs.churchcrm.io/docs/administration/troubleshooting) |
+| [System Requirements](https://docs.churchcrm.io/docs/installation/system-requirements) | [Backup & Restore](https://docs.churchcrm.io/docs/administration/backup-restore) | [500 Error](https://docs.churchcrm.io/docs/administration/500-error) |
+| [First Run Setup](https://docs.churchcrm.io/docs/getting-started/first-run) | [Users & Permissions](https://docs.churchcrm.io/docs/administration/users) | [Logging & Diagnostics](https://docs.churchcrm.io/docs/administration/logging-and-diagnostics) |
 
 ### 💻 Developers
-*Contributing to ChurchCRM*
+*Contributing to ChurchCRM — **this wiki***
 
 | Getting Started | Development | Documentation |
 |----------------|-------------|---------------|
@@ -49,18 +66,20 @@ ChurchCRM is a free, open-source, web-based church management system that helps 
 ## 🚀 Getting Started
 
 ### New Installation
-**👉 [Official Installation Guide](https://churchcrm.io/install.html)** - Recommended starting point
+**👉 [Official Installation Guide](https://churchcrm.io/install.html)** — Recommended starting point
+
+**Full installation & setup docs:** **[docs.churchcrm.io](https://docs.churchcrm.io)**
 
 After installation:
-1. **[First Run Setup](First-Run-Configuration-Items)** - Configure your church details
-2. **[Features Overview](Features)** - Learn what ChurchCRM can do
-3. **[User Documentation](User-Docs)** - Detailed guides for each feature
+1. **[First Run Setup](https://docs.churchcrm.io/docs/getting-started/first-run)** — Configure your church details
+2. **[Features Overview](https://docs.churchcrm.io/docs/getting-started/features-overview)** — Learn what ChurchCRM can do
+3. **[User Guide](https://docs.churchcrm.io/docs/user-guide)** — Detailed guides for each feature
 
 ### Need Help?
-- 💬 **[GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** - Ask the community (most active)
-- 🐛 **[Report Issues](Reporting-Issues)** - Found a bug? Let us know
-- ❓ **[FAQs](FAQs)** - Frequently asked questions
-- 🔧 **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- 💬 **[GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** — Ask the community (most active)
+- 🐛 **[Report Issues](https://docs.churchcrm.io/docs/administration/reporting-issues)** — Found a bug? Let us know
+- ❓ **[FAQs](https://docs.churchcrm.io/docs/administration/faqs)** — Frequently asked questions
+- 🔧 **[Troubleshooting](https://docs.churchcrm.io/docs/administration/troubleshooting)** — Common issues and solutions
 
 ---
 
@@ -71,30 +90,29 @@ The application is built around **people, families, and groups**. After you succ
 ### Initial Configuration
 1. Enter your **Church Details**: Church name, address, phone, and email (Report Settings)
 2. Plan your setup:
-   - Which **[groups](Groups)** will you use?
-   - What **[custom fields](Custom-Fields)** do you need?
-   - Who needs **[access](Users)** to different features?
-   - Who manages **[finances](Finances)**?
+   - Which **[groups](https://docs.churchcrm.io/docs/user-guide/groups)** will you use?
+   - What **[custom fields](https://docs.churchcrm.io/docs/user-guide/custom-fields)** do you need?
+   - Who needs **[access](https://docs.churchcrm.io/docs/administration/users)** to different features?
+   - Who manages **[finances](https://docs.churchcrm.io/docs/user-guide/finances)**?
 
 ### Getting Comfortable
-- Explore the **[Features Overview](Features)** to learn what's available
-- Read **[User Documentation](User-Docs)** for specific feature guides
-- Start with your **[people](Persons)** and **[families](Families)** data
-- Configure **[groups](Groups)** for your organization structure
+- Explore the **[Features Overview](https://docs.churchcrm.io/docs/getting-started/features-overview)** to learn what's available
+- Read the **[User Guide](https://docs.churchcrm.io/docs/user-guide)** for specific feature guides
+- Start with your **[people](https://docs.churchcrm.io/docs/user-guide/persons)** and **[families](https://docs.churchcrm.io/docs/user-guide/families)** data
+- Configure **[groups](https://docs.churchcrm.io/docs/user-guide/groups)** for your organization structure
 
 ---
 
 ## 🌐 Localization
 ChurchCRM supports multiple languages. See:
-- **[Localization Overview](Localization)** - How translations work
-- **[For Translators](Localization-For-Translators)** - Help translate ChurchCRM
-- **[Server Locale Requirements](Server-Locale-Requirements)** - System configuration for translations
+- **[Localization](https://docs.churchcrm.io/docs/administration/localization)** (docs) — How translations work and server configuration
+- **[For Translators](Localization-For-Translators)** (wiki) — Contributing translations
 
 ---
 
 ## Test the System Before Importing Real Data
 
-- Test the system before you import real data: [Importing Demo Data via Admin Pages](Importing-Demo-Data.md)
+- Test the system before you import real data: [Importing Demo Data via Admin Pages](Importing-Demo-Data)
  
 
 ---
