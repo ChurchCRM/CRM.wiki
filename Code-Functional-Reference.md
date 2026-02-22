@@ -38,7 +38,7 @@ $rawSql = (new BookQuery)::create()->filterById(25)->toString();
 
 ### Changes to the Database Schema
 
-Any change to the database schema must increment the _minor_ revision number by one. (i.e: 2.x.0.).
+Any change to the database schema must increment the _minor_ revision number by one. (e.g. 6.x.0.).
 
 Schema changes must be applied to:
 

@@ -439,4 +439,4 @@ A: The import uses database transactions where possible, but partial data may re
 ---
 
 **Last Updated**: February 16, 2026  
-**ChurchCRM Version**: 5.x and later
+**ChurchCRM Version**: 6.x and later
