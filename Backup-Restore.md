@@ -1,21 +1,7 @@
-# Backup / Restore
+# This page has moved
 
-In "General Settings | System Settings", modify the following values:
+This content has moved to the official documentation site.
 
-* **sEnableExternalBackupTarget**
-  If you enable the external backup target, the system will allow you to do automatic and manual backups to a remote location specified below.
+**→ [Backup & restore — docs.churchcrm.io](https://docs.churchcrm.io/docs/administration/backup-restore)**
 
-* **sExternalBackupType**
-  Presently ChurchCRM supports backing up to the local filesystem, and to a WebDAV share. Enter either "Local" or "WebDAV" in this box.
-
-* **sExternalBackupEndpoint**
-  Enter either the local path, or the WebDAV URL here. HTTPS is preferred for WebDAV.
-
-* **sExternalBackupUsername**
-  If using WebDAV, enter the WebDAV username here.
-
-* **sExternalBackupPassword**
-  If using WebDAV, enter the WebDAV password here.
-
-* **sExternalBackupAutoInterval**
-  If you'd like backups to occur automatically, enter the interval (in hours) at which you would like an automatic backup to take place. ChurchCRM does not rotate backup files. ChurchCRM evaluates whether to make a backup with each page request, so the interval between backups is not guaranteed.
+All user and administrator manuals are now at **[docs.churchcrm.io](https://docs.churchcrm.io)**. For a full list of wiki → docs mappings, see [Documentation Links](Documentation-Links).

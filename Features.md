@@ -1,30 +1,7 @@
-## Core Features
+# This page has moved
 
-* Congregation Management
-    * [Families](Families)
-    * [Persons](Persons)
-    * Self Registration
-    * Online Verification
-    * [Notes](Notes)
-    * [Properties](Properties)
-* [Finances](Finances)
-    * Donations
-    * Envelope
-    * Deposits
-* [Events](Events)
-* [Groups](Groups)
-* Sunday School
-* Calendar
-* [Fundraiser](Fundraiser)
-* [Reports and Queries](Reports-and-Queries)
-* [Volunteers](Volunteers)
-* [Data Import / Export](Data-Import)
-* [Backup / Restore](Backup-Restore)
-* [Localization](Localization)
-* [User Management](Users)
+This content has moved to the official documentation site.
 
-# External Integration
+**→ [Features overview — docs.churchcrm.io](https://docs.churchcrm.io/docs/getting-started/features-overview)**
 
-* [Email](Email)
-  * [Mailchimp](http://mailchimp.com)
-* [Gravatar](http://gravatar.com)
+All user and administrator manuals are now at **[docs.churchcrm.io](https://docs.churchcrm.io)**. For a full list of wiki → docs mappings, see [Documentation Links](Documentation-Links).
