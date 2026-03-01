@@ -10,12 +10,11 @@
 
 ## API Docs
 
-- Please see [Postman](https://www.getpostman.com)
-- Import our [Postman scripts](https://github.com/ChurchCRM/CRM/tree/master/postman)
-  - Import Env
-    - Local Docker Environment (for development)
-    - demo.churchcrm.io (stable release version)
-  - Import the API collections
+Full interactive API reference is available at **[docs.churchcrm.io → API Reference](https://docs.churchcrm.io/api/public)**.
+
+Raw OpenAPI specs (importable into Insomnia, Bruno, Postman, etc.):
+- Public API: `https://raw.githubusercontent.com/ChurchCRM/CRM/master/openapi/public-api.yaml`
+- Private API: `https://raw.githubusercontent.com/ChurchCRM/CRM/master/openapi/private-api.yaml`
 
 ## 3rd Party Software
 

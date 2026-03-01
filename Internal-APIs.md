@@ -1,109 +1,30 @@
-# Internal APIs
+# API Reference
 
-ChurchCRM leverages Slim 2.6.2 to provide REST access to the data elements.
+ChurchCRM provides a REST API built on Slim 4. Full interactive documentation is available at:
 
-Please see the [Postman collections and Dev Env settings](https://github.com/ChurchCRM/CRM/tree/master/postman).
+**[docs.churchcrm.io → API Reference](https://docs.churchcrm.io/api/public)**
 
-## Families
+## Two specs
 
-* [POST]  /api/families/:familyId/activate/:status
-  * Update the family status to activated or deactivated with :familyId and :status true/false. Pass true to activate and false to deactivate.
+| Spec | Endpoints | Auth |
+|---|---|---|
+| [Public API](https://docs.churchcrm.io/api/public) | Login, registration, public calendar, country/state lookups | None |
+| [Private API](https://docs.churchcrm.io/api/private) | People, families, groups, finance, events, system admin, kiosk, plugins | `x-api-key` header |
 
-## Groups
+## Getting an API key
 
-* [POST] /api/groups
-  * Post Data options:
+1. Log in to ChurchCRM
+2. Go to your **Profile → API Key**
+3. Copy or generate a new key
+4. Pass it as the `x-api-key` request header
 
-  ```json
-    {
-      'groupName':"groupName",
-      'isSundaySchool':[true|false]
-    }
-  ```
+You can also obtain a key programmatically via `POST /api/public/user/login`.
 
-  * if `isSundaySchool` is specified, the group will be marked as a Sunday School class, and the `Teacher` and `Student` roles will be created.
+## OpenAPI specs
 
-* [POST] /api/groups/:groupID/removeuser/:userID
-  * Removes the user with ID :userID from group with ID :groupID
+The raw YAML specs (for importing into tools like Insomnia, Bruno, or Postman) are published alongside the source:
 
-* [POST] /api/groups/:groupID/adduser/:userID
-  * Adds the user with ID :userID to the group with ID :groupID
+- Public: `https://raw.githubusercontent.com/ChurchCRM/CRM/master/openapi/public-api.yaml`
+- Private: `https://raw.githubusercontent.com/ChurchCRM/CRM/master/openapi/private-api.yaml`
 
-* [DELETE] /api/groups/:groupID
-  * Deletes the group with ID :groupID
-
-* [GET] /api/groups/:groupID
-  * Returns a JSON objecte representing the group with ID :groupID
-
-* [POST] /api/groups/:groupID/roles/:roleID
-  * Alters the role with ID :roleID for group with ID :groupID/adduser/
-  * Requires JSON with either "groupRoleName", or "groupRoleOrder" properties set
-
-* [DELETE] /api/groups/:groupID/roles/:roleID
-  * Deletes the specified roleID in the group
-
-* [POST]  /api/groups/:groupID/defaultRole
-  * Sets the default role fo the group with ID :groupID
-  * Requres JSON in the POST body with the "roleID"  property set
-
-* [POST] /api/groups/:groupID/roles/
-  * Creates a new group role for group with ID :groupID
-  * requires JSON in the POST body with roleName set to the new role's name
-
-* [POST] /api/groups/:groupID/userRole/:userID
-  * Sets the role of a user in a group
-  * requires JSON in the POST body with roleID set to the ID of the user's role in the specified group
-* [POST]  /api/:groupID/setGroupSpecificPropertyStatus
-  * requires JSON property GroupSpecificPropertyStatus either true or false
-* [POST]  /api/:groupID/settings/active/{true/false}
-  * sets the status to true or false
-* [POST]  /api/:groupID/settings/email/export/{true/false}
-  * sets the email export status to true or false
-
-## Deposits
-
-* [GET] /
-  * Returns all deposits
-
-* [POST] /
-  * Creates a new deposit
-  * Requires JSON body with properties: depositType, depositComment, depositDate
-
-* [GET] /:id
-  * Returns the deposit with the selected ID
-
-* [POST]  /:id
-  * Updates the deposit
-  * requires JSON body with properties: depositType, depositComment, depositDate, depositClosed
-
-* [GET] /:id/ofx
-  * Returns an OFX file representing the requested deposit
-
-* [GET] /:id/pdf
-  * Returns a PDF file representing the requested deposit
-
-* [GET]  /:id/csv
-  * Returns a CSV file representing the requested deposit
-
-* [DELETE] /:id
-  * Deletes the selected deposit
-
-* [GET] /:id/payments
-  * Returns all payments associated with the supplied deposit ID
-
-## Payments
-
-* [GET] /
-  * Returns all payments
-
-* [POST] /
-  * Posts a new payment. Validates the input
-
-* [GET] /:id
-  * Gets the specified payment by ID
-
-* [GET] /byFamily/:familyID(/:fyid)
-  * Gets all payments be family, and optionally by the fiscal year ID
-
-* [DELETE] /:groupKey
-  * Deleted the payment with the specified GroupKey
+> **Note:** The Postman collections previously stored in `postman/` have been removed. The OpenAPI specs above replace them and are always up-to-date.
