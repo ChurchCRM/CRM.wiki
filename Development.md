@@ -29,7 +29,7 @@ Welcome to ChurchCRM development! This guide will help you set up a complete dev
 6. Access the app at http://localhost (login: admin/changeme)
 
 **What's automatically installed:**
-- ✅ PHP 8.2+
+- ✅ PHP 8.4+
 - ✅ Node.js 22 with all dependencies
 - ✅ Git & Git LFS
 - ✅ Docker support
@@ -65,7 +65,9 @@ If you need to develop outside containers, follow these steps:
 ### Prerequisites (Manual Setup Only)
 
 1. **Git**: [Installation guide](https://github.com/git-guides/install-git)
-2. **PHP 8.2+**: See [System Requirements](ChurchCRM-Application-Platform-Prerequisites#php-82-or-higher)
+2. **PHP 8.4+** with extensions: `bcmath`, `curl`, `gd`, `gettext`, `iconv`, `mbstring`, `mysqli`, `pdo_mysql`, `sodium`, `zip`, `zlib` and core Composer extensions: `fileinfo`, `filter`, `session`, `PDO` (usually enabled by default)
+   - Ubuntu/Debian example: `sudo apt-get install php php-bcmath php-curl php-gd php-gettext php-mbstring php-mysql php-sodium php-zip`
+   - Note: Package names may vary by distribution. PHP and Composer are required locally only for the manual build step (`npm run deploy`). Codespaces/Dev Containers handle PHP inside Docker automatically.
 3. **Node.js 22+**: [nodejs.org](https://nodejs.org/en/download/)
 4. **Composer**: [getcomposer.org](https://getcomposer.org/download/)
 5. **Docker** (optional, needed for testing):
