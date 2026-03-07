@@ -62,7 +62,7 @@
   * [Kiosk Devices](https://docs.churchcrm.io/user-guide/kiosk-devices)
   * [Properties](https://docs.churchcrm.io/user-guide/properties)
   * [SSL/HTTPS](https://docs.churchcrm.io/installation/ssl-https)
-  * [Secret Keys (2FA)](https://docs.churchcrm.io/administration/secret-keys)
+  * [Two-Factor Authentication (2FA)](https://docs.churchcrm.io/administration/secret-keys)
   * [Server Locale Requirements](Server-Locale-Requirements)
 * **Troubleshooting**
   * [Troubleshooting](https://docs.churchcrm.io/administration/troubleshooting)
