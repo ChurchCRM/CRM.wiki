@@ -2,6 +2,8 @@
 
 ChurchCRM provides a complete Docker-based development environment that includes all necessary services and tools for developing and testing ChurchCRM.
 
+Also available as a published docs page: https://docs.churchcrm.io/administration/Docker
+
 ## Quick Start
 
 ### Prerequisites
