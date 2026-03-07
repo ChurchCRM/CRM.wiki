@@ -122,6 +122,17 @@ If some parts of the UI are translated and others are not, check both systems:
    - Verify `src/locale/i18n/<locale>.json` exists and contains translated keys.
    - Check file permissions on `src/locale/i18n` and `locale/terms` so the web user can read them.
 
+   ## Verify via Admin Debug Page
+
+   You can quickly confirm what the server supports using the built-in Debug page:
+
+   1. Log in as an administrator.
+   2. Go to **Admin** → **System** → **Debug** (`/admin/system/debug`).
+   3. Open the **Locale Support** card. It shows a summary (`System Locale Support`) and a table of ChurchCRM-supported locales with a **System** column indicating whether each locale is installed on the server (`Yes`/`No`).
+   4. If your desired locale shows **No**, install the OS locale (see "Install Locales" above) and then reload the Debug page after restarting the webserver/PHP-FPM.
+
+   This page also surfaces timezone and PHP configuration information that can help with localization troubleshooting.
+
 ### Verify PHP gettext extension
 
 ```bash
