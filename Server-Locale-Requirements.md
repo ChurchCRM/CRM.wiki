@@ -1,296 +1,155 @@
 # Server Locale Requirements
 
-## Overview
+ChurchCRM uses **GNU gettext** for internationalization and translation support. For translations to work, the **server operating system must have the required locales installed**. This is a system-level requirement configured outside ChurchCRM.
 
-ChurchCRM uses **GNU gettext** for internationalization and translation support. For translations to work properly, the **server operating system must have the required locales installed and enabled**. This is a critical system-level requirement that must be configured before ChurchCRM's multilingual features will function.
+## System vs User Localization
+
+- **System-wide (server) locale:** The server default locale is used for unauthenticated users, background jobs, and when PHP calls `setlocale()` during page rendering. This is the locale that GNU `gettext` relies on to load `.mo` files for server-rendered strings.
+- **User locale override:** Logged-in users can set a preferred language in their profile. When present, the user preference overrides the system default for that user session and UI rendering.
+- **Client-side (JS) vs server-side (PHP):** ChurchCRM uses two localization systems: PHP/Gettext for server-rendered strings and JavaScript/i18next (or compiled JSON files) for client-side UI. Both must be present and kept in sync to avoid partially translated pages.
+
+Precedence: User preference → System default → Browser/Accept-Language → Super-base (English).
 
 ## Why Server Locales Are Required
 
-The PHP `gettext` extension relies on the operating system's locale libraries (specifically `libc` on Linux) to perform translations. When you select a language in ChurchCRM:
+The PHP `gettext` extension uses the operating system's locale libraries. When you select a language in ChurchCRM:
 
-1. ChurchCRM calls PHP's `setlocale()` function with the selected language code
-2. PHP's gettext extension looks for the locale on the system
+1. ChurchCRM calls PHP's `setlocale()` with the selected language code
+2. PHP gettext looks for that locale on the system
 3. If the locale is **not installed**, gettext silently falls back to English
-4. Translation files (`.mo` files) are only loaded if the system locale exists
+4. Translation files (`.mo`) are only loaded if the system locale exists
 
-**Important**: Simply having translation files (`.po` and `.mo`) in ChurchCRM is **not enough**. The system must have the locale enabled.
+:::important Not enough to have .po/.mo files
+Translation files in ChurchCRM are not sufficient. The system must have the locale installed.
+:::
 
-## How to Check If Locales Are Installed
+## Check Installed Locales
 
-### On Linux (Debian/Ubuntu)
+### Debian/Ubuntu
 
 ```bash
-# List all installed locales
 locale -a
-
-# Check if a specific locale is installed (e.g., Spanish)
 locale -a | grep es_ES
 ```
 
-### On Linux (Rocky Linux/RHEL/CentOS)
+### Rocky Linux / RHEL / CentOS
 
 ```bash
-# List all installed locales
 localectl list-locales
-
-# Check if a specific locale is installed (e.g., Spanish)
 localectl list-locales | grep es_ES
 ```
 
-### Common Locale Naming
+## Install Locales
 
-ChurchCRM uses standard locale codes in the format `language_COUNTRY`:
-
-- **Spanish**: `es_ES`
-- **French**: `fr_FR`
-- **German**: `de_DE`
-- **Portuguese (Brazil)**: `pt_BR`
-- **Chinese (Simplified)**: `zh_CN`
-- **Japanese**: `ja_JP`
-- **Russian**: `ru_RU`
-
-For a complete list of supported locales, see `src/locale/locales.json` in the ChurchCRM codebase.
-
-## How to Install Locales
-
-### On Debian/Ubuntu Systems
-
-Use the `locale-gen` command to generate and install locales:
+### Debian/Ubuntu
 
 ```bash
-# Install a specific locale (e.g., Spanish)
+# Install specific locale (e.g., Spanish)
 sudo locale-gen es_ES.UTF-8
 
-# Install multiple locales
-sudo locale-gen es_ES.UTF-8
-sudo locale-gen fr_FR.UTF-8
-sudo locale-gen de_DE.UTF-8
-sudo locale-gen pt_BR.UTF-8
-
-# Update the locale cache
+# Multiple locales
+sudo locale-gen es_ES.UTF-8 fr_FR.UTF-8 de_DE.UTF-8
 sudo update-locale
 ```
 
-**Alternative Method (Debian/Ubuntu)**:
+**Alternative** — edit `/etc/locale.gen`, uncomment the locales you need, then run `sudo locale-gen`.
+
+### Rocky Linux / RHEL / CentOS
 
 ```bash
-# Edit the locale configuration file
-sudo nano /etc/locale.gen
-
-# Uncomment the locales you need (e.g., es_ES.UTF-8 UTF-8)
-# Save and exit
-
-# Generate the uncommented locales
-sudo locale-gen
-```
-
-### On Rocky Linux/RHEL/CentOS Systems
-
-```bash
-# Install the language pack (e.g., Spanish)
+# Install language pack (e.g., Spanish)
 sudo dnf install glibc-langpack-es
 
-# Install multiple language packs
+# Multiple packs
 sudo dnf install glibc-langpack-es glibc-langpack-fr glibc-langpack-de
-
-# Set system locale if needed
-sudo localectl set-locale LANG=es_ES.UTF-8
 ```
 
-### On macOS (for Development)
+### Common Language Packs
 
-macOS typically has most locales pre-installed. To verify:
+| Language | Debian/Ubuntu | Rocky/RHEL |
+|----------|---|---|
+| Spanish | `locale-gen es_ES.UTF-8` | `dnf install glibc-langpack-es` |
+| French | `locale-gen fr_FR.UTF-8` | `dnf install glibc-langpack-fr` |
+| German | `locale-gen de_DE.UTF-8` | `dnf install glibc-langpack-de` |
+| Portuguese (Brazil) | `locale-gen pt_BR.UTF-8` | `dnf install glibc-langpack-pt` |
+| Chinese | `locale-gen zh_CN.UTF-8` | `dnf install glibc-langpack-zh` |
+| Japanese | `locale-gen ja_JP.UTF-8` | `dnf install glibc-langpack-ja` |
 
-```bash
-# List available locales
-locale -a
+## Enable in ChurchCRM
 
-# Most locales should be available by default
-```
+After installing system locales:
 
-### Common Language Packs by Distribution
-
-**Ubuntu/Debian**:
-```bash
-sudo locale-gen es_ES.UTF-8      # Spanish
-sudo locale-gen fr_FR.UTF-8      # French
-sudo locale-gen de_DE.UTF-8      # German
-sudo locale-gen pt_BR.UTF-8      # Portuguese (Brazil)
-sudo locale-gen zh_CN.UTF-8      # Chinese (Simplified)
-sudo locale-gen ja_JP.UTF-8      # Japanese
-sudo locale-gen ru_RU.UTF-8      # Russian
-sudo locale-gen ar_SA.UTF-8      # Arabic
-sudo locale-gen hi_IN.UTF-8      # Hindi
-```
-
-**Rocky Linux/RHEL/CentOS**:
-```bash
-sudo dnf install glibc-langpack-es    # Spanish
-sudo dnf install glibc-langpack-fr    # French
-sudo dnf install glibc-langpack-de    # German
-sudo dnf install glibc-langpack-pt    # Portuguese
-sudo dnf install glibc-langpack-zh    # Chinese
-sudo dnf install glibc-langpack-ja    # Japanese
-sudo dnf install glibc-langpack-ru    # Russian
-sudo dnf install glibc-langpack-ar    # Arabic
-sudo dnf install glibc-langpack-hi    # Hindi
-```
-
-## Enabling Localization in ChurchCRM
-
-After installing the required system locales:
-
-1. **Log in to ChurchCRM** as an administrator
-2. Navigate to **Admin** → **Edit General Settings**
-3. Click the **Settings** tab
-4. Select **System Settings**
-5. Click the **Localization** tab
-6. Change `sLanguage` to your desired language from the dropdown
-7. Click **Save Changes**
-
-ChurchCRM will now use the selected language for the user interface.
+1. Log in as administrator
+2. Go to **Admin** → **Edit General Settings**
+3. Open the **Localization** (or **System Settings** → **Localization**) tab
+4. Set **Language** to the desired locale
+5. Save
 
 ## Troubleshooting
 
-### Translations Not Appearing
+### Translations not appearing
 
-If you've selected a language but the interface still appears in English:
-
-1. **Verify the system locale is installed**:
+1. Verify the locale is installed: `locale -a | grep <locale>`
+2. Install the missing locale (see above)
+3. Restart the web server:
    ```bash
-   locale -a | grep <your_locale>
+   sudo systemctl restart apache2   # or httpd
+   # or for PHP-FPM + nginx:
+   sudo systemctl restart php-fpm nginx
    ```
-   
-2. **Install the missing locale** using the commands above
+4. Clear browser cache and reload ChurchCRM
 
-3. **Restart the web server** after installing locales:
-   ```bash
-   # Apache
-   sudo systemctl restart apache2
-   # or
-   sudo systemctl restart httpd
-   
-   # nginx + PHP-FPM
-   sudo systemctl restart php-fpm
-   sudo systemctl restart nginx
-   ```
+### Debugging partial localization (PHP vs JS)
 
-4. **Clear browser cache** and reload ChurchCRM
+If some parts of the UI are translated and others are not, check both systems:
 
-5. **Check ChurchCRM logs** in Admin → System Logs for locale-related errors
+1. PHP / Gettext
+   - Confirm `.mo` files exist under `locale/LC_MESSAGES/messages.mo` (or your configured textdomain path).
+   - Verify the active locale via a small PHP test page that calls `setlocale(LC_ALL, 0)` and prints the result.
+   - Ensure PHP's `gettext` extension is installed (`php -m | grep gettext`) and that the server has the matching system locale installed.
 
-### Verify PHP Gettext Extension
+2. JavaScript / i18next (client)
+   - Ensure the compiled JSON files exist in `src/locale/i18n/` (or `src/locale/textdomain` depending on your build).
+   - Open the browser devtools Network tab and confirm the i18n JSON file for the chosen locale is being fetched (200 OK). If missing, your build step may not have produced the file.
+   - Check the console for i18next errors or missing-key fallbacks.
 
-Ensure the `gettext` PHP extension is installed:
+3. Synchronization
+   - Run the localization build and download pipeline locally: `npm run locale:build` → upload `.po` files to POEditor → `npm run locale:download` to fetch both approved translations and missing-term batches.
+   - If server pages (PHP) remain English while client UI is translated, the server locale is likely missing; install the OS locale and restart the webserver / PHP-FPM.
+
+4. Quick checks
+   - Confirm user locale setting in Admin → Edit General Settings (and user profile preference).
+   - Verify `src/locale/i18n/<locale>.json` exists and contains translated keys.
+   - Check file permissions on `src/locale/i18n` and `locale/terms` so the web user can read them.
+
+### Verify PHP gettext extension
 
 ```bash
-# Check if gettext is enabled
 php -m | grep gettext
-
-# Install if missing (Ubuntu/Debian)
-sudo apt-get install php-gettext
-
-# Install if missing (Rocky Linux/RHEL)
-sudo dnf install php-gettext
-
-# Restart web server after installation
-sudo systemctl restart apache2
+# Install if missing: apt install php-gettext  or  dnf install php-gettext
 ```
 
-### Check Translation Files
+## Requesting locale installation from your hosting provider
 
-Verify that ChurchCRM has the compiled translation files:
+If you use shared hosting or a managed platform and cannot install locales yourself, share this message with your hosting provider:
 
-```bash
-# From ChurchCRM root directory
-find src/locale/textdomain -name "*.mo"
+---
 
-# Should show files like:
-# src/locale/textdomain/es_ES/LC_MESSAGES/messages.mo
-# src/locale/textdomain/fr_FR/LC_MESSAGES/messages.mo
-```
+Subject: Request to install system locales and PHP i18n support for ChurchCRM
 
-If `.mo` files are missing, run the locale download command (requires development environment):
+Hello,
 
-```bash
-npm run locale:download
-```
+We are running ChurchCRM (a PHP application) and need the following server-side localization support so translations work correctly for our users:
 
-## Best Practices
+- Install the requested system locales (UTF-8 variants). Example locales we need: `en_US.UTF-8`, `en_GB.UTF-8`, `es_ES.UTF-8`, `fr_FR.UTF-8`, `de_DE.UTF-8`, `pt_BR.UTF-8`, `zh_CN.UTF-8`, `zh_TW.UTF-8`. Please install the relevant locales for our target audience.
+- On Debian/Ubuntu: run `locale-gen <locale>` and `update-locale` or uncomment and run `sudo locale-gen` for required entries.
+- On RHEL/CentOS/Rocky: install language packs, e.g. `sudo dnf install glibc-langpack-es glibc-langpack-fr`.
+- Ensure UTF-8 variants are available (e.g., `es_ES.UTF-8`) rather than legacy encodings.
+- Restart the webserver and PHP-FPM after installation.
+- Please confirm PHP has the `gettext` extension enabled (and `intl` if available). You can check with `php -m | grep gettext` and `php -m | grep intl` and enable packages if missing.
 
-### For Production Servers
+Why this is needed: PHP's `gettext` reads system locale data to load translation files (`.mo`). Without the system locales installed, ChurchCRM will silently fall back to English even if translation files are present.
 
-1. **Install all locales you plan to support** when setting up the server
-2. **Use UTF-8 encoding** for all locales (e.g., `es_ES.UTF-8` not `es_ES`)
-3. **Restart the web server** after installing new locales
-4. **Test each language** after enabling it in ChurchCRM
-5. **Monitor logs** for locale-related warnings
+Thank you — please respond with confirmation and the list of locales you installed.
 
-### For Shared Hosting
-
-If you're on shared hosting (cPanel, Plesk, etc.):
-
-1. **Contact your hosting provider** to request locale installation
-2. Most providers have common locales (es_ES, fr_FR, de_DE) pre-installed
-3. Verify available locales with your hosting support
-4. If locales cannot be installed, choose hosting that supports your required languages
-
-### For Docker/Container Deployments
-
-In your `Dockerfile`, install required locales. ChurchCRM's setup wizard will detect which locales are available on the system:
-
-```dockerfile
-# Debian/Ubuntu base - Install specific locales
-RUN apt-get update && apt-get install -y locales && \
-    locale-gen es_ES.UTF-8 && \
-    locale-gen fr_FR.UTF-8 && \
-    locale-gen de_DE.UTF-8 && \
-    locale-gen pt_BR.UTF-8 && \
-    locale-gen zh_CN.UTF-8 && \
-    update-locale
-
-# Or install all locales (larger image size)
-RUN apt-get update && apt-get install -y locales-all
-```
-
-**Note**: ChurchCRM automatically detects available system locales during setup and shows their availability status. The setup wizard runs `locale -a` or uses `setlocale()` to check which locales are installed.
-
-## Common Locale Issues
-
-### Issue: "Locale Not Supported" Error
-
-**Symptom**: PHP error like "locale 'es_ES' not supported by C library"
-
-**Solution**: Install the locale on the system using `locale-gen` or `dnf install glibc-langpack-*`
-
-### Issue: Translations Work on Development but Not Production
-
-**Symptom**: Translations work locally but fail on production server
-
-**Solution**: Production server likely missing the locale. Install it using the commands for your distribution above.
-
-### Issue: Some Strings Translated, Others Not
-
-**Symptom**: Partial translations appear
-
-**Possible Causes**:
-1. Translation file incomplete (check POEditor translation progress)
-2. Some strings not yet extracted for translation
-3. Cache issue (clear browser cache)
-
-**Solution**: Run `npm run locale:audit` to check translation completeness
-
-## Additional Resources
-
-- **External Guide**: [How to Change Locale in Linux](http://www.shellhacks.com/en/HowTo-Change-Locale-Language-and-Character-Set-in-Linux)
-- **ChurchCRM Localization Overview**: [Localization](Localization)
-- **For Developers**: [Localization For Developers](Localization-For-Developers)
-- **For Translators**: [Localization For Translators](Localization-For-Translators)
-- **System Prerequisites**: [ChurchCRM Application Platform Prerequisites](ChurchCRM-Application-Platform-Prerequisites)
-- **Self-Hosting Setup**: [Self-Hosting on Linux](Self-Hosting-on-Linux)
-
-## See Also
-
-- [Installation](Installation)
-- [First Run Configuration Items](First-Run-Configuration-Items)
-- [Troubleshooting](Troubleshooting)
+---
