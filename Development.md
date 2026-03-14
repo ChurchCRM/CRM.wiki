@@ -311,7 +311,7 @@ Follow **AdminLTE** design principles:
 
 ### Before Starting
 1. Read the [Contributing Guide](Contributing)
-2. Join the developer chat at [Matrix](https://gitter.im/ChurchCRM/CRM)
+2. Join the developer chat at [Discord](https://discord.gg/tuWyFzj3Nj)
 3. Look for [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) labels
 
 ### Development Process
@@ -456,7 +456,7 @@ Before submitting your PR, verify:
 - **[500 Error Solutions](500-Error)** - Server error troubleshooting
 
 #### Community Support
-- **[Matrix Chat](https://gitter.im/ChurchCRM/CRM)** - Real-time developer discussions and questions
+- **[Discord Chat](https://discord.gg/tuWyFzj3Nj)** - Real-time developer discussions and questions
 - **[GitHub Issues](https://github.com/ChurchCRM/CRM/issues)** - Report bugs, request features, or ask technical questions
 - **[GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** - General questions and community support
 
@@ -508,7 +508,7 @@ grunt compress
 - [Cypress Testing](https://docs.cypress.io/)
 
 ### Community
-- [Matrix Chat](https://gitter.im/ChurchCRM/CRM) - Developer discussions
+- [Discord Chat](https://discord.gg/tuWyFzj3Nj) - Developer discussions
 - [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) - Bug reports and feature requests
 - [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) - General questions
 

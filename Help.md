@@ -52,7 +52,7 @@ Our community is most active on GitHub Discussions. Choose your category:
 
 ### Chat with Developers
 Join our real-time developer chat:
-- **Gitter**: [ChurchCRM Developer Chat](https://gitter.im/ChurchCRM/CRM)
+- **Discord**: [ChurchCRM Developer Chat](https://discord.gg/tuWyFzj3Nj)
 - **Best for:** Quick questions, debugging help, discussion with the team
 
 ### Report Issues on GitHub
