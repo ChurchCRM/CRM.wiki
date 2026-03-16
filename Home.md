@@ -21,6 +21,12 @@
 
 ChurchCRM is a free, open-source, web-based church management system that helps churches manage their congregations effectively. It runs on any LAMP stack (Linux, Apache, MySQL, PHP) and is mobile-friendly.
 
+### Our Mission
+
+ChurchCRM exists to serve the Church — every congregation, in every country, in every language. We believe that God's people deserve world-class tools without the burden of licensing fees, vendor lock-in, or data ownership concerns. This software is our ministry: open-source, community-built, freely given.
+
+Our goal is to make ChurchCRM the most discoverable, trusted, and beloved free church management software in the world.
+
 ### Key Features
 - 👥 **People & Families** — Manage member profiles, families, and classifications
 - 📅 **Events & Groups** — Track attendance, manage groups, and organize events
