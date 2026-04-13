@@ -25,8 +25,10 @@ Use this table to find the docs equivalent of a wiki page. All links point to **
 |-----------|----------|
 | [Installation](Installation) | [docs.churchcrm.io/installation](https://docs.churchcrm.io/installation) |
 | [ChurchCRM Application Platform Prerequisites](ChurchCRM-Application-Platform-Prerequisites) | [docs.churchcrm.io/installation/system-requirements](https://docs.churchcrm.io/installation/system-requirements) |
-| [Self-Hosting on Linux](Self-Hosting-on-Linux) | [docs.churchcrm.io/installation/self-hosted-linux](https://docs.churchcrm.io/installation/self-hosted-linux) |
+| [Self-Hosting on Linux](Self-Hosting-on-Linux) | [docs.churchcrm.io/installation/rocky-linux](https://docs.churchcrm.io/installation/rocky-linux) |
 | [Self‐Hosted on Rocky Linux](Self‐Hosted-on-RockyLinux) | [docs.churchcrm.io/installation/rocky-linux](https://docs.churchcrm.io/installation/rocky-linux) |
+| *(new)* Ubuntu / Debian install | [docs.churchcrm.io/installation/ubuntu](https://docs.churchcrm.io/installation/ubuntu) |
+| *(new)* One-click install (Softaculous) | [docs.churchcrm.io/installation/softaculous](https://docs.churchcrm.io/installation/softaculous) |
 | [Installing ChurchCRM in cPanel shared hosting](Installing-ChurchCRM-in-cPanel-shared-hosting) | [docs.churchcrm.io/installation/cpanel-shared-hosting](https://docs.churchcrm.io/installation/cpanel-shared-hosting) |
 | [Installing LAMP and ChurchCRM on Azure](Installing-LAMP-and-ChurchCRM-on-Azure) | [docs.churchcrm.io/installation/azure](https://docs.churchcrm.io/installation/azure) |
 | [SSL](SSL) | [docs.churchcrm.io/installation/ssl-https](https://docs.churchcrm.io/installation/ssl-https) |
@@ -67,6 +69,7 @@ Use this table to find the docs equivalent of a wiki page. All links point to **
 | [Users](Users) | [docs.churchcrm.io/administration/users](https://docs.churchcrm.io/administration/users) |
 | [Reset Password](Reset-Password) | [docs.churchcrm.io/administration/reset-password](https://docs.churchcrm.io/administration/reset-password) |
 | [Upgrade](Upgrade) | [docs.churchcrm.io/administration/upgrade](https://docs.churchcrm.io/administration/upgrade) |
+| [How to Manually Upgrade ChurchCRM](How-to-Manually-Upgrade-ChurchCRM) | [docs.churchcrm.io/administration/upgrade](https://docs.churchcrm.io/administration/upgrade) |
 | [Backup & Restore](Backup-Restore) | [docs.churchcrm.io/administration/backup-restore](https://docs.churchcrm.io/administration/backup-restore) |
 | [Rollback](Rollback) | [docs.churchcrm.io/administration/rollback](https://docs.churchcrm.io/administration/rollback) |
 | [File System Permissions](File-System-Permissions) | [docs.churchcrm.io/administration/file-system-permissions](https://docs.churchcrm.io/administration/file-system-permissions) |
@@ -104,7 +107,7 @@ The following remain in the wiki because they are aimed at contributors and deve
 - [Creating Community Plugins](Creating-Community-Plugins)
 - [Localization For Translators](Localization-For-Translators) — also see [docs: Localization](https://docs.churchcrm.io/administration/localization)
 - [Server Locale Requirements](Server-Locale-Requirements)
-- [Setting up Google Maps Integration](Setting-up-Google-Maps-Integration)
+- ~~Setting up Google Maps Integration~~ — removed; ChurchCRM now uses OpenStreetMap / Nominatim with no API key. See [Maps & Geocoding](https://docs.churchcrm.io/administration/maps-and-geocoding)
 - [GitHub Discussions Setup](GitHub-Discussions-Setup)
 - [Help](Help) — for community/support, see also [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)
 - [3rd Party Software](3rd-Party-Software)
