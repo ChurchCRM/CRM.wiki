@@ -667,7 +667,40 @@ Settings are stored in the `config_cfg` table with keys like:
 
 ## Using Hooks
 
-Hooks let you respond to events in ChurchCRM.
+Hooks let you respond to events in ChurchCRM. When an event occurs (a person is created, the menu is being built, etc.), ChurchCRM fires a hook and passes relevant data to all registered listeners.
+
+### How Hooks Dispatch
+
+When a hook fires, ChurchCRM calls `HookManager::doAction()` (for actions) or `HookManager::applyFilters()` (for filters) with the event name and parameters. All plugins that have registered listeners for that hook are notified. For example:
+
+**Person Creation Hook Dispatch** (when any person is saved via ORM):
+```php
+// In Person::postInsert() (fires on INSERT)
+HookManager::doAction(Hooks::PERSON_CREATED, $this);
+
+// Your plugin receives it:
+public function onPersonCreated($person): void
+{
+    // $person is the Person ORM object
+    echo "Person created: " . $person->getFullName();
+}
+```
+
+**Menu Building Hook Dispatch** (when the navigation menu is rendered):
+```php
+// In Menu::build()
+$menus = HookManager::applyFilters(Hooks::MENU_BUILDING, $menus);
+
+// Your plugin modifies it:
+public function onMenuBuilding(array $menus): array
+{
+    $menus[] = [
+        'label' => 'My Plugin',
+        'url' => '/plugins/my-plugin/dashboard',
+    ];
+    return $menus;
+}
+```
 
 ### Registering Hooks
 
@@ -688,41 +721,110 @@ public function boot(): void
 
 ### Hook Handlers
 
+Here are example handlers for the implemented hooks:
+
 ```php
-public function onPersonCreated($person): void
+/**
+ * Called when a person record is created
+ */
+public function onPersonCreated(\ChurchCRM\Person $person): void
 {
-    // $person is the Person model object
+    // $person is the Person ORM object with full data
+    $logger = \ChurchCRM\Utils\LoggerUtils::getAppLogger();
+    $logger->info('Person created: ' . $person->getFullName(), [
+        'personId' => $person->getId(),
+    ]);
+    
+    // Sync to external service
     $this->syncToExternalService($person);
 }
 
-public function onPersonUpdated($person, array $oldData): void
+/**
+ * Called when a person record is updated (after initial creation)
+ */
+public function onPersonUpdated(\ChurchCRM\Person $person, array $oldData): void
 {
-    // $oldData contains previous values
-    if ($oldData['email'] !== $person->getEmail()) {
+    // $oldData contains the previous column values as an associative array
+    // Use the oldData to detect what changed
+    if ($oldData['email_1'] !== $person->getEmail1()) {
         $this->updateEmailInExternalService($person);
     }
 }
 
-public function onDonationReceived($payment, $deposit): void
+/**
+ * Called when a family record is created
+ */
+public function onFamilyCreated(\ChurchCRM\Family $family): void
 {
-    // Send thank you email, update external system, etc.
-    $this->sendThankYouEmail($payment);
+    $this->registerFamilyWithService($family);
+}
+
+/**
+ * Called when a family record is updated (after initial creation)
+ */
+public function onFamilyUpdated(\ChurchCRM\Family $family, array $oldData): void
+{
+    if ($oldData['name'] !== $family->getName()) {
+        $this->updateFamilyNameInService($family);
+    }
+}
+
+/**
+ * Called during background timer jobs
+ * Register this hook in boot() to run periodic tasks
+ */
+public function onCronRun(): void
+{
+    // Run background work here (sync, cleanup, etc.)
+    $this->syncPendingRecords();
+    $this->cleanupExpiredData();
+}
+
+/**
+ * Called when the admin menu is being built
+ * This is a FILTER hook — you receive items and return modified items
+ */
+public function onMenuBuilding(array $menuItems): array
+{
+    $menuItems[] = [
+        'label' => gettext('My Plugin Dashboard'),
+        'url' => '/plugins/my-plugin/dashboard',
+        'icon' => 'fa-solid fa-plug',
+        'parent' => 'admin',
+    ];
+    return $menuItems;
 }
 ```
 
 ### Available Hooks
 
+Hooks fire at specific events in ChurchCRM. Register them in your `boot()` method using `HookManager::addAction()` for actions or `HookManager::applyFilters()` for filters.
+
+#### Implemented Hooks (currently active)
+
 | Hook Constant | Parameters | Description |
 |---------------|------------|-------------|
-| `PERSON_CREATED` | `$person` | After person record created |
-| `PERSON_UPDATED` | `$person, $oldData` | After person record updated |
-| `PERSON_DELETED` | `$personId, $personData` | After person deleted |
-| `FAMILY_CREATED` | `$family` | After family created |
-| `FAMILY_UPDATED` | `$family, $oldData` | After family updated |
-| `DONATION_RECEIVED` | `$payment, $deposit` | After donation recorded |
-| `GROUP_MEMBER_ADDED` | `$membership, $group, $person` | Person joined group |
-| `GROUP_MEMBER_REMOVED` | `$personId, $group` | Person left group |
-| `EVENT_CHECKIN` | `$person, $event` | Person checked into event |
+| `PERSON_CREATED` | `Person $person` | Fires after a person record is created via ORM |
+| `PERSON_UPDATED` | `Person $person, array $oldData` | Fires after a person is updated (excludes creation) |
+| `FAMILY_CREATED` | `Family $family` | Fires after a family record is created via ORM |
+| `FAMILY_UPDATED` | `Family $family, array $oldData` | Fires after a family is updated (excludes creation) |
+| `MENU_BUILDING` | `array $menuItems` (filter) | Allows plugins to register menu items dynamically |
+| `SYSTEM_CALENDARS_REGISTER` | `SystemCalendar[] $calendars` (filter) | Allows plugins to contribute custom calendars |
+| `CRON_RUN` | (none) | Fires during background timer jobs |
+
+#### Defined but Not Yet Implemented
+
+These hooks are available in `Hooks.php` but do not yet fire in the codebase. You may register listeners, but they won't be triggered until they're implemented:
+
+- `PERSON_DELETED` — planned for deletion tracking
+- `FAMILY_DELETED` — planned for deletion tracking
+- `EVENT_CREATED` — planned for event monitoring
+- `EVENT_CHECKIN` — planned for check-in tracking
+- `EVENT_CHECKOUT` — planned for check-out tracking
+- `DONATION_RECEIVED` — planned for donation monitoring
+- `DEPOSIT_CLOSED` — planned for deposit monitoring
+- `GROUP_MEMBER_ADDED` — planned for group membership events
+- `GROUP_MEMBER_REMOVED` — planned for group membership events
 
 ---
 
