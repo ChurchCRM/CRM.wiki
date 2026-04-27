@@ -57,7 +57,7 @@
   * [Rollback](https://docs.churchcrm.io/administration/rollback)
   * [File Permissions](https://docs.churchcrm.io/administration/file-system-permissions)
 * **Configuration**
-  * [Google Maps Setup](Setting-up-Google-Maps-Integration)
+  * [Maps & Geocoding](https://docs.churchcrm.io/administration/maps-and-geocoding)
   * [Geographic](https://docs.churchcrm.io/user-guide/geographic)
   * [Kiosk Devices](https://docs.churchcrm.io/user-guide/kiosk-devices)
   * [Properties](https://docs.churchcrm.io/user-guide/properties)

@@ -22,6 +22,10 @@ This guide walks you through creating a community plugin for ChurchCRM. Plugins 
 
 ## Overview
 
+> **Why plugins, not core edits?**
+> Any modification you make directly to ChurchCRM's source files (`src/`, `public/`, `locale/`, etc.) will be **overwritten** when you upgrade to a new release. The upgrade process replaces application files — there is no merge step. A community plugin lives outside the upgrade path and survives every release. If you want your customization to last, build it as a plugin.
+
+
 ChurchCRM uses a WordPress-style plugin architecture. Plugins can:
 
 - Add new pages and dashboards
@@ -628,8 +632,8 @@ require SystemURLs::getDocumentRoot() . '/Include/Footer.php';
 
 ### UI Guidelines
 
-- Use **Bootstrap 4.6.2** classes (not Bootstrap 5)
-- Use **AdminLTE** card components
+- Use **Bootstrap 5 and Tabler** components (see [Tabler-UI-Components](Tabler-UI-Components) for reference)
+- Use Tabler card components for consistent styling
 - Use `window.CRM.notify()` for notifications (not `alert()`)
 - Use `i18next.t()` for JavaScript translations
 - Use `gettext()` for PHP translations

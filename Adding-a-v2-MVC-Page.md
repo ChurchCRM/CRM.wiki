@@ -161,9 +161,9 @@ require SystemURLs::getDocumentRoot() . '/Include/Header.php';
 ?>
 
 <div class="card">
-    <div class="card-header bg-primary">
+    <div class="card-header">
         <h3 class="card-title">
-            <i class="fa-solid fa-images mr-2"></i>
+            <i class="ti ti-photo me-2"></i>
             <?= gettext('Photo Directory') ?>
         </h3>
     </div>
@@ -361,5 +361,5 @@ src/
 
 - [Propel ORM Documentation](http://propelorm.org/documentation/)
 - [Slim 4 Framework](https://www.slimframework.com/docs/v4/)
-- [Bootstrap 4.6.2](https://getbootstrap.com/docs/4.6/)
+- [Tabler Documentation](https://tabler.io/docs/) (Bootstrap 5 admin theme)
 - [ChurchCRM Copilot Instructions](.github/copilot-instructions.md)

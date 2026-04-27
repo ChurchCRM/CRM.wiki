@@ -61,11 +61,27 @@ Our goal is to make ChurchCRM the most discoverable, trusted, and beloved free c
 ### 💻 Developers
 *Contributing to ChurchCRM — **this wiki***
 
-| Getting Started | Development | Documentation |
-|----------------|-------------|---------------|
-| [Development Setup](Development) | [Code Style Guide](Code-Conventions---Style-Guide) | [Database Structure](Database-Structure) |
-| [Docker Environment](Docker) | [Adding v2 MVC Pages](Adding-a-v2-MVC-Page) | [Internal APIs](Internal-APIs) |
-| [Contributing Guide](Contributing) | [Testing Guide](Testing) | [Release Process](The-Release-Process) |
+There are **two ways to contribute as a developer**, and both are equally valuable:
+
+#### Path 1 — Contribute to the core application
+Fix bugs, add features, improve performance, or expand test coverage in the main ChurchCRM codebase.
+
+| Getting Started | Development | Standards |
+|----------------|-------------|-----------|
+| [Development Setup](Development) | [Adding v2 MVC Pages](Adding-a-v2-MVC-Page) | [Code Style Guide](Code-Conventions---Style-Guide) |
+| [Docker Environment](Docker) | [Event MVC Architecture](Event-MVC-Architecture) | [Tabler UI Components](Tabler-UI-Components) |
+| [Contributing Guide](Contributing) | [Testing Guide](Testing) | [Database Structure](Database-Structure) |
+| [AI Agent Workflow](AI-Agent-Workflow) | [Leaflet Maps Integration](Leaflet-Maps-Integration) | [Release Process](The-Release-Process) |
+
+#### Path 2 — Build a community plugin
+Add a feature ChurchCRM doesn't have yet — a third-party integration, a specialized workflow, a custom report — without touching the core code. Plugins survive upgrades and can be shared with other churches.
+
+| Plugin Development | Reference |
+|-------------------|-----------|
+| [Creating Community Plugins](Creating-Community-Plugins) | [AI Agent Workflow → Plugins](AI-Agent-Workflow) |
+| [Tabler UI Components](Tabler-UI-Components) | [Leaflet Maps Integration](Leaflet-Maps-Integration) |
+
+> **Not sure which path to take?** If the feature would benefit all ChurchCRM users, contribute it to the core. If it's specific to your church's workflow, or integrates a third-party service that not every church uses, a plugin is the right fit.
 
 ---
 

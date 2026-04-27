@@ -1,5 +1,27 @@
 # How to contribute
 
+## Two Ways to Contribute Code
+
+Before diving into the workflow, pick the right path for what you want to build:
+
+### Contribute to the core application
+Fix bugs, add features, and improve ChurchCRM for every church that uses it. Changes go through a pull request review and become part of the official release.
+
+**Best for:** Bug fixes, improvements to existing features, performance work, test coverage, UI enhancements.
+
+**Start here:** [Development Setup](Development) → find a [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) → open a PR.
+
+### Build a community plugin
+Add a feature ChurchCRM doesn't include out of the box — a third-party API integration, a custom workflow, a specialized report — without modifying core files. Plugins survive upgrades and can be published in the community registry for other churches.
+
+**Best for:** Service integrations (MailChimp, SMS, OpenLP, etc.), church-specific workflows, optional features that not every installation needs.
+
+**Start here:** [Creating Community Plugins](Creating-Community-Plugins) → use the [AI Agent Workflow](AI-Agent-Workflow) to scaffold fast.
+
+> **Upgrade-safe rule:** Any direct modification to ChurchCRM source files (`src/`, `public/`, etc.) is overwritten when you upgrade. If you want your change to survive releases, it must live in a plugin.
+
+---
+
 We love to hear ideas from other ChurchInfo and ChurchCRM users! It's what makes this platform so great and versatile. If you have an idea to contribute, please take a few moments to share it with us!
 
 The project welcomes, and depends on, contributions from developers and users in the open source community. Contributions can be made in a number of ways:
@@ -124,7 +146,7 @@ ChurchCRM follows specific coding patterns to maintain consistency:
 | Rule | Details |
 |------|---------|
 | **Database Access** | Use Propel ORM only - no raw SQL or `RunQuery()` |
-| **CSS Framework** | Bootstrap 4.6.2 - do NOT use Bootstrap 5 classes |
+| **CSS Framework** | Bootstrap 5 with Tabler components - see [Tabler-UI-Components](Tabler-UI-Components) |
 | **Internationalization** | Wrap UI text with `gettext()` (PHP) or `i18next.t()` (JS) |
 | **Notifications** | Use `window.CRM.notify()` - no `alert()` calls |
 | **Asset Paths** | Use `SystemURLs::getRootPath()` for CSS/JS/image paths |

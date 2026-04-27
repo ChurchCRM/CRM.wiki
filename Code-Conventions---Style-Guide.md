@@ -2,7 +2,7 @@
 
 ## API
 
-The API is built with [Slim version 2.0](http://docs.slimframework.com/)
+The API is built with [Slim version 4](https://www.slimframework.com/) (migrated from Slim 2.0 in the 7.x series). Route handlers live in `src/api/routes/`, `src/admin/routes/`, `src/kiosk/routes/`, and `src/plugins/routes/`.
 
 ## Logging
 
@@ -10,8 +10,12 @@ We are using [Monolog](https://seldaek.github.io/monolog/) for logging. In Stand
 
 ## UI Standards
 
-* We use the [AdminLTE theme](https://almsaeedstudio.com/preview) to generate a consistent UX for our users. Before you make any UI changes please review the [AdminLTE documentation](https://almsaeedstudio.com/themes/AdminLTE/documentation/index.html) for the best way to leverage the theme's built in JavaScript and CSS.
-* AdminLTE contains many JavaScript [Plugins](https://almsaeedstudio.com/themes/AdminLTE/documentation/index.html#plugins) (including [JQuery](http://www.w3schools.com/jquery/) and [Bootstrap](http://www.w3schools.com/bootstrap/)), so before adding any external components, please evaluate the plugins already in the project.
+* As of ChurchCRM 7.1, the UI uses **[Tabler](https://tabler.io/)** built on **Bootstrap 5**. Before making UI changes, review the [Tabler documentation](https://tabler.io/docs/) and [Bootstrap 5 documentation](https://getbootstrap.com/docs/5.3/).
+* Use **Tabler Icons** (`<i class="ti ti-{name}"></i>`) throughout — do not add Font Awesome or other icon libraries.
+* Tabler ships many ready-made components (cards, tables, stats, offcanvas, modals). Check the Tabler docs before adding external components.
+* RTL layout is supported via Tabler's RTL build — no custom CSS overrides required.
+
+> ⚠️ **Do not use AdminLTE, Bootstrap 4, or jQuery-based patterns.** Those were removed in 7.1.0.
 
 ## General Code Formatting
 

@@ -261,10 +261,10 @@ Once your development environment is running, you'll need to complete initial se
 ## Technology Stack
 
 ### Frontend
-- **Framework**: AdminLTE (Bootstrap-based admin theme)
+- **Framework**: Tabler (Bootstrap 5 admin theme)
 - **CSS**: SASS compilation to `churchcrm.min.css`
-- **JavaScript**: jQuery, plus React/TypeScript for newer components
-- **Build Tools**: Grunt (task runner) + Webpack (React components)
+- **JavaScript**: jQuery-based vanilla JS (React was removed in 7.1.2)
+- **Build Tools**: Webpack (bundler)
 
 ### Backend  
 - **Language**: PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for details)
@@ -286,15 +286,14 @@ Use **Slim MVC** architecture:
 - **Controllers**: Slim route handlers in `src/api/routes/` or `src/v2/routes/`
 
 ### For UI Components
-Follow **AdminLTE** design principles:
-- Use existing AdminLTE components when possible
+Follow **Tabler/Bootstrap 5** design principles:
+- Use existing Tabler components when possible
 - Create modular, responsive designs
 - Add custom styling in SASS files under `src/skin/scss/`
 
 ### For JavaScript
-- **Legacy code**: jQuery-based, located in `src/skin/js/`
-- **New components**: React/TypeScript, located in `react/`
-- **Internationalization**: Use i18next for user-facing text
+- **JavaScript**: jQuery-based vanilla JS, located in `src/skin/js/`
+- **Internationalization**: Wrap UI text in `gettext()` (PHP) or use JS string literals wrapped with i18n helpers
 
 ## Database Development
 
@@ -324,7 +323,7 @@ Follow **AdminLTE** design principles:
 ### Code Standards
 - Follow [PSR-12](https://www.php-fig.org/psr/psr-12/) for PHP code
 - Use Propel ORM for all database access (no raw SQL)
-- Use Bootstrap 4.6.2 CSS classes (not Bootstrap 5)
+- Use Bootstrap 5 / Tabler CSS classes
 - Wrap all UI text with `gettext()` (PHP) or `i18next.t()` (JS)
 - Add comments for complex logic
 - Update documentation for user-facing changes
@@ -411,7 +410,7 @@ Before submitting your PR, verify:
 
 ### Code Quality
 - [ ] Propel ORM used (no raw SQL or `RunQuery()`)
-- [ ] Bootstrap 4.6.2 classes (not Bootstrap 5)
+- [ ] Bootstrap 5 / Tabler CSS classes (not Bootstrap 4)
 - [ ] UI text wrapped with `gettext()` or `i18next.t()`
 - [ ] No `alert()` calls - use `window.CRM.notify()`
 - [ ] Asset paths use `SystemURLs::getRootPath()`
@@ -502,7 +501,7 @@ grunt compress
 - [Localization System](Localization)
 
 ### External Resources
-- [AdminLTE Documentation](https://adminlte.io/)
+- [Tabler Documentation](https://tabler.io/docs/)
 - [Slim Framework Docs](https://www.slimframework.com/)
 - [Propel ORM Guide](http://propelorm.org/documentation/)
 - [Cypress Testing](https://docs.cypress.io/)

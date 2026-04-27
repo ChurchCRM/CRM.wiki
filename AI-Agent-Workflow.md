@@ -41,7 +41,8 @@ Security & Permissions
 
 i18n & Frontend
 - If the change adds UI strings, run `npm run locale:build` and commit updates to `locale/terms/messages.po` before the code PR. Then run `npm run build` to regenerate frontend assets.
-- Frontend libraries & versions (from `package.json`): Bootstrap 4.6.2, AdminLTE 3.2.0, React 19.2.4, TypeScript 5.9.3, webpack 5.105.2. Agents should not propose breaking frontend upgrades without an RFC.
+- Frontend libraries & versions (from `package.json`): Bootstrap 5, Tabler (admin theme), TypeScript, Webpack. React was removed in 7.1.2. Agents should not propose breaking frontend upgrades without an RFC.
+- For UI, use Tabler components and Bootstrap 5 class names (not Bootstrap 4). See [Tabler-UI-Components](Tabler-UI-Components) for the reference guide.
 
 Testing / CI
 - Unit tests: put PHP tests under the appropriate test folder following existing project patterns.  
@@ -69,3 +70,103 @@ Where to read more
 - Skills directory (use the relevant skills for agent prompts): `.github/skills/` — e.g., `slim-4-best-practices.md`, `api-development.md`, `service-layer.md`, `i18n-localization.md`, `testing.md`.
 
 Want me to create a pull request template or an agent-ready checklist file for PR authors? Reply and I'll add it.
+
+---
+
+## Building Custom Features: Plugins Are the Right Approach
+
+> **Upgrade warning:** Any file you modify directly inside the ChurchCRM source tree (`src/`, `public/`, `locale/`, etc.) will be **overwritten** the next time you upgrade. There are no merge steps — the upgrade process replaces application files wholesale. If you want your customization to survive upgrades, it must live in a **community plugin**.
+
+ChurchCRM's plugin system is specifically designed for this. A plugin:
+- Lives in its own directory (`src/plugins/community/<your-plugin>/`)
+- Is never touched by the upgrade process
+- Can add pages, API routes, menu items, notification channels, and hooks into core events
+- Can be enabled, disabled, or removed independently
+
+If you are tempted to edit a core PHP file to add a custom field, a new page, or an integration — **build a plugin instead**.
+
+See [Creating-Community-Plugins](Creating-Community-Plugins) for the full plugin development guide.
+
+---
+
+## Using AI to Kickstart Plugin Development
+
+The AI agent workflow is especially powerful for building community plugins from scratch. Here is how to use it effectively.
+
+### 1. Load the relevant skills
+
+The `.github/skills/` directory (in the CRM repo) contains task-specific instruction sets for AI agents. For plugin development, load:
+
+```
+.github/skills/churchcrm/creating-community-plugins.md
+.github/skills/churchcrm/api-development.md
+.github/skills/churchcrm/slim-4-best-practices.md
+.github/skills/churchcrm/service-layer.md
+.github/skills/churchcrm/i18n-localization.md
+```
+
+In Claude Code, you can load these as context at the start of your session. Paste the content directly or reference them explicitly in your prompt.
+
+### 2. Write a clear plugin brief
+
+Give the agent a short, specific goal. Example:
+
+> **Goal:** Create a community plugin called `mailchimp-sync` that adds a settings page under Admin, stores a Mailchimp API key in the plugin config table, and syncs the member email list to a Mailchimp audience on demand via a button on the settings page.
+>
+> **Constraints:** Use Slim 4 route handlers, Propel ORM for any DB access, Tabler/Bootstrap 5 UI, wrap all UI strings in gettext(). Do not modify any core files. Follow the plugin manifest format in Creating-Community-Plugins.md.
+
+### 3. Use the agent for scaffolding
+
+Ask the agent to generate:
+
+1. `plugin.json` — manifest with name, version, author, hooks
+2. Main plugin class — registers routes and menu items
+3. Route file — Slim 4 handlers for settings page and sync endpoint
+4. View template — Tabler-styled settings form
+5. Any service class needed (e.g., `MailchimpService.php`)
+
+Review the scaffold, then iterate. The agent is excellent at filling in boilerplate; your job is to verify business logic and security.
+
+### 4. Testing
+
+Agents can generate Cypress tests for your plugin's UI and API routes. Ask for:
+
+```
+- A Cypress API test that POSTs to /plugins/mailchimp-sync/sync and asserts a 200 response
+- A Cypress UI test that opens the plugin settings page and saves an API key
+```
+
+Run tests with `npm run test` before considering the plugin ready.
+
+### 5. Skip straight to the skills checklist
+
+Quick reference — for each plugin task, ask the agent to:
+
+| Task | Key skill(s) to reference |
+|------|--------------------------|
+| Plugin scaffold | `creating-community-plugins.md` |
+| Settings/config page | `slim-4-best-practices.md`, `Tabler-UI-Components` wiki page |
+| External API integration | `service-layer.md`, `api-development.md` |
+| Adding translations | `i18n-localization.md` |
+| Writing tests | `testing.md` |
+| Database changes (plugin tables) | `db-schema-migration.md` |
+
+---
+
+## Available Agent Skills (Quick Reference)
+
+All skills are in `.github/skills/` in the CRM repo. The most useful for new contributors:
+
+| Skill file | Use it for |
+|-----------|-----------|
+| `churchcrm/creating-community-plugins.md` | Building any community plugin |
+| `churchcrm/api-development.md` | Adding API endpoints |
+| `churchcrm/slim-4-best-practices.md` | Slim 4 routing and middleware |
+| `churchcrm/service-layer.md` | Business logic in service classes |
+| `churchcrm/i18n-localization.md` | Making UI text translatable |
+| `churchcrm/testing.md` | Cypress tests for UI and API |
+| `churchcrm/db-schema-migration.md` | Schema changes and migrations |
+| `churchcrm/frontend-development.md` | JavaScript and Tabler UI |
+| `churchcrm/admin-mvc-migration.md` | Migrating legacy admin pages |
+| `php-best-practices.md` | PHP type safety, PSR-12, SOLID |
+| `interface-design.md` | Tabler UI design patterns |
