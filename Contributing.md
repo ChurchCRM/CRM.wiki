@@ -9,7 +9,7 @@ Fix bugs, add features, and improve ChurchCRM for every church that uses it. Cha
 
 **Best for:** Bug fixes, improvements to existing features, performance work, test coverage, UI enhancements.
 
-**Start here:** [Development Setup](Development) → find a [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) → open a PR.
+**Start here:** [Development Setup](Development) → ask on [Discord](https://discord.gg/tuWyFzj3Nj) what to work on → open a PR.
 
 ### Build a community plugin
 Add a feature ChurchCRM doesn't include out of the box — a third-party API integration, a custom workflow, a specialized report — without modifying core files. Plugins survive upgrades and can be published in the community registry for other churches.
@@ -38,7 +38,7 @@ The project welcomes, and depends on, contributions from developers and users in
 | Step | Action | Link |
 |------|--------|------|
 | 1 | Set up development environment | [Development Guide](Development) |
-| 2 | Find an issue to work on | [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) |
+| 2 | Ask on Discord what to work on | [Discord](https://discord.gg/tuWyFzj3Nj) |
 | 3 | Understand the code standards | [Coding Standards](#coding-standards) |
 | 4 | Submit your PR | [PR Guidelines](#3-submitting-changes) |
 
@@ -60,8 +60,8 @@ Quick summary:
 1. Read this whole page "top to bottom."
 2. Make sure you have a [GitHub account](https://github.com/signup/free)
 3. Introduce yourself in the developer chat at [https://discord.gg/tuWyFzj3Nj](https://discord.gg/tuWyFzj3Nj)
-4. Take a look at the [Open Issues](https://github.com/ChurchCRM/CRM/issues) page.
-   * We've made it easy for beginners with the [`good first issue`](https://github.com/ChurchCRM/CRM/labels/good%20first%20issue) Label - these are issues that should be relatively easy to fix.
+4. Ask in [Discord](https://discord.gg/tuWyFzj3Nj) what's a good place to start — maintainers will point you to something concrete.
+   * You can also browse [Open Issues](https://github.com/ChurchCRM/CRM/issues) to get a feel for what's being worked on.
 5. Have fun!
 
 ## Documentation
