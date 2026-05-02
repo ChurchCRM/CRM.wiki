@@ -1,33 +1,35 @@
 # The Release Process
 
-This is the current, simplified release process for ChurchCRM. The process uses automated builds from GitHub Actions and creates releases directly from tested master branch builds.
+Fully automated release workflow with one-click publishing.
 
-## Steps
+## Quick Steps
 
-1. **Verify Clean Build**: Confirm that the `master` branch has a clean build - <https://github.com/ChurchCRM/CRM/actions/workflows/build-test-package.yml?query=branch%3Amaster>
+1. **Check master build**: Verify green build at [build-test-package.yml](https://github.com/ChurchCRM/CRM/actions/workflows/build-test-package.yml?query=branch%3Amaster)
 
-2. **Download Artifact**: Download the artifact from the latest successful clean build.
+2. **Trigger release**: Run [Release & Start Next](https://github.com/ChurchCRM/CRM/actions/workflows/release-publish.yml) workflow:
+   - Enter `next_version` (e.g., 7.2.4, 7.3.0)
+   - Check `prerelease` if RC/beta, otherwise leave unchecked
+   - Leave `draft: true` to review before publishing
 
-   ![image](https://github.com/ChurchCRM/CRM/assets/554959/a11cb718-3885-445b-b080-66eb6b3a28d9)
+3. **Review & publish**: Go to [Releases](https://github.com/ChurchCRM/CRM/releases), review draft, click "Publish release"
 
-3. **Extract Release File**: Unzip `ChurchCRM.x.y.z-files` and confirm the presence of a `.zip` file.
+4. **Auto-triggered**: When published, the [Release: Changelog, Milestones & Marketing](https://github.com/ChurchCRM/CRM/actions/workflows/sync-changelog.yml) workflow runs:
+   - Generates changelog entry in `changelog/<tag>.md`
+   - Updates `CHANGELOG.md`
+   - Generates social media posts
+   - **Closes release milestone** (stable releases only)
+   - **Moves pending issues/PRs to next version** (stable releases only)
 
-   ![image](https://github.com/ChurchCRM/CRM/assets/554959/fdb3954c-774d-4633-8bda-a945ea2f50d2)
+5. **Merge version bump**: Merge the auto-opened "Start <version> release" PR
 
-4. **Create GitHub Release**: Start a new release on GitHub by visiting <https://github.com/ChurchCRM/CRM/releases/new>
+## What Workflows Do
 
-5. **Select Commit**: Ensure to select the same commit ID for the release as the one from the downloaded build above.
-
-6. **Generate Release Notes**: Automatically generate release notes using the provided `Generate release notes` functionality.
-
-   ![image](https://github.com/ChurchCRM/CRM/assets/554959/3bd961c6-16c6-46f4-9ae9-0ccdd01f4c16)
-
-7. **Upload Zip File**: Upload the `.zip` file to the release.
-
-8. **Publish Release**: Complete the release process on GitHub.
-
-9. **Close Milestone**: Close the previous milestone by visiting <https://github.com/ChurchCRM/CRM/milestones>.
+| Workflow | When | What |
+|----------|------|------|
+| `release-publish.yml` | Manual dispatch | Creates GitHub Release from latest build |
+| `release-prepare.yml` | Auto (by publish) | Bumps version, opens PR |
+| `sync-changelog.yml` | Auto (on publish) | Changelog + milestones (skip for pre-releases) |
 
 ---
 
-**Note:** This is the current release process. Legacy release procedures have been archived.
+**Updated**: 2026-05-02 — Fully automated workflow (was manual process)
