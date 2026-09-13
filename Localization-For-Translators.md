@@ -12,7 +12,7 @@ This page is for people who want to help localize ChurchCRM by translating or re
 - **Join the project:** [POEditor ChurchCRM Project](https://poeditor.com/join/project/RABdnDSqAt)
 - **Request a new language:** If your language is not listed, contact a project admin or open a GitHub issue
 - **Start translating:** Pick your language and begin translating missing terms in POEditor
-- **Track progress:** See the [Locale Audit Report](../CRM/locale/poeditor-audit.md) for up-to-date translation status
+- **Track progress:** See the [Locale Audit Report](https://github.com/ChurchCRM/CRM/blob/master/locale/poeditor-audit.md) for up-to-date translation status
 
 ## How to Add a New Locale
 - If your language is not listed in POEditor, request it from a project admin or open an issue on GitHub
@@ -32,5 +32,5 @@ This page is for people who want to help localize ChurchCRM by translating or re
 - Review context for ambiguous terms
 
 ## Need Help?
-- See the [Locale Audit Report](../CRM/locale/poeditor-audit.md) for up-to-date translation status
+- See the [Locale Audit Report](https://github.com/ChurchCRM/CRM/blob/master/locale/poeditor-audit.md) for up-to-date translation status
 - Ask questions or request help via GitHub issues or the POEditor project

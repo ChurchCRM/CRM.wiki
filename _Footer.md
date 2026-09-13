@@ -1,1 +1,1 @@
-[Website](http://www.churchcrm.io) | [Demo](http://demo.churchcrm.io) | [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) | [Report Issues](https://github.com/ChurchCRM/CRM/issues) | [Twitter @church_crm](https://twitter.com/church_crm)
+[Website](https://churchcrm.io) | [Documentation](https://docs.churchcrm.io) | [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) | [Discord](https://discord.gg/tuWyFzj3Nj)

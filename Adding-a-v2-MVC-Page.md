@@ -362,4 +362,4 @@ src/
 - [Propel ORM Documentation](http://propelorm.org/documentation/)
 - [Slim 4 Framework](https://www.slimframework.com/docs/v4/)
 - [Tabler Documentation](https://tabler.io/docs/) (Bootstrap 5 admin theme)
-- [ChurchCRM Copilot Instructions](.github/copilot-instructions.md)
+- [ChurchCRM Copilot Instructions](https://github.com/ChurchCRM/CRM/blob/master/.github/copilot-instructions.md)

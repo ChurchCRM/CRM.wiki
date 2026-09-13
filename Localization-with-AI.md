@@ -26,7 +26,7 @@ This page is split for two audiences:
    - Use consistent translations for repeated UI terms
 - **Track your progress:**
    - Mark which batches are done and merge them into the main locale file
-   - See [CRM/locale/poeditor-audit.md](../CRM/locale/poeditor-audit.md) for up-to-date status
+   - See [CRM/locale/poeditor-audit.md](https://github.com/ChurchCRM/CRM/blob/master/locale/poeditor-audit.md) for up-to-date status
 
 ---
 

@@ -98,7 +98,7 @@ Check-in and check-out use the same `EventAttend` model as attendance, with an a
 
 In 7.3.0, kiosk check-in was generalized from Sunday School classes only to **any group type**. Kiosk devices use a different, stripped-down UI at `/kiosk`, but the underlying `EventAttend` data model is identical. A kiosk is linked to a Group, which is linked to an Event — so attendance recorded via kiosk shows up in the same event attendance report.
 
-See [Kiosk-Architecture](Kiosk-Architecture) for the kiosk-side implementation notes.
+The kiosk implementation is located under `src/kiosk/`.
 
 ---
 
@@ -115,5 +115,4 @@ Cypress tests for Events are in `cypress/e2e/ui/events.cy.js` and `cypress/e2e/a
 ## Related Pages
 
 - [Adding-a-v2-MVC-Page](Adding-a-v2-MVC-Page) — general MVC page guide
-- [Kiosk-Architecture](Kiosk-Architecture) — kiosk device integration
 - [Tabler-UI-Components](Tabler-UI-Components) — UI component reference

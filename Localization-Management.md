@@ -24,7 +24,7 @@ This guide is split for two audiences:
    - For large batches, see [Localization-with-AI](Localization-with-AI) for using AI to translate JSON batches
 - **Where to find missing terms:**
    - Missing terms are batched in `CRM/locale/missing-terms/` (see the AI workflow)
-   - Progress and completeness are tracked in [CRM/locale/poeditor-audit.md](../CRM/locale/poeditor-audit.md)
+   - Progress and completeness are tracked in [CRM/locale/poeditor-audit.md](https://github.com/ChurchCRM/CRM/blob/master/locale/poeditor-audit.md)
 - **Best practices:**
    - Translate full sentences, avoid abbreviations, and check context
    - Use consistent translations for repeated UI terms

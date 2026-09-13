@@ -47,7 +47,7 @@ The project welcomes, and depends on, contributions from developers and users in
 ## 🐛 Reporting Bugs
 
 **For comprehensive guidance on bug reporting and collecting diagnostics, see:**
-**[Bug Reporting & Diagnostics Guide](Bug-Reporting-and-Diagnostics)**
+**[Bug Reporting & Diagnostics Guide](https://docs.churchcrm.io/administration/bug-reporting-and-diagnostics)**
 
 Quick summary:
 1. **Use in-app reporting** if possible (Go to **Support** → **Report an Issue**)

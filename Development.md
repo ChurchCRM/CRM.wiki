@@ -253,8 +253,8 @@ Once your development environment is running, you'll need to complete initial se
 
 ### Next Development Steps
 
-- Read [First-Run Configuration Items](First-Run-Configuration-Items) for production setup
-- Review [Features Overview](Features) to understand ChurchCRM capabilities
+- Read [First-Run Setup](https://docs.churchcrm.io/getting-started/first-run) for production setup
+- Review [Features Overview](https://docs.churchcrm.io/getting-started/features-overview) to understand ChurchCRM capabilities
 - Check [Database Structure](Database-Structure) to understand the data model
 - Explore [Code Functional Reference](Code-Functional-Reference) for API information
 
@@ -267,10 +267,10 @@ Once your development environment is running, you'll need to complete initial se
 - **Build Tools**: Webpack (bundler)
 
 ### Backend  
-- **Language**: PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for details)
+- **Language**: PHP (see [System Requirements](https://docs.churchcrm.io/installation/system-requirements) for details)
 - **Framework**: Slim Framework v4 (MVC architecture)
 - **Database ORM**: Propel (with auto-generated models)
-- **Database**: MySQL or MariaDB (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites) for details)
+- **Database**: MySQL or MariaDB (see [System Requirements](https://docs.churchcrm.io/installation/system-requirements) for details)
 
 ### Testing
 - **End-to-End**: Cypress (browser automation)
@@ -450,14 +450,12 @@ Before submitting your PR, verify:
 ### Getting Help
 
 #### Developer Resources
-- **[FAQs](FAQs)** - Frequently asked questions about ChurchCRM
-- **[Troubleshooting Guide](Troubleshooting)** - Common problems and solutions
-- **[500 Error Solutions](500-Error)** - Server error troubleshooting
+- **[FAQs](https://docs.churchcrm.io/administration/faqs)** - Frequently asked questions about ChurchCRM
+- **[Troubleshooting Guide](https://docs.churchcrm.io/administration/troubleshooting)** - Common problems and server error troubleshooting
 
 #### Community Support
 - **[Discord Chat](https://discord.gg/tuWyFzj3Nj)** - Real-time developer discussions and questions
 - **[GitHub Issues](https://github.com/ChurchCRM/CRM/issues)** - Report bugs, request features, or ask technical questions
-- **[GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)** - General questions and community support
 
 #### Contributing & Improving ChurchCRM
 - **[Contributing Guide](Contributing)** - How to contribute code and documentation
@@ -498,7 +496,7 @@ grunt compress
 - [Automated Testing](Automated-Testing) - Cypress end-to-end testing guide
 - [Code Functional Reference](Code-Functional-Reference)
 - [Database Structure](Database-Structure)
-- [Localization System](Localization)
+- [Localization documentation](https://docs.churchcrm.io/administration/localization)
 
 ### External Resources
 - [Tabler Documentation](https://tabler.io/docs/)
@@ -509,7 +507,6 @@ grunt compress
 ### Community
 - [Discord Chat](https://discord.gg/tuWyFzj3Nj) - Developer discussions
 - [GitHub Issues](https://github.com/ChurchCRM/CRM/issues) - Bug reports and feature requests
-- [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions) - General questions
 
 In the ChurchCRM source directory run:
 

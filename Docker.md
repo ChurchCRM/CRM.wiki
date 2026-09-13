@@ -45,7 +45,7 @@ Also available as a published docs page: https://docs.churchcrm.io/administratio
 ## Overview
 
 The Docker setup includes:
-- **webserver**: Apache with PHP (see [System Requirements](ChurchCRM-Application-Platform-Prerequisites)) with all ChurchCRM code
+- **webserver**: Apache with PHP (see [System Requirements](https://docs.churchcrm.io/installation/system-requirements)) with all ChurchCRM code
 - **database**: MariaDB server with sample data
 - **adminer**: Web-based database management interface  
 - **mailserver**: SMTP testing server for email functionality
@@ -148,4 +148,4 @@ chmod a+rwx src/logs
 
 ## Production Note
 
-⚠️ **This Docker setup is for development and testing only.** Do not use in production environments. For production deployment, see the [Installation](Installation) guides.
+⚠️ **This Docker setup is for development and testing only.** Do not use it in production. For production deployment, see the [installation guides](https://docs.churchcrm.io/installation).

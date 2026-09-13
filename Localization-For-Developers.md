@@ -27,4 +27,4 @@ This page is for developers who want to manage, extend, or troubleshoot ChurchCR
 
 ## Troubleshooting & Reference
 - See the CRM/locale/README.md file in the codebase for all technical details, scripts, troubleshooting, and configuration (not in the wiki)
-- See the [Locale Audit Report](../CRM/locale/poeditor-audit.md) for up-to-date translation status and completeness
+- See the [Locale Audit Report](https://github.com/ChurchCRM/CRM/blob/master/locale/poeditor-audit.md) for up-to-date translation status and completeness

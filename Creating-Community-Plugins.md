@@ -1010,7 +1010,6 @@ Browse the source at: `src/plugins/core/`
 
 - **Documentation**: [ChurchCRM Wiki](https://github.com/ChurchCRM/CRM/wiki)
 - **Issues**: [GitHub Issues](https://github.com/ChurchCRM/CRM/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/ChurchCRM/CRM/discussions)
 
 ---
 
